@@ -1,0 +1,6 @@
+render_status=deferred
+reason=soffice binary is not installed on this server
+structural_manifest=passed (9 slides)
+text_inventory=passed (0 overflow/overlap issues)
+layout_lint=passed (0 errors, 3 warnings)
+accessibility_qa=passed (0 errors, 45 font-size/alt-text warnings inherited from the compact deck style)

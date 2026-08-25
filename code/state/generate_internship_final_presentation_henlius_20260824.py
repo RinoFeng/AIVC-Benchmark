@@ -21,8 +21,9 @@ import generate_internship_final_presentation_20260821 as base  # noqa: E402
 
 ROOT = Path("/data/zyfeng/State/results/summary/internship_final_presentation_20260821")
 TEMPLATE = ROOT / "Henlius PPT模板_英_2026_V1.0.pptx"
-PPTX_OUT = ROOT / "zyfeng_internship_final_presentation_Henlius_20260824.pptx"
-NOTES_OUT = ROOT / "zyfeng_internship_final_presentation_Henlius_speaker_notes_zh.md"
+PPTX_OUT = ROOT / "zyfeng_internship_final_presentation_Henlius_20260825_v2.pptx"
+NOTES_OUT = ROOT / "zyfeng_internship_final_presentation_Henlius_20260825_v2_speaker_notes_zh.md"
+SOURCE_NOTES = ROOT / "zyfeng_internship_final_presentation_Henlius_speaker_notes_zh.md"
 CHART_OUT = ROOT / "representative_capability_results_Henlius.png"
 
 FONT = "Microsoft YaHei"
@@ -189,8 +190,68 @@ def slide_cover(prs: Presentation):
     add_text(slide, "Internship Final Presentation · 2026.08.25", 0.70, 6.50, 4.8, 0.24, 10, MUTED)
 
 
+def slide_background(prs: Presentation):
+    slide = add_content_slide(prs, "背景：AIVC 让早期研发先做计算筛选，再做关键实验", 2)
+
+    add_text(slide, "什么是 AIVC？", 0.76, 1.12, 1.65, 0.38, 14.5, BLUE, True)
+    add_text(slide, "学习单细胞扰动数据，预测特定实验条件下细胞受到干预后的状态。",
+             2.48, 1.12, 9.48, 0.38, 13.8, NAVY, True)
+
+    # Editable input -> model -> output diagram.
+    add_rect(slide, 0.76, 1.67, 3.15, 2.32, PALE_BLUE, BLUE, True)
+    add_text(slide, "输入", 1.02, 1.88, 0.60, 0.31, 14.5, BLUE, True)
+    inputs = [
+        ("细胞基础状态", "cell type / donor"),
+        ("候选干预", "cytokine / drug"),
+        ("实验条件", "dose / time"),
+    ]
+    for i, (title, note) in enumerate(inputs):
+        y = 2.30 + i * 0.50
+        add_circle(slide, 1.02, y + 0.04, 0.15, BLUE if i == 0 else CYAN, BLUE if i == 0 else CYAN)
+        add_text(slide, title, 1.30, y - 0.01, 1.05, 0.32, 12.2, INK, True)
+        add_text(slide, note, 2.50, y - 0.01, 1.12, 0.42, 10.8, MUTED)
+
+    add_text(slide, "→", 4.06, 2.55, 0.48, 0.48, 24, MUTED, True, PP_ALIGN.CENTER)
+    add_rect(slide, 4.52, 1.67, 3.04, 2.32, PALE_CYAN, CYAN, True)
+    add_circle(slide, 5.50, 2.03, 1.05, CYAN, CYAN)
+    add_text(slide, "AI", 5.68, 2.30, 0.70, 0.34, 17, WHITE, True, PP_ALIGN.CENTER)
+    add_text(slide, "虚拟细胞模型", 4.93, 3.22, 2.22, 0.31, 16, NAVY, True, PP_ALIGN.CENTER)
+    add_text(slide, "从既有实验学习响应规律", 4.82, 3.58, 2.45, 0.24, 10.8, MUTED, False, PP_ALIGN.CENTER)
+
+    add_text(slide, "→", 7.70, 2.55, 0.48, 0.48, 24, MUTED, True, PP_ALIGN.CENTER)
+    add_rect(slide, 8.17, 1.67, 4.43, 2.32, PALE_ORANGE, ORANGE, True)
+    add_text(slide, "预测输出", 8.46, 1.88, 1.15, 0.31, 14.5, ORANGE, True)
+    outputs = [
+        ("整体响应", "是否有效、方向多强"),
+        ("关键基因", "哪些 DEG 值得验证"),
+        ("细胞分布", "群体是否出现异质变化"),
+    ]
+    for i, (title, note) in enumerate(outputs):
+        y = 2.30 + i * 0.50
+        add_circle(slide, 8.46, y + 0.04, 0.15, ORANGE, ORANGE)
+        add_text(slide, title, 8.74, y - 0.01, 1.05, 0.25, 12.5, INK, True)
+        add_text(slide, note, 9.83, y - 0.01, 2.28, 0.32, 10.8, MUTED)
+
+    add_text(slide, "为什么做这个项目？", 0.76, 4.35, 1.95, 0.38, 14.5, ORANGE, True)
+    add_text(slide, "早研组合空间大、湿实验成本高；药企需要知道现有模型能否真正帮助优先级决策。",
+             2.88, 4.35, 9.10, 0.38, 13.5, NAVY, True)
+
+    goals = [
+        ("探索可用模型", "跑通公开模型，比较哪些任务上真正优于简单 baseline", BLUE, PALE_BLUE),
+        ("建立评估体系", "统一数据切分、gene space 与多层指标，避免只看单一分数", CYAN, PALE_CYAN),
+        ("辅助早研决策", "界定可用于候选排序的证据，以及必须回到实验验证的边界", ORANGE, PALE_ORANGE),
+    ]
+    for i, (title, body, color, fill) in enumerate(goals):
+        add_card(slide, 0.76 + i * 4.08, 4.86, 3.70, 1.28, title, body, color, fill, 14.2, 12.0)
+
+    add_rect(slide, 0.82, 6.27, 11.66, 0.42, PALE_YELLOW, YELLOW, True)
+    add_text(slide, "定位：AIVC 不是替代湿实验，而是帮助把有限实验资源优先用在更值得验证的候选上。",
+             1.03, 6.31, 11.20, 0.34, 14.2, NAVY, True, PP_ALIGN.CENTER)
+    add_source(slide, "项目定位：公开 AIVC 模型探索 + 标准化 benchmark + 药物早研决策边界")
+
+
 def slide_mission(prs: Presentation):
-    slide = add_content_slide(prs, "我的任务：回答三个比“分数高不高”更重要的问题", 2)
+    slide = add_content_slide(prs, "我的任务：回答三个比“分数高不高”更重要的问题", 3)
     cards = [
         ("01  能不能稳定跑通？", "把数据、训练、预测、评估和日志连成可续跑流程。", BLUE, PALE_BLUE),
         ("02  能不能公平比较？", "固定切分、gene space、control 和采样，让分数回答同一问题。", CYAN, PALE_CYAN),
@@ -220,7 +281,7 @@ def slide_mission(prs: Presentation):
 
 
 def slide_timeline(prs: Presentation):
-    slide = add_content_slide(prs, "三个月时间线：从单任务调参，到多模型统一评测", 3)
+    slide = add_content_slide(prs, "三个月时间线：从单任务调参，到多模型统一评测", 4)
     months = [
         ("06", "跑通与摸底", ["Replogle few-shot", "Parse 10M 参数 sweep", "训练 / 预测流水线"], BLUE, PALE_BLUE),
         ("07", "扩展与诊断", ["Parse-PBMC 四任务", "State / CellFlow / baseline", "PCA、coverage、失败诊断"], CYAN, PALE_CYAN),
@@ -245,7 +306,7 @@ def slide_timeline(prs: Presentation):
 
 
 def slide_workflow(prs: Presentation):
-    slide = add_content_slide(prs, "我搭建的核心资产：端到端 Benchmark 工作流", 4)
+    slide = add_content_slide(prs, "我搭建的核心资产：端到端 Benchmark 工作流", 5)
     steps = [
         ("数据与切分", "held-out donor / cell type", BLUE),
         ("模型运行", "State · CellFlow · Stack", CYAN),
@@ -279,7 +340,7 @@ def slide_workflow(prs: Presentation):
 
 
 def slide_challenges(prs: Presentation):
-    slide = add_content_slide(prs, "最费时间的不是“跑模型”，而是把问题定位清楚", 5)
+    slide = add_content_slide(prs, "最费时间的不是“跑模型”，而是把问题定位清楚", 6)
     challenges = [
         ("口径不一致", "2,000 HVG 与全 protein space 直接排榜，会把 gene space 差异误当成模型差异。", "common 主比较，native 单列", BLUE, PALE_BLUE),
         ("资源瓶颈", "数百 GB H5AD 的随机 I/O 与 dense 转换，曾触发 800G+ 内存并拖慢整机。", "先判 I/O、内存或复杂度", CYAN, PALE_CYAN),
@@ -302,7 +363,7 @@ def slide_challenges(prs: Presentation):
 
 
 def slide_results(prs: Presentation):
-    slide = add_content_slide(prs, "代表性结果：总体响应可用，但机制恢复仍未过关", 6)
+    slide = add_content_slide(prs, "代表性结果：总体响应可用，但机制恢复仍未过关", 7)
     add_rect(slide, 0.70, 1.22, 8.05, 4.94, WHITE, LINE, True)
     base.add_image_fit(slide, CHART_OUT, 0.90, 1.47, 7.65, 4.42)
     add_rect(slide, 9.03, 1.22, 3.59, 4.94, PALE_GRAY, LINE, True)
@@ -316,7 +377,7 @@ def slide_results(prs: Presentation):
 
 
 def slide_deliverables(prs: Presentation):
-    slide = add_content_slide(prs, "交付成果：代码、规范、结果和协作接口一起沉淀", 7)
+    slide = add_content_slide(prs, "交付成果：代码、规范、结果和协作接口一起沉淀", 8)
     stats = [
         ("5+2", "模型配置 + baseline", "State 两种配置、CellFlow、PerturbDiff、Stack 与两类基线", BLUE),
         ("2×2", "任务与评估空间", "unseen donor / cell type；common / native", CYAN),
@@ -340,7 +401,7 @@ def slide_deliverables(prs: Presentation):
 
 
 def slide_reflection(prs: Presentation):
-    slide = add_content_slide(prs, "我的收获：从“完成任务”走向“建立可信证据”", 8)
+    slide = add_content_slide(prs, "我的收获：从“完成任务”走向“建立可信证据”", 9)
     reflections = [
         ("工程", "规模化实验的瓶颈常在数据、I/O、内存和可恢复性，而不只在模型本身。", BLUE, PALE_BLUE),
         ("科研", "公平比较从数据切分和 gene space 开始；指标越多不代表结论越可靠。", CYAN, PALE_CYAN),
@@ -370,8 +431,8 @@ def slide_reflection(prs: Presentation):
 
 
 def validate(prs: Presentation) -> None:
-    if len(prs.slides) != 8:
-        raise ValueError(f"Expected 8 slides, got {len(prs.slides)}")
+    if len(prs.slides) != 9:
+        raise ValueError(f"Expected 9 slides, got {len(prs.slides)}")
     sw, sh = prs.slide_width, prs.slide_height
     for si, slide in enumerate(prs.slides, 1):
         for shape in slide.shapes:
@@ -384,13 +445,46 @@ def validate(prs: Presentation) -> None:
 
 
 def write_notes() -> None:
-    source = base.NOTES_OUT
+    source = SOURCE_NOTES
     if source.exists():
         text = source.read_text(encoding="utf-8")
     else:
         text = "# AI 虚拟细胞 Benchmark 实习结项汇报讲稿\n"
-    text = text.replace("# AI 虚拟细胞 Benchmark 实习结项汇报讲稿",
-                        "# AI 虚拟细胞 Benchmark 实习结项汇报讲稿（Henlius 模板版）", 1)
+    for page in range(8, 1, -1):
+        text = text.replace(f"## 第 {page} 页：", f"## 第 {page + 1} 页：")
+    background_notes = """## 第 2 页：AIVC 背景与项目定位（45 秒）
+
+**页面目的**：让非算法听众先理解 AIVC 是什么，以及这项 benchmark 为什么对药企早研有价值。
+
+**讲法**：
+
+AIVC 可以理解为一个从既有单细胞扰动实验中学习规律的计算模型。给它细胞基础状态、候选干预和实验条件，它尝试预测干预后的整体响应、关键差异基因和细胞分布。药物早研面对的组合非常大，不可能把所有候选、细胞类型、剂量和时间点都先做湿实验。因此我们的项目不是承诺用 AI 替代实验，而是帮助药企探索目前哪些公开模型真正可用，并建立统一评估体系，判断它们在哪些任务上能够辅助候选排序，哪些机制结论仍必须回到实验验证。最终目标是把有限实验资源优先用在更值得验证的候选上。
+"""
+    anchor = "## 第 3 页："
+    if anchor in text:
+        text = text.replace(anchor, background_notes + "\n" + anchor, 1)
+    lines = text.splitlines()
+    if lines:
+        lines[0] = "# AI 虚拟细胞 Benchmark 实习结项汇报讲稿（Henlius 模板版）"
+    text = "\n".join(lines)
+    if "\n\n---\n\n模板：" in text:
+        text = text.split("\n\n---\n\n模板：", 1)[0].rstrip()
+    text = text.replace("建议总时长：7 分 40 秒到 8 分钟。",
+                        "建议总时长：7 分 30 秒到 8 分钟。")
+    timing_updates = {
+        "第 1 页：封面（20 秒）": "第 1 页：封面（15 秒）",
+        "第 3 页：我的任务（45 秒）": "第 3 页：我的任务（40 秒）",
+        "第 4 页：三个月时间线（70 秒）": "第 4 页：三个月时间线（60 秒）",
+        "第 5 页：端到端工作流（70 秒）": "第 5 页：端到端工作流（60 秒）",
+        "第 6 页：关键难题（70 秒）": "第 6 页：关键难题（60 秒）",
+        "第 7 页：代表性结果与可信边界（90 秒）": "第 7 页：代表性结果与可信边界（80 秒）",
+        "第 8 页：交付与协作（55 秒）": "第 8 页：交付与协作（45 秒）",
+        "第 9 页：心得与下一步（55 秒）": "第 9 页：心得与下一步（45 秒）",
+    }
+    for old, new in timing_updates.items():
+        text = text.replace(old, new)
+    text = text.replace("第 5 页如时间不足", "第 6 页如时间不足")
+    text = text.replace("第 6 页是重点", "第 7 页是重点")
     text += "\n\n---\n\n模板：Henlius PPT模板_英_2026_V1.0.pptx；内容与图表保持可编辑或可复现。\n"
     NOTES_OUT.write_text(text, encoding="utf-8")
 
@@ -401,6 +495,7 @@ def main() -> None:
     prs = Presentation(str(TEMPLATE))
     remove_all_slides(prs)
     slide_cover(prs)
+    slide_background(prs)
     slide_mission(prs)
     slide_timeline(prs)
     slide_workflow(prs)
