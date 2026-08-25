@@ -1,0 +1,20 @@
+schema_version: 1
+protocol_id: parse_pbmc_native_space_supplement_v1
+role: supplementary_model_native_comparison
+rules:
+  - Evaluate each model in the gene space produced by its native pipeline.
+  - Do not interpret values across different gene spaces as a strictly fair model ranking.
+  - Always report gene count, gene-list hash, preprocessing, and output scale.
+  - Do not mix native-space distribution metrics unless the same frozen PCA is valid.
+model_spaces:
+  State_ST_HVG: common_hvg2000
+  State_ST_SE: full_protein_coding
+  CellFlow: common_hvg2000
+  PerturbDiff: common_hvg2000
+  Stack: stack_native_15012
+  Context_mean: common_hvg2000
+  Perturbation_mean: common_hvg2000
+exceptions:
+  Stack:
+    distribution_pca_status: excluded_from_strict_ranking
+    reason: native Stack genes do not match the frozen common-HVG PCA feature space

@@ -1,0 +1,33 @@
+schema_version: 1
+task_id: parse_pbmc_celltype_zeroshot
+dataset: Parse-PBMC
+task_type: unseen_context_zero_shot
+context_column: cell_type
+secondary_context_column: donor
+perturbation_column: cytokine
+control_perturbation: PBS
+seed: 42
+splits:
+  train:
+    - B Naive
+    - CD16 Mono
+    - CD4 Naive
+    - CD8 Memory
+    - CD8 Naive
+    - HSPC
+    - ILC
+    - MAIT
+    - NK
+    - NK CD56bright
+    - NKT
+    - Plasmablast
+    - Treg
+  validation: [cDC]
+  test: [B Intermediate/Memory, CD14 Mono, CD4 Memory, pDC]
+evaluation:
+  group_columns: [cell_type, cytokine]
+  control_group_columns: [cell_type]
+  primary_aggregation: heldout_context_macro
+notes:
+  - Every cell-type-cytokine condition is one evaluation unit.
+  - Controls must be matched within cell type, not pooled across cell types.

@@ -1,4 +1,6 @@
 # Raw and processed biological data
+data/
+datasets/
 *.h5ad
 *.h5
 *.hdf5
@@ -7,6 +9,8 @@
 *.zarr.zip
 
 # Model checkpoints and embeddings
+checkpoints/
+runs/
 *.ckpt
 *.pt
 *.pth
@@ -25,6 +29,8 @@ merged_real_de.csv
 **/sampled_pairs/
 
 # Runtime output and caches
+outputs/
+scratch/
 *.log
 *.nohup.log
 nohup.out
@@ -41,6 +47,7 @@ tmp/
 .env
 .env.*
 !.env.example
+configs/local/
 credentials*
 *secret*
 *token*
@@ -54,4 +61,3 @@ id_ed25519*
 Thumbs.db
 .vscode/
 .idea/
-

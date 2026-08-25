@@ -1,0 +1,28 @@
+schema_version: 1
+model_id: CellFlow
+family: CellFlow
+benchmark_role: trained_model
+gene_space:
+  output_space: common_hvg2000
+  expression_source: State_prepared_X_hvg
+representation:
+  sample_representation: X_pca
+  n_pcs: 100
+  pca_fit_scope: train_visible_cells
+  output_reconstruction: inverse_transform_to_2000_genes
+training:
+  seed: 42
+  iterations: 50000
+  batch_size: 256
+  validation_every_steps: 5000
+  learning_rate: 0.00005
+  gradient_accumulation_steps: 10
+condition_embeddings:
+  cytokine: esm2_embeddings
+  donor: donor_embeddings
+evaluation:
+  training_workflow_profile: minimal
+  final_benchmark_profile: full
+  typical_threads: 32
+provenance:
+  source: workflows/cellflow_parse_pbmc/README.md

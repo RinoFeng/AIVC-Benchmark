@@ -1,0 +1,20 @@
+schema_version: 1
+models:
+  - model_id: Context_mean
+    definition: Mean of visible non-control responses in the same target context, reused across perturbations.
+  - model_id: Perturbation_mean
+    definition: Mean perturbation delta across visible contexts, added to the target-context control mean.
+common_settings:
+  seed: 42
+  gene_space: common_hvg2000
+  use_all_available_cells: true
+  control_perturbation: PBS
+implementation:
+  high_memory_mode: true
+  processing_chunk_size: 32768
+  high_memory_load_chunk_size: 131072
+  threads: 16
+evaluation:
+  cell_eval_profile: full
+provenance:
+  source: workflows/state_parse_pbmc/baselines_st_hvg

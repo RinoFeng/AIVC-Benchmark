@@ -1,0 +1,36 @@
+schema_version: 1
+model_id: State_ST_SE
+family: State
+benchmark_role: trained_model
+gene_space:
+  input_embedding_key: X_state
+  output_space: all
+  native_space: full_protein_coding
+  common_comparison: extract_common_hvg2000
+pretraining:
+  encoding_model: State_Embedding_600M
+training:
+  seed: 42
+  max_steps: 150000
+  checkpoint_every_steps: 5000
+  validation_every_steps: 5000
+  batch_size: 32
+  learning_rate: 0.0003
+  cell_set_len: 512
+  num_workers: 16
+  validation_subsample: 0.02
+architecture:
+  hidden_dim: 768
+  batch_encoder: true
+  encoder_layers: 4
+  decoder_layers: 4
+  backbone: llama
+  attention_heads: 12
+data_loading:
+  consecutive: true
+  safe_fallback_patch: true
+prediction:
+  training_wrapper_default_run_predict: false
+  dedicated_prediction_wrappers: true
+provenance:
+  source: workflows/state_parse_pbmc/st_se/01_run_one_train_predict_full.sh

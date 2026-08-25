@@ -1,0 +1,32 @@
+schema_version: 1
+model_id: State_ST_HVG
+family: State
+benchmark_role: trained_model
+gene_space:
+  input_layer: X_hvg
+  output_space: gene
+  n_genes: 2000
+training:
+  seed: 42
+  max_steps: 150000
+  checkpoint_every_steps: 5000
+  validation_every_steps: 5000
+  batch_size: 16
+  learning_rate: 0.0003
+  cell_set_len: 256
+  num_workers: 16
+  validation_subsample: 0.02
+architecture:
+  hidden_dim: 768
+  batch_encoder: true
+  encoder_layers: 4
+  decoder_layers: 4
+  backbone: llama
+  attention_heads: 12
+data_loading:
+  consecutive: true
+prediction:
+  profile: full
+  checkpoint_preference: [best, final, last]
+provenance:
+  source: workflows/state_parse_pbmc/st_hvg/01_run_one_train_predict_full.sh

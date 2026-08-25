@@ -4,7 +4,7 @@ set -Eeuo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="$ROOT/manifests/file_inventory.tsv"
 
-printf 'tracked_path\tsize_bytes\tsha256\n' > "$OUT"
+printf 'repository_path\tsize_bytes\tsha256\n' > "$OUT"
 find "$ROOT" -type f -not -path "$ROOT/.git/*" -not -path "$OUT" -print0 \
   | sort -z \
   | while IFS= read -r -d '' file; do
@@ -15,4 +15,3 @@ find "$ROOT" -type f -not -path "$ROOT/.git/*" -not -path "$OUT" -print0 \
     done >> "$OUT"
 
 echo "Wrote $OUT"
-

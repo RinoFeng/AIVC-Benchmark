@@ -1,0 +1,48 @@
+schema_version: 1
+protocol_id: parse_pbmc_common_hvg2000_v1
+role: primary_cross_model_comparison
+gene_space:
+  name: common_hvg2000
+  n_genes: 2000
+  gene_list: artifacts/metrics_framework/frozen_pca_parse_pbmc_templates/hvg2000_column_gene_map.tsv
+  gene_list_hash: 4a1ef511791bb2cc
+  mapping_policy: map_column_index_to_gene_symbol_before_alignment
+cell_eval:
+  profile: full
+  perturbation_column: cytokine
+  control_perturbation: PBS
+de_recovery:
+  fdr_threshold: 0.05
+  min_abs_logfc: 0.0
+  top_k_values: [50, 100, 200, 500]
+  primary_fixed_k: 100
+  supplementary_fixed_k: 500
+  adaptive_k: N_real
+delta_metrics:
+  max_cells_per_group: 0
+  sign_top_k: 100
+distribution_metrics:
+  n_pcs: 50
+  max_cells_per_group: 1000
+  max_pca_fit_cells: 50000
+  mmd_subsample: 1000
+  n_sliced_projections: 128
+  min_cells_per_group: 20
+  frozen_pca_required: true
+  task_templates:
+    donor:
+      fit_policy: train_all_plus_target_controls
+      reference_cells_total: 6425549
+      reference_control_cells: 629701
+      mmd_gamma: 0.0035575852582500666
+      explained_variance_ratio_sum: 0.45722845
+    celltype:
+      fit_policy: train_all_plus_target_controls
+      reference_cells_total: 5574034
+      reference_control_cells: 629701
+      mmd_gamma: 0.003854921888775256
+      explained_variance_ratio_sum: 0.42593619
+aggregation:
+  unit: heldout_context_x_cytokine
+  primary: context_macro_mean
+  report: [condition_macro_mean, context_macro_mean, median, worst_context, bootstrap_95ci, paired_model_difference]

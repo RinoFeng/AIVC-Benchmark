@@ -1,0 +1,57 @@
+schema_version: 1
+model_id: PerturbDiff
+family: diffusion
+benchmark_role: trained_model
+gene_space:
+  input_layer: X_hvg
+  output_space: gene
+  n_genes: 2000
+architecture:
+  model: Cross_DiT_MM_DiT
+  input_dim: 2000
+  depth: 8
+  attention_heads: 8
+  qk_norm: true
+  hidden_num: [2000, 512]
+  dropout: 0.1
+  class_embedding_hidden_dim: 128
+  condition_dropout_probability: 0.5
+diffusion:
+  steps: 1000
+  noise_schedule: linear
+  gamma: 0.3
+  predict_xstart: true
+  schedule_sampler: uniform
+training:
+  seed: 42
+  max_steps: 200000
+  precision: 32-true
+  gradient_clip: 1.0
+  gradient_accumulation_steps: 4
+  micro_batch_size: 2048
+  optimizer: AdamW
+  learning_rate: 0.0002
+  betas: [0.9, 0.98]
+  epsilon: 0.00000001
+  weight_decay: 0.01
+  scheduler: cosine
+  warmup_steps: 200
+  min_lr_ratio: 0.1
+  cell_set_len: 256
+  num_workers: 8
+  prefetch_factor: 12
+loss:
+  mmd_enabled: true
+  mmd_factor: 1.0
+  mse_enabled: true
+ema:
+  decay: 0.99
+  donor_update_every_steps: 10
+  celltype_update_every_steps: 100
+condition_encoding:
+  perturbation: onehot
+  cell_type: LLM
+  batch: onehot
+provenance:
+  source: external_training_logs_not_distributed
+  note: Actual recorded trainer configuration is authoritative over run-directory names.

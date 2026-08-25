@@ -1,0 +1,46 @@
+schema_version: 1
+model_id: Stack
+family: Stack
+benchmark_role: fine_tuned_model
+gene_space:
+  native_gene_count: 15012
+  common_comparison: intersection_with_common_hvg2000
+checkpoint:
+  base: bc_large.ckpt
+input_sampling:
+  sample_size: 512
+  batch_size: 8
+  replacement_ratio: 0.75
+  validation_ratio: 0.2
+  test_ratio: 0.0
+  minimum_cells_per_group: 512
+  seed: 42
+training:
+  max_epochs: 8
+  gpus: 1
+  effective_learning_rate: 0.0001
+  effective_weight_decay: 0.0001
+  cosine_t_max: 20
+  cosine_eta_min: 0.000001
+  warmup_epochs: 0
+architecture:
+  n_cells: 512
+  n_genes: 15012
+  attention_heads: 8
+  hidden_dim: 100
+  layers: 9
+  projection_dim: 64
+  token_dim: 16
+  kept_cells: 128
+  dropout: 0.0
+  mask_rate_range: [0.1, 0.8]
+  sliced_wasserstein_weight: 0.01
+benchmark_adjustments:
+  reason: Prompt-query generation produces prediction counts that differ from real cells.
+  matching: real_stratified_pred_real_count_matching
+  donor_strata: [donor, cell_type, cytokine]
+  celltype_strata: [cell_type, donor, cytokine]
+  strict_common_pca_distribution: false
+provenance:
+  source: external_stack_hparams_and_run_scripts_not_distributed
+  discrepancy_note: A separate fine-tune YAML exists, but generated checkpoint hparams are treated as effective.

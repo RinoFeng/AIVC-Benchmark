@@ -1,0 +1,20 @@
+schema_version: 1
+task_id: parse_pbmc_donor_zeroshot
+dataset: Parse-PBMC
+task_type: unseen_context_zero_shot
+context_column: donor
+secondary_context_column: cell_type
+perturbation_column: cytokine
+control_perturbation: PBS
+seed: 42
+splits:
+  train: [Donor2, Donor5, Donor7, Donor8, Donor9, Donor10, Donor11, Donor12]
+  validation: [Donor1]
+  test: [Donor3, Donor4, Donor6]
+evaluation:
+  group_columns: [donor, cytokine]
+  control_group_columns: [donor]
+  primary_aggregation: heldout_context_macro
+notes:
+  - Every donor-cytokine condition is one evaluation unit.
+  - Controls must be matched within donor, not pooled across donors.
