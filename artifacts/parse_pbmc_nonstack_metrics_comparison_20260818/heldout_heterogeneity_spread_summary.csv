@@ -1,0 +1,39 @@
+task,model,metric,heldout_range,heldout_sd,n_heldout
+donor,CellFlow,pearson_delta,0.25578758483830666,0.12869916159162256,3
+donor,Context mean,pearson_delta,0.17996695767722073,0.09799767046852517,3
+donor,PerturbDiff,pearson_delta,0.12475617592556551,0.062383487711352305,3
+donor,Perturbation mean,pearson_delta,0.061276808292510115,0.031190847632758468,3
+donor,ST+HVG,pearson_delta,0.17717194695146746,0.09561801428494246,3
+donor,CellFlow,delta_cosine_similarity,0.2551692658313228,0.12909440454728122,3
+donor,Context mean,delta_cosine_similarity,0.17855972232918516,0.09728685728257655,3
+donor,PerturbDiff,delta_cosine_similarity,0.11825729812418652,0.05957863306157196,3
+donor,Perturbation mean,delta_cosine_similarity,0.0647964777296436,0.033061408641158335,3
+donor,ST+HVG,delta_cosine_similarity,0.18061475719353218,0.09754290466906278,3
+donor,CellFlow,energy_distance_pca,0.3255186292860243,0.1774638408623057,3
+donor,Context mean,energy_distance_pca,1.7303471035427522,0.8721451246654413,3
+donor,PerturbDiff,energy_distance_pca,1.099518934885661,0.5497683797222637,3
+donor,Perturbation mean,energy_distance_pca,2.8227992163764104,1.4184187737200402,3
+donor,ST+HVG,energy_distance_pca,0.349699624379476,0.18269941090870623,3
+donor,CellFlow,covariance_corr_pca,0.36281438388923004,0.18159245533913082,3
+donor,PerturbDiff,covariance_corr_pca,0.5012743698740512,0.26040012406356716,3
+donor,Perturbation mean,covariance_corr_pca,0.05626570318939264,0.028136170805080647,3
+donor,ST+HVG,covariance_corr_pca,0.1866477657704919,0.10142949636628489,3
+celltype,CellFlow,pearson_delta,0.1627731707168604,0.06806568426437609,4
+celltype,Context mean,pearson_delta,0.12755604922855915,0.06108517425411723,4
+celltype,PerturbDiff,pearson_delta,0.19242928355122513,0.08920985159131747,4
+celltype,Perturbation mean,pearson_delta,0.20969536601630534,0.08846392582472269,4
+celltype,ST+HVG,pearson_delta,0.10597456805959485,0.0483665237319116,4
+celltype,CellFlow,delta_cosine_similarity,0.1522355070898434,0.06465952107025738,4
+celltype,Context mean,delta_cosine_similarity,0.1275965563640534,0.061111934233655164,4
+celltype,PerturbDiff,delta_cosine_similarity,0.18877319279553256,0.08895356222301337,4
+celltype,Perturbation mean,delta_cosine_similarity,0.2116173811650341,0.08858781943636523,4
+celltype,ST+HVG,delta_cosine_similarity,0.10528032233048557,0.047988070223444916,4
+celltype,CellFlow,energy_distance_pca,7.159064755457618,3.338262973012123,4
+celltype,Context mean,energy_distance_pca,1.5246393912740417,0.7041310308897772,4
+celltype,PerturbDiff,energy_distance_pca,1.9139132039526134,1.033325274263592,4
+celltype,Perturbation mean,energy_distance_pca,1.0166148011901703,0.48571157449012897,4
+celltype,ST+HVG,energy_distance_pca,1.6682784080505373,0.741884993126394,4
+celltype,CellFlow,covariance_corr_pca,0.2968023929699664,0.13243004845429504,4
+celltype,PerturbDiff,covariance_corr_pca,0.6191929760767271,0.2685651916888986,4
+celltype,Perturbation mean,covariance_corr_pca,0.18080879589601617,0.08453466726971677,4
+celltype,ST+HVG,covariance_corr_pca,0.39490321282303054,0.1701397207609599,4

@@ -1,0 +1,451 @@
+{
+  "slide-01": {
+    "shape-012": {
+      "name": "TextBox 12",
+      "text": "\u2192",
+      "bounds_in": {
+        "x": 2.56,
+        "y": 2.6,
+        "w": 0.35,
+        "h": 0.3
+      },
+      "overflow": {
+        "overflow_inches": 0.179
+      }
+    },
+    "shape-014": {
+      "name": "TextBox 14",
+      "text": "\u6c42\u5747\u503c\u000b\u03bccontext",
+      "bounds_in": {
+        "x": 3.1,
+        "y": 2.57,
+        "w": 1.0,
+        "h": 0.4
+      },
+      "overflow": {
+        "overflow_inches": 0.13
+      }
+    },
+    "shape-015": {
+      "name": "TextBox 15",
+      "text": "\u2192",
+      "bounds_in": {
+        "x": 4.29,
+        "y": 2.6,
+        "w": 0.35,
+        "h": 0.3
+      },
+      "overflow": {
+        "overflow_inches": 0.179
+      }
+    },
+    "shape-022": {
+      "name": "TextBox 22",
+      "text": "\u2192",
+      "bounds_in": {
+        "x": 2.57,
+        "y": 4.31,
+        "w": 0.35,
+        "h": 0.3
+      },
+      "overflow": {
+        "overflow_inches": 0.179
+      }
+    },
+    "shape-025": {
+      "name": "TextBox 25",
+      "text": "\u2192",
+      "bounds_in": {
+        "x": 4.44,
+        "y": 4.31,
+        "w": 0.35,
+        "h": 0.3
+      },
+      "overflow": {
+        "overflow_inches": 0.179
+      }
+    },
+    "shape-036": {
+      "name": "TextBox 36",
+      "text": "2,000 HVG\u000b\u8868\u8fbe",
+      "bounds_in": {
+        "x": 7.24,
+        "y": 2.62,
+        "w": 1.12,
+        "h": 0.39
+      },
+      "overflow": {
+        "overflow_inches": 0.14
+      }
+    },
+    "shape-037": {
+      "name": "TextBox 37",
+      "text": "\u2192",
+      "bounds_in": {
+        "x": 8.54,
+        "y": 2.64,
+        "w": 0.32,
+        "h": 0.28
+      },
+      "overflow": {
+        "overflow_inches": 0.182
+      }
+    },
+    "shape-039": {
+      "name": "TextBox 39",
+      "text": "State\u000b\u6a21\u578b",
+      "bounds_in": {
+        "x": 9.05,
+        "y": 2.62,
+        "w": 0.96,
+        "h": 0.39
+      },
+      "overflow": {
+        "overflow_inches": 0.14
+      }
+    },
+    "shape-040": {
+      "name": "TextBox 40",
+      "text": "\u2192",
+      "bounds_in": {
+        "x": 10.18,
+        "y": 2.64,
+        "w": 0.32,
+        "h": 0.28
+      },
+      "overflow": {
+        "overflow_inches": 0.182
+      }
+    },
+    "shape-047": {
+      "name": "TextBox 47",
+      "text": "\u2192",
+      "bounds_in": {
+        "x": 8.5,
+        "y": 4.38,
+        "w": 0.27,
+        "h": 0.26
+      },
+      "overflow": {
+        "overflow_inches": 0.185
+      }
+    },
+    "shape-050": {
+      "name": "TextBox 50",
+      "text": "\u2192",
+      "bounds_in": {
+        "x": 10.17,
+        "y": 4.38,
+        "w": 0.27,
+        "h": 0.26
+      },
+      "overflow": {
+        "overflow_inches": 0.185
+      }
+    },
+    "shape-058": {
+      "name": "TextBox 58",
+      "text": "Baseline \u516c\u5f0f\u6765\u81ea State official mean baselines\uff1bST+SE \u4e3b\u8868\u4f7f\u7528 common 2000HVG \u5bf9\u9f50\u7ed3\u679c",
+      "bounds_in": {
+        "x": 0.58,
+        "y": 7.13,
+        "w": 10.6,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-059",
+          "overlap_inches": 0.18
+        }
+      ]
+    },
+    "shape-059": {
+      "name": "TextBox 59",
+      "text": "Ziyao section | 2026-08-25",
+      "bounds_in": {
+        "x": 10.9,
+        "y": 7.13,
+        "w": 1.85,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-058",
+          "overlap_inches": 0.18
+        }
+      ]
+    }
+  },
+  "slide-02": {
+    "shape-028": {
+      "name": "TextBox 28",
+      "text": "\u5206\u5c42\u989c\u8272\uff1a\u9752=\u6270\u52a8\u8bc6\u522b\uff5c\u84dd=\u6548\u5e94\u6062\u590d\uff5c\u6a59=\u5173\u952e\u57fa\u56e0\u8bc6\u522b\uff5c\u7ea2=\u5206\u5e03\u9884\u6d4b\uff1bStack \u7684 4 \u4e2a PCA \u5206\u5e03\u6307\u6807\u4e3a N/A",
+      "bounds_in": {
+        "x": 0.58,
+        "y": 7.13,
+        "w": 10.6,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-029",
+          "overlap_inches": 0.18
+        }
+      ]
+    },
+    "shape-029": {
+      "name": "TextBox 29",
+      "text": "Ziyao section | 2026-08-25",
+      "bounds_in": {
+        "x": 10.9,
+        "y": 7.13,
+        "w": 1.85,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-028",
+          "overlap_inches": 0.18
+        }
+      ]
+    }
+  },
+  "slide-03": {
+    "shape-025": {
+      "name": "TextBox 25",
+      "text": "\u5206\u5c42\u989c\u8272\uff1a\u9752=\u6270\u52a8\u8bc6\u522b\uff5c\u84dd=\u6548\u5e94\u6062\u590d\uff5c\u6a59=\u5173\u952e\u57fa\u56e0\u8bc6\u522b\uff5c\u7ea2=\u5206\u5e03\u9884\u6d4b\uff1b\u67f1=\u5747\u503c\uff0c\u70b9=Donor3/4/6\uff0c\u7ebf=\u6ce2\u52a8",
+      "bounds_in": {
+        "x": 0.58,
+        "y": 7.13,
+        "w": 10.6,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-026",
+          "overlap_inches": 0.18
+        }
+      ]
+    },
+    "shape-026": {
+      "name": "TextBox 26",
+      "text": "Ziyao section | 2026-08-25",
+      "bounds_in": {
+        "x": 10.9,
+        "y": 7.13,
+        "w": 1.85,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-025",
+          "overlap_inches": 0.18
+        }
+      ]
+    }
+  },
+  "slide-04": {
+    "shape-025": {
+      "name": "TextBox 25",
+      "text": "\u5206\u5c42\u989c\u8272\uff1a\u9752=\u6270\u52a8\u8bc6\u522b\uff5c\u84dd=\u6548\u5e94\u6062\u590d\uff5c\u6a59=\u5173\u952e\u57fa\u56e0\u8bc6\u522b\uff5c\u7ea2=\u5206\u5e03\u9884\u6d4b\uff1b\u4e3b\u56fe=common 2000HVG",
+      "bounds_in": {
+        "x": 0.58,
+        "y": 7.13,
+        "w": 10.6,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-026",
+          "overlap_inches": 0.18
+        }
+      ]
+    },
+    "shape-026": {
+      "name": "TextBox 26",
+      "text": "Ziyao section | 2026-08-25",
+      "bounds_in": {
+        "x": 10.9,
+        "y": 7.13,
+        "w": 1.85,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-025",
+          "overlap_inches": 0.18
+        }
+      ]
+    }
+  },
+  "slide-05": {
+    "shape-017": {
+      "name": "TextBox 17",
+      "text": "\u539f\u56fe\u590d\u7528 | N_real \u4e2d\u4f4d\u6570\uff1adonor 658\uff0ccelltype 497\uff1bDE \u4e3b\u8868\u9700\u8054\u5408\u65b9\u5411\u4e0e PR-AUC",
+      "bounds_in": {
+        "x": 0.58,
+        "y": 7.13,
+        "w": 10.6,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-018",
+          "overlap_inches": 0.18
+        }
+      ]
+    },
+    "shape-018": {
+      "name": "TextBox 18",
+      "text": "Ziyao section | 2026-08-25",
+      "bounds_in": {
+        "x": 10.9,
+        "y": 7.13,
+        "w": 1.85,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-017",
+          "overlap_inches": 0.18
+        }
+      ]
+    }
+  },
+  "slide-06": {
+    "shape-014": {
+      "name": "TextBox 14",
+      "text": "\u539f\u56fe\u590d\u7528 | \u6a2a\u8f74=\u771f\u5b9e\u54cd\u5e94\u5f3a\u5ea6\uff1b\u6bcf\u4e2a\u70b9=\u6a21\u578b \u00d7 held-out context \u00d7 cytokine",
+      "bounds_in": {
+        "x": 0.58,
+        "y": 7.13,
+        "w": 10.6,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-015",
+          "overlap_inches": 0.18
+        }
+      ]
+    },
+    "shape-015": {
+      "name": "TextBox 15",
+      "text": "Ziyao section | 2026-08-25",
+      "bounds_in": {
+        "x": 10.9,
+        "y": 7.13,
+        "w": 1.85,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-014",
+          "overlap_inches": 0.18
+        }
+      ]
+    }
+  },
+  "slide-07": {
+    "shape-029": {
+      "name": "TextBox 29",
+      "text": "common 2000HVG | \u7bb1\u7ebf\u56fe\u6309 ST+SE \u662f\u5426\u8d85\u8fc7\u8f83\u5f3a baseline \u5206\u7ec4\uff1b\u70b9=cytokine\uff1b\u68c0\u9a8c=Mann-Whitney + BH-FDR",
+      "bounds_in": {
+        "x": 0.58,
+        "y": 7.13,
+        "w": 10.6,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-030",
+          "overlap_inches": 0.18
+        }
+      ]
+    },
+    "shape-030": {
+      "name": "TextBox 30",
+      "text": "Ziyao section | 2026-08-25",
+      "bounds_in": {
+        "x": 10.9,
+        "y": 7.13,
+        "w": 1.85,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-029",
+          "overlap_inches": 0.18
+        }
+      ]
+    }
+  },
+  "slide-08": {
+    "shape-068": {
+      "name": "TextBox 68",
+      "text": "common 2000HVG \u7528\u4e8e\u516c\u5e73\u4e3b\u6392\u540d\uff1bnative-space\u3001Stack matched \u548c\u7f3a\u5931\u6a21\u5757\u5355\u72ec\u6807\u6ce8",
+      "bounds_in": {
+        "x": 0.58,
+        "y": 7.13,
+        "w": 10.6,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-069",
+          "overlap_inches": 0.18
+        }
+      ]
+    },
+    "shape-069": {
+      "name": "TextBox 69",
+      "text": "Ziyao section | 2026-08-25",
+      "bounds_in": {
+        "x": 10.9,
+        "y": 7.13,
+        "w": 1.85,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-068",
+          "overlap_inches": 0.18
+        }
+      ]
+    }
+  },
+  "slide-09": {
+    "shape-043": {
+      "name": "TextBox 43",
+      "text": "\u9996\u4e2a\u95ed\u73af\uff1aleave-patient-out\uff1b\u540e\u7eed\u6269\u5c55\u65b0\u9776\u70b9\u3001\u836f\u7269\u91cd\u5b9a\u4f4d\u548c\u7ec4\u5408\u6cbb\u7597",
+      "bounds_in": {
+        "x": 0.58,
+        "y": 7.13,
+        "w": 10.6,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-044",
+          "overlap_inches": 0.18
+        }
+      ]
+    },
+    "shape-044": {
+      "name": "TextBox 44",
+      "text": "Ziyao section | 2026-08-25",
+      "bounds_in": {
+        "x": 10.9,
+        "y": 7.13,
+        "w": 1.85,
+        "h": 0.18
+      },
+      "overlap": [
+        {
+          "with": "shape-043",
+          "overlap_inches": 0.18
+        }
+      ]
+    }
+  }
+}

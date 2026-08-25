@@ -1,0 +1,13 @@
+task,metric,outcome,factor,spearman_rho,n_cytokines
+donor,pearson_delta,gain_over_best_baseline,training_cells,0.11758701727480451,90
+donor,pearson_delta,gain_over_best_baseline,test_cells,-0.07236284314936,90
+donor,pearson_delta,gain_over_best_baseline,real_DEG_count,0.4389778119879629,90
+celltype,pearson_delta,gain_over_best_baseline,training_cells,-0.013145655842285055,90
+celltype,pearson_delta,gain_over_best_baseline,test_cells,-0.04187348232292053,90
+celltype,pearson_delta,gain_over_best_baseline,real_DEG_count,0.024233743678972176,90
+donor,signed_recovery_at_100,gain_over_best_baseline,training_cells,0.02004734002796826,90
+donor,signed_recovery_at_100,gain_over_best_baseline,test_cells,-0.04226801646767982,90
+donor,signed_recovery_at_100,gain_over_best_baseline,real_DEG_count,0.34802511608306946,90
+celltype,signed_recovery_at_100,gain_over_best_baseline,training_cells,-0.33639735920756997,90
+celltype,signed_recovery_at_100,gain_over_best_baseline,test_cells,-0.15451555647595872,90
+celltype,signed_recovery_at_100,gain_over_best_baseline,real_DEG_count,-0.011534471842985665,90

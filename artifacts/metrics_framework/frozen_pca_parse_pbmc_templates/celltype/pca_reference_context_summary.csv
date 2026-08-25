@@ -1,0 +1,19 @@
+task,context_col,context,split_role,n_cells,n_control,n_perturbed,n_reference_cells
+celltype,cell_type,B Intermediate/Memory,test,326661,21350,305311,21350
+celltype,cell_type,B Naive,train,625239,41445,583794,625239
+celltype,cell_type,CD14 Mono,test,1582568,110999,1471569,110999
+celltype,cell_type,CD16 Mono,train,232755,16710,216045,232755
+celltype,cell_type,CD4 Memory,test,2376445,152889,2223556,152889
+celltype,cell_type,CD4 Naive,train,1725983,108139,1617844,1725983
+celltype,cell_type,CD8 Memory,train,757585,47563,710022,757585
+celltype,cell_type,CD8 Naive,train,619816,37922,581894,619816
+celltype,cell_type,HSPC,train,17322,1035,16287,17322
+celltype,cell_type,ILC,train,8356,510,7846,8356
+celltype,cell_type,MAIT,train,322923,21539,301384,322923
+celltype,cell_type,NK,train,512565,33085,479480,512565
+celltype,cell_type,NK CD56bright,train,125729,7870,117859,125729
+celltype,cell_type,NKT,train,158017,9977,148040,158017
+celltype,cell_type,Plasmablast,train,5876,403,5473,5876
+celltype,cell_type,Treg,train,168248,9883,158365,168248
+celltype,cell_type,cDC,val,112944,7109,105835,7109
+celltype,cell_type,pDC,test,18942,1273,17669,1273

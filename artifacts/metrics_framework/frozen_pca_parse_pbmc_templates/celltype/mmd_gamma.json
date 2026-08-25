@@ -1,0 +1,6 @@
+{
+  "mmd_gamma": 0.003854921888775256,
+  "mmd_gamma_source": "reference_pca_median_heuristic",
+  "mmd_gamma_n_cells": 5000,
+  "mmd_gamma_median_sqdist": 129.7043142316055
+}

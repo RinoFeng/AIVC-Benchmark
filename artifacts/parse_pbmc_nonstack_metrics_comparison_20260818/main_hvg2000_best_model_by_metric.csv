@@ -1,0 +1,23 @@
+task,layer,metric,best_model,best_value
+celltype,Perturbation identity,discrimination_score_cosine,PerturbDiff,0.8327777777777777
+celltype,Global effect,pearson_delta,PerturbDiff,0.3036262702983536
+celltype,Global effect,spearman_delta,PerturbDiff,0.1662112746537264
+celltype,Global effect,delta_cosine_similarity,PerturbDiff,0.3028678517770314
+celltype,Global effect,abs_log2_delta_norm_ratio,ST+HVG,0.9663552863737754
+celltype,DEG recovery,overlap_at_100,Perturbation mean,0.1851388888888888
+celltype,DEG recovery,signed_recovery_at_100,Perturbation mean,0.1338333333333333
+celltype,DEG recovery,recovery_at_N_real,Perturbation mean,0.3710659756113065
+celltype,Distribution recovery,energy_distance_pca,Perturbation mean,0.5814776887905584
+celltype,Distribution recovery,mmd_rbf_pca,Context mean,0.0235668867188048
+celltype,Distribution recovery,covariance_corr_pca,Perturbation mean,0.7839059004085023
+donor,Perturbation identity,discrimination_score_cosine,ST+HVG,0.7776954732510287
+donor,Global effect,pearson_delta,ST+HVG,0.2809592112660494
+donor,Global effect,spearman_delta,ST+HVG,0.2016782528072389
+donor,Global effect,delta_cosine_similarity,ST+HVG,0.2811259248323189
+donor,Global effect,abs_log2_delta_norm_ratio,ST+HVG,0.5467402667787387
+donor,DEG recovery,overlap_at_100,CellFlow,0.2014074074074074
+donor,DEG recovery,signed_recovery_at_100,CellFlow,0.1459629629629629
+donor,DEG recovery,recovery_at_N_real,ST+HVG,0.474392990869173
+donor,Distribution recovery,energy_distance_pca,CellFlow,0.4497792950382939
+donor,Distribution recovery,mmd_rbf_pca,CellFlow,0.0184278901877688
+donor,Distribution recovery,covariance_corr_pca,ST+HVG,0.8584319297139117

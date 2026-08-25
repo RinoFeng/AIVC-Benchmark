@@ -1,0 +1,1260 @@
+task,heldout,cytokine,metric,n_real_de,source_scope
+celltype,B Intermediate-Memory,4-1BBL,n_real_sig,66.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,ADSF,n_real_sig,363.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,APRIL,n_real_sig,188.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,BAFF,n_real_sig,298.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,C3a,n_real_sig,127.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,C5a,n_real_sig,160.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,CD27L,n_real_sig,136.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,CD30L,n_real_sig,357.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,CD40L,n_real_sig,579.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,CT-1,n_real_sig,766.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,Decorin,n_real_sig,147.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,EGF,n_real_sig,470.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,EPO,n_real_sig,243.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,FGF-beta,n_real_sig,249.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,FLT3L,n_real_sig,114.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,FasL,n_real_sig,267.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,G-CSF,n_real_sig,599.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,GDNF,n_real_sig,167.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,GITRL,n_real_sig,205.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,GM-CSF,n_real_sig,584.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,HGF,n_real_sig,99.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IFN-alpha1,n_real_sig,455.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IFN-beta,n_real_sig,756.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IFN-epsilon,n_real_sig,282.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IFN-gamma,n_real_sig,417.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IFN-lambda1,n_real_sig,411.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IFN-lambda2,n_real_sig,309.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IFN-lambda3,n_real_sig,420.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IFN-omega,n_real_sig,854.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IGF-1,n_real_sig,133.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-1-alpha,n_real_sig,257.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-1-beta,n_real_sig,648.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-10,n_real_sig,660.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-11,n_real_sig,163.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-12,n_real_sig,576.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-13,n_real_sig,624.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-15,n_real_sig,732.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-16,n_real_sig,190.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-17A,n_real_sig,213.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-17B,n_real_sig,193.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-17C,n_real_sig,134.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-17D,n_real_sig,171.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-17E,n_real_sig,150.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-17F,n_real_sig,62.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-18,n_real_sig,342.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-19,n_real_sig,780.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-1Ra,n_real_sig,452.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-2,n_real_sig,648.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-20,n_real_sig,150.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-21,n_real_sig,487.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-22,n_real_sig,253.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-23,n_real_sig,190.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-24,n_real_sig,151.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-26,n_real_sig,104.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-27,n_real_sig,152.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-3,n_real_sig,301.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-31,n_real_sig,132.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-32-beta,n_real_sig,677.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-33,n_real_sig,350.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-34,n_real_sig,337.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-35,n_real_sig,97.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-36-alpha,n_real_sig,185.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-36Ra,n_real_sig,168.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-4,n_real_sig,898.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-5,n_real_sig,114.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-6,n_real_sig,262.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-7,n_real_sig,813.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-8,n_real_sig,55.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,IL-9,n_real_sig,294.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,LIF,n_real_sig,89.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,LIGHT,n_real_sig,586.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,LT-alpha1-beta2,n_real_sig,298.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,LT-alpha2-beta1,n_real_sig,58.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,Leptin,n_real_sig,331.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,M-CSF,n_real_sig,108.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,Noggin,n_real_sig,616.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,OSM,n_real_sig,111.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,OX40L,n_real_sig,558.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,PRL,n_real_sig,181.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,PSPN,n_real_sig,100.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,RANKL,n_real_sig,158.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,SCF,n_real_sig,176.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,TGF-beta1,n_real_sig,177.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,TL1A,n_real_sig,362.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,TNF-alpha,n_real_sig,251.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,TPO,n_real_sig,88.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,TRAIL,n_real_sig,145.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,TSLP,n_real_sig,252.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,TWEAK,n_real_sig,96.0,common_hvg2000_standard
+celltype,B Intermediate-Memory,VEGF,n_real_sig,84.0,common_hvg2000_standard
+celltype,CD14 Mono,4-1BBL,n_real_sig,594.0,common_hvg2000_standard
+celltype,CD14 Mono,ADSF,n_real_sig,1078.0,common_hvg2000_standard
+celltype,CD14 Mono,APRIL,n_real_sig,661.0,common_hvg2000_standard
+celltype,CD14 Mono,BAFF,n_real_sig,546.0,common_hvg2000_standard
+celltype,CD14 Mono,C3a,n_real_sig,491.0,common_hvg2000_standard
+celltype,CD14 Mono,C5a,n_real_sig,1275.0,common_hvg2000_standard
+celltype,CD14 Mono,CD27L,n_real_sig,653.0,common_hvg2000_standard
+celltype,CD14 Mono,CD30L,n_real_sig,857.0,common_hvg2000_standard
+celltype,CD14 Mono,CD40L,n_real_sig,644.0,common_hvg2000_standard
+celltype,CD14 Mono,CT-1,n_real_sig,1309.0,common_hvg2000_standard
+celltype,CD14 Mono,Decorin,n_real_sig,590.0,common_hvg2000_standard
+celltype,CD14 Mono,EGF,n_real_sig,1019.0,common_hvg2000_standard
+celltype,CD14 Mono,EPO,n_real_sig,863.0,common_hvg2000_standard
+celltype,CD14 Mono,FGF-beta,n_real_sig,615.0,common_hvg2000_standard
+celltype,CD14 Mono,FLT3L,n_real_sig,449.0,common_hvg2000_standard
+celltype,CD14 Mono,FasL,n_real_sig,880.0,common_hvg2000_standard
+celltype,CD14 Mono,G-CSF,n_real_sig,1137.0,common_hvg2000_standard
+celltype,CD14 Mono,GDNF,n_real_sig,714.0,common_hvg2000_standard
+celltype,CD14 Mono,GITRL,n_real_sig,962.0,common_hvg2000_standard
+celltype,CD14 Mono,GM-CSF,n_real_sig,1245.0,common_hvg2000_standard
+celltype,CD14 Mono,HGF,n_real_sig,652.0,common_hvg2000_standard
+celltype,CD14 Mono,IFN-alpha1,n_real_sig,945.0,common_hvg2000_standard
+celltype,CD14 Mono,IFN-beta,n_real_sig,1355.0,common_hvg2000_standard
+celltype,CD14 Mono,IFN-epsilon,n_real_sig,750.0,common_hvg2000_standard
+celltype,CD14 Mono,IFN-gamma,n_real_sig,1176.0,common_hvg2000_standard
+celltype,CD14 Mono,IFN-lambda1,n_real_sig,882.0,common_hvg2000_standard
+celltype,CD14 Mono,IFN-lambda2,n_real_sig,612.0,common_hvg2000_standard
+celltype,CD14 Mono,IFN-lambda3,n_real_sig,867.0,common_hvg2000_standard
+celltype,CD14 Mono,IFN-omega,n_real_sig,1504.0,common_hvg2000_standard
+celltype,CD14 Mono,IGF-1,n_real_sig,583.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-1-alpha,n_real_sig,957.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-1-beta,n_real_sig,1174.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-10,n_real_sig,1197.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-11,n_real_sig,732.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-12,n_real_sig,1130.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-13,n_real_sig,1515.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-15,n_real_sig,1174.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-16,n_real_sig,916.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-17A,n_real_sig,821.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-17B,n_real_sig,816.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-17C,n_real_sig,628.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-17D,n_real_sig,588.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-17E,n_real_sig,745.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-17F,n_real_sig,499.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-18,n_real_sig,857.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-19,n_real_sig,1207.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-1Ra,n_real_sig,933.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-2,n_real_sig,1161.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-20,n_real_sig,511.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-21,n_real_sig,877.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-22,n_real_sig,795.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-23,n_real_sig,715.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-24,n_real_sig,818.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-26,n_real_sig,699.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-27,n_real_sig,642.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-3,n_real_sig,1191.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-31,n_real_sig,668.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-32-beta,n_real_sig,1583.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-33,n_real_sig,977.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-34,n_real_sig,862.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-35,n_real_sig,634.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-36-alpha,n_real_sig,913.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-36Ra,n_real_sig,631.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-4,n_real_sig,1501.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-5,n_real_sig,587.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-6,n_real_sig,1062.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-7,n_real_sig,1301.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-8,n_real_sig,515.0,common_hvg2000_standard
+celltype,CD14 Mono,IL-9,n_real_sig,793.0,common_hvg2000_standard
+celltype,CD14 Mono,LIF,n_real_sig,496.0,common_hvg2000_standard
+celltype,CD14 Mono,LIGHT,n_real_sig,902.0,common_hvg2000_standard
+celltype,CD14 Mono,LT-alpha1-beta2,n_real_sig,883.0,common_hvg2000_standard
+celltype,CD14 Mono,LT-alpha2-beta1,n_real_sig,548.0,common_hvg2000_standard
+celltype,CD14 Mono,Leptin,n_real_sig,728.0,common_hvg2000_standard
+celltype,CD14 Mono,M-CSF,n_real_sig,1113.0,common_hvg2000_standard
+celltype,CD14 Mono,Noggin,n_real_sig,922.0,common_hvg2000_standard
+celltype,CD14 Mono,OSM,n_real_sig,531.0,common_hvg2000_standard
+celltype,CD14 Mono,OX40L,n_real_sig,1179.0,common_hvg2000_standard
+celltype,CD14 Mono,PRL,n_real_sig,585.0,common_hvg2000_standard
+celltype,CD14 Mono,PSPN,n_real_sig,589.0,common_hvg2000_standard
+celltype,CD14 Mono,RANKL,n_real_sig,565.0,common_hvg2000_standard
+celltype,CD14 Mono,SCF,n_real_sig,918.0,common_hvg2000_standard
+celltype,CD14 Mono,TGF-beta1,n_real_sig,799.0,common_hvg2000_standard
+celltype,CD14 Mono,TL1A,n_real_sig,880.0,common_hvg2000_standard
+celltype,CD14 Mono,TNF-alpha,n_real_sig,845.0,common_hvg2000_standard
+celltype,CD14 Mono,TPO,n_real_sig,679.0,common_hvg2000_standard
+celltype,CD14 Mono,TRAIL,n_real_sig,898.0,common_hvg2000_standard
+celltype,CD14 Mono,TSLP,n_real_sig,916.0,common_hvg2000_standard
+celltype,CD14 Mono,TWEAK,n_real_sig,506.0,common_hvg2000_standard
+celltype,CD14 Mono,VEGF,n_real_sig,581.0,common_hvg2000_standard
+celltype,CD4 Memory,4-1BBL,n_real_sig,292.0,common_hvg2000_standard
+celltype,CD4 Memory,ADSF,n_real_sig,1324.0,common_hvg2000_standard
+celltype,CD4 Memory,APRIL,n_real_sig,793.0,common_hvg2000_standard
+celltype,CD4 Memory,BAFF,n_real_sig,613.0,common_hvg2000_standard
+celltype,CD4 Memory,C3a,n_real_sig,707.0,common_hvg2000_standard
+celltype,CD4 Memory,C5a,n_real_sig,755.0,common_hvg2000_standard
+celltype,CD4 Memory,CD27L,n_real_sig,519.0,common_hvg2000_standard
+celltype,CD4 Memory,CD30L,n_real_sig,1080.0,common_hvg2000_standard
+celltype,CD4 Memory,CD40L,n_real_sig,268.0,common_hvg2000_standard
+celltype,CD4 Memory,CT-1,n_real_sig,1438.0,common_hvg2000_standard
+celltype,CD4 Memory,Decorin,n_real_sig,753.0,common_hvg2000_standard
+celltype,CD4 Memory,EGF,n_real_sig,1319.0,common_hvg2000_standard
+celltype,CD4 Memory,EPO,n_real_sig,1004.0,common_hvg2000_standard
+celltype,CD4 Memory,FGF-beta,n_real_sig,739.0,common_hvg2000_standard
+celltype,CD4 Memory,FLT3L,n_real_sig,866.0,common_hvg2000_standard
+celltype,CD4 Memory,FasL,n_real_sig,944.0,common_hvg2000_standard
+celltype,CD4 Memory,G-CSF,n_real_sig,1316.0,common_hvg2000_standard
+celltype,CD4 Memory,GDNF,n_real_sig,652.0,common_hvg2000_standard
+celltype,CD4 Memory,GITRL,n_real_sig,1013.0,common_hvg2000_standard
+celltype,CD4 Memory,GM-CSF,n_real_sig,887.0,common_hvg2000_standard
+celltype,CD4 Memory,HGF,n_real_sig,581.0,common_hvg2000_standard
+celltype,CD4 Memory,IFN-alpha1,n_real_sig,734.0,common_hvg2000_standard
+celltype,CD4 Memory,IFN-beta,n_real_sig,1187.0,common_hvg2000_standard
+celltype,CD4 Memory,IFN-epsilon,n_real_sig,515.0,common_hvg2000_standard
+celltype,CD4 Memory,IFN-gamma,n_real_sig,977.0,common_hvg2000_standard
+celltype,CD4 Memory,IFN-lambda1,n_real_sig,1066.0,common_hvg2000_standard
+celltype,CD4 Memory,IFN-lambda2,n_real_sig,558.0,common_hvg2000_standard
+celltype,CD4 Memory,IFN-lambda3,n_real_sig,959.0,common_hvg2000_standard
+celltype,CD4 Memory,IFN-omega,n_real_sig,1114.0,common_hvg2000_standard
+celltype,CD4 Memory,IGF-1,n_real_sig,483.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-1-alpha,n_real_sig,666.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-1-beta,n_real_sig,1335.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-10,n_real_sig,1240.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-11,n_real_sig,1118.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-12,n_real_sig,1114.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-13,n_real_sig,1319.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-15,n_real_sig,1161.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-16,n_real_sig,698.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-17A,n_real_sig,878.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-17B,n_real_sig,787.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-17C,n_real_sig,477.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-17D,n_real_sig,776.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-17E,n_real_sig,695.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-17F,n_real_sig,380.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-18,n_real_sig,714.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-19,n_real_sig,1439.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-1Ra,n_real_sig,615.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-2,n_real_sig,1127.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-20,n_real_sig,646.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-21,n_real_sig,658.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-22,n_real_sig,949.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-23,n_real_sig,604.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-24,n_real_sig,963.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-26,n_real_sig,705.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-27,n_real_sig,769.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-3,n_real_sig,604.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-31,n_real_sig,489.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-32-beta,n_real_sig,1150.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-33,n_real_sig,997.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-34,n_real_sig,1293.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-35,n_real_sig,498.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-36-alpha,n_real_sig,1264.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-36Ra,n_real_sig,607.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-4,n_real_sig,1253.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-5,n_real_sig,472.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-6,n_real_sig,1089.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-7,n_real_sig,1474.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-8,n_real_sig,348.0,common_hvg2000_standard
+celltype,CD4 Memory,IL-9,n_real_sig,620.0,common_hvg2000_standard
+celltype,CD4 Memory,LIF,n_real_sig,482.0,common_hvg2000_standard
+celltype,CD4 Memory,LIGHT,n_real_sig,1126.0,common_hvg2000_standard
+celltype,CD4 Memory,LT-alpha1-beta2,n_real_sig,771.0,common_hvg2000_standard
+celltype,CD4 Memory,LT-alpha2-beta1,n_real_sig,305.0,common_hvg2000_standard
+celltype,CD4 Memory,Leptin,n_real_sig,890.0,common_hvg2000_standard
+celltype,CD4 Memory,M-CSF,n_real_sig,463.0,common_hvg2000_standard
+celltype,CD4 Memory,Noggin,n_real_sig,1038.0,common_hvg2000_standard
+celltype,CD4 Memory,OSM,n_real_sig,315.0,common_hvg2000_standard
+celltype,CD4 Memory,OX40L,n_real_sig,1312.0,common_hvg2000_standard
+celltype,CD4 Memory,PRL,n_real_sig,650.0,common_hvg2000_standard
+celltype,CD4 Memory,PSPN,n_real_sig,486.0,common_hvg2000_standard
+celltype,CD4 Memory,RANKL,n_real_sig,686.0,common_hvg2000_standard
+celltype,CD4 Memory,SCF,n_real_sig,922.0,common_hvg2000_standard
+celltype,CD4 Memory,TGF-beta1,n_real_sig,753.0,common_hvg2000_standard
+celltype,CD4 Memory,TL1A,n_real_sig,615.0,common_hvg2000_standard
+celltype,CD4 Memory,TNF-alpha,n_real_sig,698.0,common_hvg2000_standard
+celltype,CD4 Memory,TPO,n_real_sig,365.0,common_hvg2000_standard
+celltype,CD4 Memory,TRAIL,n_real_sig,1043.0,common_hvg2000_standard
+celltype,CD4 Memory,TSLP,n_real_sig,745.0,common_hvg2000_standard
+celltype,CD4 Memory,TWEAK,n_real_sig,468.0,common_hvg2000_standard
+celltype,CD4 Memory,VEGF,n_real_sig,465.0,common_hvg2000_standard
+celltype,pDC,4-1BBL,n_real_sig,1.0,common_hvg2000_standard
+celltype,pDC,ADSF,n_real_sig,69.0,common_hvg2000_standard
+celltype,pDC,APRIL,n_real_sig,210.0,common_hvg2000_standard
+celltype,pDC,BAFF,n_real_sig,12.0,common_hvg2000_standard
+celltype,pDC,C3a,n_real_sig,5.0,common_hvg2000_standard
+celltype,pDC,C5a,n_real_sig,8.0,common_hvg2000_standard
+celltype,pDC,CD27L,n_real_sig,37.0,common_hvg2000_standard
+celltype,pDC,CD30L,n_real_sig,77.0,common_hvg2000_standard
+celltype,pDC,CD40L,n_real_sig,1.0,common_hvg2000_standard
+celltype,pDC,CT-1,n_real_sig,255.0,common_hvg2000_standard
+celltype,pDC,Decorin,n_real_sig,8.0,common_hvg2000_standard
+celltype,pDC,EGF,n_real_sig,32.0,common_hvg2000_standard
+celltype,pDC,EPO,n_real_sig,184.0,common_hvg2000_standard
+celltype,pDC,FGF-beta,n_real_sig,16.0,common_hvg2000_standard
+celltype,pDC,FLT3L,n_real_sig,10.0,common_hvg2000_standard
+celltype,pDC,FasL,n_real_sig,4.0,common_hvg2000_standard
+celltype,pDC,G-CSF,n_real_sig,194.0,common_hvg2000_standard
+celltype,pDC,GDNF,n_real_sig,60.0,common_hvg2000_standard
+celltype,pDC,GITRL,n_real_sig,15.0,common_hvg2000_standard
+celltype,pDC,GM-CSF,n_real_sig,373.0,common_hvg2000_standard
+celltype,pDC,HGF,n_real_sig,6.0,common_hvg2000_standard
+celltype,pDC,IFN-alpha1,n_real_sig,178.0,common_hvg2000_standard
+celltype,pDC,IFN-beta,n_real_sig,445.0,common_hvg2000_standard
+celltype,pDC,IFN-epsilon,n_real_sig,68.0,common_hvg2000_standard
+celltype,pDC,IFN-gamma,n_real_sig,259.0,common_hvg2000_standard
+celltype,pDC,IFN-lambda1,n_real_sig,113.0,common_hvg2000_standard
+celltype,pDC,IFN-lambda2,n_real_sig,18.0,common_hvg2000_standard
+celltype,pDC,IFN-lambda3,n_real_sig,58.0,common_hvg2000_standard
+celltype,pDC,IFN-omega,n_real_sig,241.0,common_hvg2000_standard
+celltype,pDC,IGF-1,n_real_sig,62.0,common_hvg2000_standard
+celltype,pDC,IL-1-alpha,n_real_sig,51.0,common_hvg2000_standard
+celltype,pDC,IL-1-beta,n_real_sig,245.0,common_hvg2000_standard
+celltype,pDC,IL-10,n_real_sig,296.0,common_hvg2000_standard
+celltype,pDC,IL-11,n_real_sig,65.0,common_hvg2000_standard
+celltype,pDC,IL-12,n_real_sig,158.0,common_hvg2000_standard
+celltype,pDC,IL-13,n_real_sig,74.0,common_hvg2000_standard
+celltype,pDC,IL-15,n_real_sig,311.0,common_hvg2000_standard
+celltype,pDC,IL-16,n_real_sig,97.0,common_hvg2000_standard
+celltype,pDC,IL-17A,n_real_sig,22.0,common_hvg2000_standard
+celltype,pDC,IL-17B,n_real_sig,111.0,common_hvg2000_standard
+celltype,pDC,IL-17C,n_real_sig,30.0,common_hvg2000_standard
+celltype,pDC,IL-17D,n_real_sig,17.0,common_hvg2000_standard
+celltype,pDC,IL-17E,n_real_sig,181.0,common_hvg2000_standard
+celltype,pDC,IL-17F,n_real_sig,2.0,common_hvg2000_standard
+celltype,pDC,IL-18,n_real_sig,38.0,common_hvg2000_standard
+celltype,pDC,IL-19,n_real_sig,96.0,common_hvg2000_standard
+celltype,pDC,IL-1Ra,n_real_sig,39.0,common_hvg2000_standard
+celltype,pDC,IL-2,n_real_sig,283.0,common_hvg2000_standard
+celltype,pDC,IL-20,n_real_sig,6.0,common_hvg2000_standard
+celltype,pDC,IL-21,n_real_sig,31.0,common_hvg2000_standard
+celltype,pDC,IL-22,n_real_sig,81.0,common_hvg2000_standard
+celltype,pDC,IL-23,n_real_sig,30.0,common_hvg2000_standard
+celltype,pDC,IL-24,n_real_sig,12.0,common_hvg2000_standard
+celltype,pDC,IL-26,n_real_sig,7.0,common_hvg2000_standard
+celltype,pDC,IL-27,n_real_sig,12.0,common_hvg2000_standard
+celltype,pDC,IL-3,n_real_sig,284.0,common_hvg2000_standard
+celltype,pDC,IL-31,n_real_sig,54.0,common_hvg2000_standard
+celltype,pDC,IL-32-beta,n_real_sig,217.0,common_hvg2000_standard
+celltype,pDC,IL-33,n_real_sig,166.0,common_hvg2000_standard
+celltype,pDC,IL-34,n_real_sig,23.0,common_hvg2000_standard
+celltype,pDC,IL-35,n_real_sig,11.0,common_hvg2000_standard
+celltype,pDC,IL-36-alpha,n_real_sig,51.0,common_hvg2000_standard
+celltype,pDC,IL-36Ra,n_real_sig,183.0,common_hvg2000_standard
+celltype,pDC,IL-4,n_real_sig,310.0,common_hvg2000_standard
+celltype,pDC,IL-5,n_real_sig,2.0,common_hvg2000_standard
+celltype,pDC,IL-6,n_real_sig,71.0,common_hvg2000_standard
+celltype,pDC,IL-7,n_real_sig,422.0,common_hvg2000_standard
+celltype,pDC,IL-8,n_real_sig,3.0,common_hvg2000_standard
+celltype,pDC,IL-9,n_real_sig,409.0,common_hvg2000_standard
+celltype,pDC,LIF,n_real_sig,25.0,common_hvg2000_standard
+celltype,pDC,LIGHT,n_real_sig,18.0,common_hvg2000_standard
+celltype,pDC,LT-alpha1-beta2,n_real_sig,7.0,common_hvg2000_standard
+celltype,pDC,LT-alpha2-beta1,n_real_sig,27.0,common_hvg2000_standard
+celltype,pDC,Leptin,n_real_sig,27.0,common_hvg2000_standard
+celltype,pDC,M-CSF,n_real_sig,18.0,common_hvg2000_standard
+celltype,pDC,Noggin,n_real_sig,176.0,common_hvg2000_standard
+celltype,pDC,OSM,n_real_sig,9.0,common_hvg2000_standard
+celltype,pDC,OX40L,n_real_sig,25.0,common_hvg2000_standard
+celltype,pDC,PRL,n_real_sig,12.0,common_hvg2000_standard
+celltype,pDC,PSPN,n_real_sig,28.0,common_hvg2000_standard
+celltype,pDC,RANKL,n_real_sig,29.0,common_hvg2000_standard
+celltype,pDC,SCF,n_real_sig,13.0,common_hvg2000_standard
+celltype,pDC,TGF-beta1,n_real_sig,5.0,common_hvg2000_standard
+celltype,pDC,TL1A,n_real_sig,15.0,common_hvg2000_standard
+celltype,pDC,TNF-alpha,n_real_sig,174.0,common_hvg2000_standard
+celltype,pDC,TPO,n_real_sig,6.0,common_hvg2000_standard
+celltype,pDC,TRAIL,n_real_sig,97.0,common_hvg2000_standard
+celltype,pDC,TSLP,n_real_sig,179.0,common_hvg2000_standard
+celltype,pDC,TWEAK,n_real_sig,13.0,common_hvg2000_standard
+celltype,pDC,VEGF,n_real_sig,14.0,common_hvg2000_standard
+donor,Donor3,4-1BBL,n_real_sig,310.0,common_hvg2000_standard
+donor,Donor3,ADSF,n_real_sig,768.0,common_hvg2000_standard
+donor,Donor3,APRIL,n_real_sig,1041.0,common_hvg2000_standard
+donor,Donor3,BAFF,n_real_sig,758.0,common_hvg2000_standard
+donor,Donor3,C3a,n_real_sig,403.0,common_hvg2000_standard
+donor,Donor3,C5a,n_real_sig,513.0,common_hvg2000_standard
+donor,Donor3,CD27L,n_real_sig,537.0,common_hvg2000_standard
+donor,Donor3,CD30L,n_real_sig,560.0,common_hvg2000_standard
+donor,Donor3,CD40L,n_real_sig,537.0,common_hvg2000_standard
+donor,Donor3,CT-1,n_real_sig,568.0,common_hvg2000_standard
+donor,Donor3,Decorin,n_real_sig,501.0,common_hvg2000_standard
+donor,Donor3,EGF,n_real_sig,620.0,common_hvg2000_standard
+donor,Donor3,EPO,n_real_sig,499.0,common_hvg2000_standard
+donor,Donor3,FGF-beta,n_real_sig,517.0,common_hvg2000_standard
+donor,Donor3,FLT3L,n_real_sig,392.0,common_hvg2000_standard
+donor,Donor3,FasL,n_real_sig,546.0,common_hvg2000_standard
+donor,Donor3,G-CSF,n_real_sig,402.0,common_hvg2000_standard
+donor,Donor3,GDNF,n_real_sig,465.0,common_hvg2000_standard
+donor,Donor3,GITRL,n_real_sig,201.0,common_hvg2000_standard
+donor,Donor3,GM-CSF,n_real_sig,958.0,common_hvg2000_standard
+donor,Donor3,HGF,n_real_sig,280.0,common_hvg2000_standard
+donor,Donor3,IFN-alpha1,n_real_sig,1031.0,common_hvg2000_standard
+donor,Donor3,IFN-beta,n_real_sig,801.0,common_hvg2000_standard
+donor,Donor3,IFN-epsilon,n_real_sig,696.0,common_hvg2000_standard
+donor,Donor3,IFN-gamma,n_real_sig,825.0,common_hvg2000_standard
+donor,Donor3,IFN-lambda1,n_real_sig,765.0,common_hvg2000_standard
+donor,Donor3,IFN-lambda2,n_real_sig,660.0,common_hvg2000_standard
+donor,Donor3,IFN-lambda3,n_real_sig,604.0,common_hvg2000_standard
+donor,Donor3,IFN-omega,n_real_sig,1228.0,common_hvg2000_standard
+donor,Donor3,IGF-1,n_real_sig,399.0,common_hvg2000_standard
+donor,Donor3,IL-1-alpha,n_real_sig,1281.0,common_hvg2000_standard
+donor,Donor3,IL-1-beta,n_real_sig,578.0,common_hvg2000_standard
+donor,Donor3,IL-10,n_real_sig,1180.0,common_hvg2000_standard
+donor,Donor3,IL-11,n_real_sig,672.0,common_hvg2000_standard
+donor,Donor3,IL-12,n_real_sig,900.0,common_hvg2000_standard
+donor,Donor3,IL-13,n_real_sig,948.0,common_hvg2000_standard
+donor,Donor3,IL-15,n_real_sig,1318.0,common_hvg2000_standard
+donor,Donor3,IL-16,n_real_sig,445.0,common_hvg2000_standard
+donor,Donor3,IL-17A,n_real_sig,810.0,common_hvg2000_standard
+donor,Donor3,IL-17B,n_real_sig,241.0,common_hvg2000_standard
+donor,Donor3,IL-17C,n_real_sig,391.0,common_hvg2000_standard
+donor,Donor3,IL-17D,n_real_sig,229.0,common_hvg2000_standard
+donor,Donor3,IL-17E,n_real_sig,506.0,common_hvg2000_standard
+donor,Donor3,IL-17F,n_real_sig,339.0,common_hvg2000_standard
+donor,Donor3,IL-18,n_real_sig,1402.0,common_hvg2000_standard
+donor,Donor3,IL-19,n_real_sig,593.0,common_hvg2000_standard
+donor,Donor3,IL-1Ra,n_real_sig,1174.0,common_hvg2000_standard
+donor,Donor3,IL-2,n_real_sig,908.0,common_hvg2000_standard
+donor,Donor3,IL-20,n_real_sig,275.0,common_hvg2000_standard
+donor,Donor3,IL-21,n_real_sig,571.0,common_hvg2000_standard
+donor,Donor3,IL-22,n_real_sig,723.0,common_hvg2000_standard
+donor,Donor3,IL-23,n_real_sig,403.0,common_hvg2000_standard
+donor,Donor3,IL-24,n_real_sig,999.0,common_hvg2000_standard
+donor,Donor3,IL-26,n_real_sig,327.0,common_hvg2000_standard
+donor,Donor3,IL-27,n_real_sig,372.0,common_hvg2000_standard
+donor,Donor3,IL-3,n_real_sig,1370.0,common_hvg2000_standard
+donor,Donor3,IL-31,n_real_sig,414.0,common_hvg2000_standard
+donor,Donor3,IL-32-beta,n_real_sig,1392.0,common_hvg2000_standard
+donor,Donor3,IL-33,n_real_sig,1372.0,common_hvg2000_standard
+donor,Donor3,IL-34,n_real_sig,546.0,common_hvg2000_standard
+donor,Donor3,IL-35,n_real_sig,385.0,common_hvg2000_standard
+donor,Donor3,IL-36-alpha,n_real_sig,998.0,common_hvg2000_standard
+donor,Donor3,IL-36Ra,n_real_sig,969.0,common_hvg2000_standard
+donor,Donor3,IL-4,n_real_sig,1061.0,common_hvg2000_standard
+donor,Donor3,IL-5,n_real_sig,531.0,common_hvg2000_standard
+donor,Donor3,IL-6,n_real_sig,391.0,common_hvg2000_standard
+donor,Donor3,IL-7,n_real_sig,1089.0,common_hvg2000_standard
+donor,Donor3,IL-8,n_real_sig,298.0,common_hvg2000_standard
+donor,Donor3,IL-9,n_real_sig,1388.0,common_hvg2000_standard
+donor,Donor3,LIF,n_real_sig,368.0,common_hvg2000_standard
+donor,Donor3,LIGHT,n_real_sig,761.0,common_hvg2000_standard
+donor,Donor3,LT-alpha1-beta2,n_real_sig,491.0,common_hvg2000_standard
+donor,Donor3,LT-alpha2-beta1,n_real_sig,247.0,common_hvg2000_standard
+donor,Donor3,Leptin,n_real_sig,569.0,common_hvg2000_standard
+donor,Donor3,M-CSF,n_real_sig,454.0,common_hvg2000_standard
+donor,Donor3,Noggin,n_real_sig,638.0,common_hvg2000_standard
+donor,Donor3,OSM,n_real_sig,558.0,common_hvg2000_standard
+donor,Donor3,OX40L,n_real_sig,751.0,common_hvg2000_standard
+donor,Donor3,PRL,n_real_sig,161.0,common_hvg2000_standard
+donor,Donor3,PSPN,n_real_sig,273.0,common_hvg2000_standard
+donor,Donor3,RANKL,n_real_sig,433.0,common_hvg2000_standard
+donor,Donor3,SCF,n_real_sig,451.0,common_hvg2000_standard
+donor,Donor3,TGF-beta1,n_real_sig,168.0,common_hvg2000_standard
+donor,Donor3,TL1A,n_real_sig,815.0,common_hvg2000_standard
+donor,Donor3,TNF-alpha,n_real_sig,341.0,common_hvg2000_standard
+donor,Donor3,TPO,n_real_sig,171.0,common_hvg2000_standard
+donor,Donor3,TRAIL,n_real_sig,310.0,common_hvg2000_standard
+donor,Donor3,TSLP,n_real_sig,1163.0,common_hvg2000_standard
+donor,Donor3,TWEAK,n_real_sig,409.0,common_hvg2000_standard
+donor,Donor3,VEGF,n_real_sig,165.0,common_hvg2000_standard
+donor,Donor4,4-1BBL,n_real_sig,633.0,common_hvg2000_standard
+donor,Donor4,ADSF,n_real_sig,285.0,common_hvg2000_standard
+donor,Donor4,APRIL,n_real_sig,292.0,common_hvg2000_standard
+donor,Donor4,BAFF,n_real_sig,266.0,common_hvg2000_standard
+donor,Donor4,C3a,n_real_sig,330.0,common_hvg2000_standard
+donor,Donor4,C5a,n_real_sig,530.0,common_hvg2000_standard
+donor,Donor4,CD27L,n_real_sig,587.0,common_hvg2000_standard
+donor,Donor4,CD30L,n_real_sig,517.0,common_hvg2000_standard
+donor,Donor4,CD40L,n_real_sig,1190.0,common_hvg2000_standard
+donor,Donor4,CT-1,n_real_sig,500.0,common_hvg2000_standard
+donor,Donor4,Decorin,n_real_sig,367.0,common_hvg2000_standard
+donor,Donor4,EGF,n_real_sig,539.0,common_hvg2000_standard
+donor,Donor4,EPO,n_real_sig,639.0,common_hvg2000_standard
+donor,Donor4,FGF-beta,n_real_sig,428.0,common_hvg2000_standard
+donor,Donor4,FLT3L,n_real_sig,217.0,common_hvg2000_standard
+donor,Donor4,FasL,n_real_sig,365.0,common_hvg2000_standard
+donor,Donor4,G-CSF,n_real_sig,999.0,common_hvg2000_standard
+donor,Donor4,GDNF,n_real_sig,124.0,common_hvg2000_standard
+donor,Donor4,GITRL,n_real_sig,320.0,common_hvg2000_standard
+donor,Donor4,GM-CSF,n_real_sig,846.0,common_hvg2000_standard
+donor,Donor4,HGF,n_real_sig,323.0,common_hvg2000_standard
+donor,Donor4,IFN-alpha1,n_real_sig,640.0,common_hvg2000_standard
+donor,Donor4,IFN-beta,n_real_sig,962.0,common_hvg2000_standard
+donor,Donor4,IFN-epsilon,n_real_sig,650.0,common_hvg2000_standard
+donor,Donor4,IFN-gamma,n_real_sig,789.0,common_hvg2000_standard
+donor,Donor4,IFN-lambda1,n_real_sig,605.0,common_hvg2000_standard
+donor,Donor4,IFN-lambda2,n_real_sig,763.0,common_hvg2000_standard
+donor,Donor4,IFN-lambda3,n_real_sig,809.0,common_hvg2000_standard
+donor,Donor4,IFN-omega,n_real_sig,1037.0,common_hvg2000_standard
+donor,Donor4,IGF-1,n_real_sig,321.0,common_hvg2000_standard
+donor,Donor4,IL-1-alpha,n_real_sig,1562.0,common_hvg2000_standard
+donor,Donor4,IL-1-beta,n_real_sig,878.0,common_hvg2000_standard
+donor,Donor4,IL-10,n_real_sig,1176.0,common_hvg2000_standard
+donor,Donor4,IL-11,n_real_sig,947.0,common_hvg2000_standard
+donor,Donor4,IL-12,n_real_sig,691.0,common_hvg2000_standard
+donor,Donor4,IL-13,n_real_sig,1389.0,common_hvg2000_standard
+donor,Donor4,IL-15,n_real_sig,1358.0,common_hvg2000_standard
+donor,Donor4,IL-16,n_real_sig,163.0,common_hvg2000_standard
+donor,Donor4,IL-17A,n_real_sig,225.0,common_hvg2000_standard
+donor,Donor4,IL-17B,n_real_sig,142.0,common_hvg2000_standard
+donor,Donor4,IL-17C,n_real_sig,579.0,common_hvg2000_standard
+donor,Donor4,IL-17D,n_real_sig,914.0,common_hvg2000_standard
+donor,Donor4,IL-17E,n_real_sig,1016.0,common_hvg2000_standard
+donor,Donor4,IL-17F,n_real_sig,259.0,common_hvg2000_standard
+donor,Donor4,IL-18,n_real_sig,1490.0,common_hvg2000_standard
+donor,Donor4,IL-19,n_real_sig,256.0,common_hvg2000_standard
+donor,Donor4,IL-1Ra,n_real_sig,1591.0,common_hvg2000_standard
+donor,Donor4,IL-2,n_real_sig,918.0,common_hvg2000_standard
+donor,Donor4,IL-20,n_real_sig,357.0,common_hvg2000_standard
+donor,Donor4,IL-21,n_real_sig,598.0,common_hvg2000_standard
+donor,Donor4,IL-22,n_real_sig,682.0,common_hvg2000_standard
+donor,Donor4,IL-23,n_real_sig,611.0,common_hvg2000_standard
+donor,Donor4,IL-24,n_real_sig,1007.0,common_hvg2000_standard
+donor,Donor4,IL-26,n_real_sig,85.0,common_hvg2000_standard
+donor,Donor4,IL-27,n_real_sig,809.0,common_hvg2000_standard
+donor,Donor4,IL-3,n_real_sig,1373.0,common_hvg2000_standard
+donor,Donor4,IL-31,n_real_sig,1279.0,common_hvg2000_standard
+donor,Donor4,IL-32-beta,n_real_sig,1184.0,common_hvg2000_standard
+donor,Donor4,IL-33,n_real_sig,1620.0,common_hvg2000_standard
+donor,Donor4,IL-34,n_real_sig,755.0,common_hvg2000_standard
+donor,Donor4,IL-35,n_real_sig,461.0,common_hvg2000_standard
+donor,Donor4,IL-36-alpha,n_real_sig,1330.0,common_hvg2000_standard
+donor,Donor4,IL-36Ra,n_real_sig,1516.0,common_hvg2000_standard
+donor,Donor4,IL-4,n_real_sig,1150.0,common_hvg2000_standard
+donor,Donor4,IL-5,n_real_sig,489.0,common_hvg2000_standard
+donor,Donor4,IL-6,n_real_sig,821.0,common_hvg2000_standard
+donor,Donor4,IL-7,n_real_sig,1333.0,common_hvg2000_standard
+donor,Donor4,IL-8,n_real_sig,108.0,common_hvg2000_standard
+donor,Donor4,IL-9,n_real_sig,1530.0,common_hvg2000_standard
+donor,Donor4,LIF,n_real_sig,945.0,common_hvg2000_standard
+donor,Donor4,LIGHT,n_real_sig,787.0,common_hvg2000_standard
+donor,Donor4,LT-alpha1-beta2,n_real_sig,779.0,common_hvg2000_standard
+donor,Donor4,LT-alpha2-beta1,n_real_sig,88.0,common_hvg2000_standard
+donor,Donor4,Leptin,n_real_sig,833.0,common_hvg2000_standard
+donor,Donor4,M-CSF,n_real_sig,690.0,common_hvg2000_standard
+donor,Donor4,Noggin,n_real_sig,971.0,common_hvg2000_standard
+donor,Donor4,OSM,n_real_sig,1105.0,common_hvg2000_standard
+donor,Donor4,OX40L,n_real_sig,710.0,common_hvg2000_standard
+donor,Donor4,PRL,n_real_sig,581.0,common_hvg2000_standard
+donor,Donor4,PSPN,n_real_sig,101.0,common_hvg2000_standard
+donor,Donor4,RANKL,n_real_sig,242.0,common_hvg2000_standard
+donor,Donor4,SCF,n_real_sig,1334.0,common_hvg2000_standard
+donor,Donor4,TGF-beta1,n_real_sig,215.0,common_hvg2000_standard
+donor,Donor4,TL1A,n_real_sig,857.0,common_hvg2000_standard
+donor,Donor4,TNF-alpha,n_real_sig,186.0,common_hvg2000_standard
+donor,Donor4,TPO,n_real_sig,292.0,common_hvg2000_standard
+donor,Donor4,TRAIL,n_real_sig,90.0,common_hvg2000_standard
+donor,Donor4,TSLP,n_real_sig,1501.0,common_hvg2000_standard
+donor,Donor4,TWEAK,n_real_sig,520.0,common_hvg2000_standard
+donor,Donor4,VEGF,n_real_sig,177.0,common_hvg2000_standard
+donor,Donor6,4-1BBL,n_real_sig,476.0,common_hvg2000_standard
+donor,Donor6,ADSF,n_real_sig,1006.0,common_hvg2000_standard
+donor,Donor6,APRIL,n_real_sig,593.0,common_hvg2000_standard
+donor,Donor6,BAFF,n_real_sig,528.0,common_hvg2000_standard
+donor,Donor6,C3a,n_real_sig,523.0,common_hvg2000_standard
+donor,Donor6,C5a,n_real_sig,645.0,common_hvg2000_standard
+donor,Donor6,CD27L,n_real_sig,568.0,common_hvg2000_standard
+donor,Donor6,CD30L,n_real_sig,1017.0,common_hvg2000_standard
+donor,Donor6,CD40L,n_real_sig,766.0,common_hvg2000_standard
+donor,Donor6,CT-1,n_real_sig,1177.0,common_hvg2000_standard
+donor,Donor6,Decorin,n_real_sig,967.0,common_hvg2000_standard
+donor,Donor6,EGF,n_real_sig,894.0,common_hvg2000_standard
+donor,Donor6,EPO,n_real_sig,1149.0,common_hvg2000_standard
+donor,Donor6,FGF-beta,n_real_sig,827.0,common_hvg2000_standard
+donor,Donor6,FLT3L,n_real_sig,1015.0,common_hvg2000_standard
+donor,Donor6,FasL,n_real_sig,698.0,common_hvg2000_standard
+donor,Donor6,G-CSF,n_real_sig,771.0,common_hvg2000_standard
+donor,Donor6,GDNF,n_real_sig,157.0,common_hvg2000_standard
+donor,Donor6,GITRL,n_real_sig,825.0,common_hvg2000_standard
+donor,Donor6,GM-CSF,n_real_sig,859.0,common_hvg2000_standard
+donor,Donor6,HGF,n_real_sig,359.0,common_hvg2000_standard
+donor,Donor6,IFN-alpha1,n_real_sig,907.0,common_hvg2000_standard
+donor,Donor6,IFN-beta,n_real_sig,1363.0,common_hvg2000_standard
+donor,Donor6,IFN-epsilon,n_real_sig,813.0,common_hvg2000_standard
+donor,Donor6,IFN-gamma,n_real_sig,899.0,common_hvg2000_standard
+donor,Donor6,IFN-lambda1,n_real_sig,1133.0,common_hvg2000_standard
+donor,Donor6,IFN-lambda2,n_real_sig,794.0,common_hvg2000_standard
+donor,Donor6,IFN-lambda3,n_real_sig,483.0,common_hvg2000_standard
+donor,Donor6,IFN-omega,n_real_sig,1197.0,common_hvg2000_standard
+donor,Donor6,IGF-1,n_real_sig,293.0,common_hvg2000_standard
+donor,Donor6,IL-1-alpha,n_real_sig,935.0,common_hvg2000_standard
+donor,Donor6,IL-1-beta,n_real_sig,1147.0,common_hvg2000_standard
+donor,Donor6,IL-10,n_real_sig,1181.0,common_hvg2000_standard
+donor,Donor6,IL-11,n_real_sig,676.0,common_hvg2000_standard
+donor,Donor6,IL-12,n_real_sig,1010.0,common_hvg2000_standard
+donor,Donor6,IL-13,n_real_sig,1338.0,common_hvg2000_standard
+donor,Donor6,IL-15,n_real_sig,1244.0,common_hvg2000_standard
+donor,Donor6,IL-16,n_real_sig,571.0,common_hvg2000_standard
+donor,Donor6,IL-17A,n_real_sig,858.0,common_hvg2000_standard
+donor,Donor6,IL-17B,n_real_sig,620.0,common_hvg2000_standard
+donor,Donor6,IL-17C,n_real_sig,473.0,common_hvg2000_standard
+donor,Donor6,IL-17D,n_real_sig,656.0,common_hvg2000_standard
+donor,Donor6,IL-17E,n_real_sig,490.0,common_hvg2000_standard
+donor,Donor6,IL-17F,n_real_sig,624.0,common_hvg2000_standard
+donor,Donor6,IL-18,n_real_sig,500.0,common_hvg2000_standard
+donor,Donor6,IL-19,n_real_sig,1125.0,common_hvg2000_standard
+donor,Donor6,IL-1Ra,n_real_sig,792.0,common_hvg2000_standard
+donor,Donor6,IL-2,n_real_sig,1218.0,common_hvg2000_standard
+donor,Donor6,IL-20,n_real_sig,878.0,common_hvg2000_standard
+donor,Donor6,IL-21,n_real_sig,859.0,common_hvg2000_standard
+donor,Donor6,IL-22,n_real_sig,1074.0,common_hvg2000_standard
+donor,Donor6,IL-23,n_real_sig,918.0,common_hvg2000_standard
+donor,Donor6,IL-24,n_real_sig,556.0,common_hvg2000_standard
+donor,Donor6,IL-26,n_real_sig,991.0,common_hvg2000_standard
+donor,Donor6,IL-27,n_real_sig,479.0,common_hvg2000_standard
+donor,Donor6,IL-3,n_real_sig,1279.0,common_hvg2000_standard
+donor,Donor6,IL-31,n_real_sig,620.0,common_hvg2000_standard
+donor,Donor6,IL-32-beta,n_real_sig,1343.0,common_hvg2000_standard
+donor,Donor6,IL-33,n_real_sig,557.0,common_hvg2000_standard
+donor,Donor6,IL-34,n_real_sig,1305.0,common_hvg2000_standard
+donor,Donor6,IL-35,n_real_sig,201.0,common_hvg2000_standard
+donor,Donor6,IL-36-alpha,n_real_sig,1041.0,common_hvg2000_standard
+donor,Donor6,IL-36Ra,n_real_sig,1067.0,common_hvg2000_standard
+donor,Donor6,IL-4,n_real_sig,1013.0,common_hvg2000_standard
+donor,Donor6,IL-5,n_real_sig,219.0,common_hvg2000_standard
+donor,Donor6,IL-6,n_real_sig,963.0,common_hvg2000_standard
+donor,Donor6,IL-7,n_real_sig,1354.0,common_hvg2000_standard
+donor,Donor6,IL-8,n_real_sig,793.0,common_hvg2000_standard
+donor,Donor6,IL-9,n_real_sig,882.0,common_hvg2000_standard
+donor,Donor6,LIF,n_real_sig,700.0,common_hvg2000_standard
+donor,Donor6,LIGHT,n_real_sig,498.0,common_hvg2000_standard
+donor,Donor6,LT-alpha1-beta2,n_real_sig,402.0,common_hvg2000_standard
+donor,Donor6,LT-alpha2-beta1,n_real_sig,147.0,common_hvg2000_standard
+donor,Donor6,Leptin,n_real_sig,440.0,common_hvg2000_standard
+donor,Donor6,M-CSF,n_real_sig,1050.0,common_hvg2000_standard
+donor,Donor6,Noggin,n_real_sig,1001.0,common_hvg2000_standard
+donor,Donor6,OSM,n_real_sig,766.0,common_hvg2000_standard
+donor,Donor6,OX40L,n_real_sig,710.0,common_hvg2000_standard
+donor,Donor6,PRL,n_real_sig,262.0,common_hvg2000_standard
+donor,Donor6,PSPN,n_real_sig,392.0,common_hvg2000_standard
+donor,Donor6,RANKL,n_real_sig,882.0,common_hvg2000_standard
+donor,Donor6,SCF,n_real_sig,769.0,common_hvg2000_standard
+donor,Donor6,TGF-beta1,n_real_sig,195.0,common_hvg2000_standard
+donor,Donor6,TL1A,n_real_sig,508.0,common_hvg2000_standard
+donor,Donor6,TNF-alpha,n_real_sig,562.0,common_hvg2000_standard
+donor,Donor6,TPO,n_real_sig,332.0,common_hvg2000_standard
+donor,Donor6,TRAIL,n_real_sig,844.0,common_hvg2000_standard
+donor,Donor6,TSLP,n_real_sig,1013.0,common_hvg2000_standard
+donor,Donor6,TWEAK,n_real_sig,572.0,common_hvg2000_standard
+donor,Donor6,VEGF,n_real_sig,180.0,common_hvg2000_standard
+celltype,B_Intermediate_Memory,4-1BBL,n_real_sig,45.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,ADSF,n_real_sig,298.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,APRIL,n_real_sig,126.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,BAFF,n_real_sig,249.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,C3a,n_real_sig,91.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,C5a,n_real_sig,132.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,CD27L,n_real_sig,106.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,CD30L,n_real_sig,239.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,CD40L,n_real_sig,485.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,CT-1,n_real_sig,644.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,Decorin,n_real_sig,104.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,EGF,n_real_sig,368.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,EPO,n_real_sig,191.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,FGF-beta,n_real_sig,193.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,FLT3L,n_real_sig,80.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,FasL,n_real_sig,191.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,G-CSF,n_real_sig,463.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,GDNF,n_real_sig,127.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,GITRL,n_real_sig,127.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,GM-CSF,n_real_sig,488.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,HGF,n_real_sig,53.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IFN-alpha1,n_real_sig,389.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IFN-beta,n_real_sig,652.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IFN-epsilon,n_real_sig,231.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IFN-gamma,n_real_sig,351.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IFN-lambda1,n_real_sig,328.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IFN-lambda2,n_real_sig,244.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IFN-lambda3,n_real_sig,329.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IFN-omega,n_real_sig,728.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IGF-1,n_real_sig,93.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-1-alpha,n_real_sig,214.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-1-beta,n_real_sig,545.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-10,n_real_sig,561.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-11,n_real_sig,139.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-12,n_real_sig,490.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-13,n_real_sig,545.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-15,n_real_sig,631.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-16,n_real_sig,159.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-17A,n_real_sig,141.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-17B,n_real_sig,130.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-17C,n_real_sig,114.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-17D,n_real_sig,153.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-17E,n_real_sig,95.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-17F,n_real_sig,24.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-18,n_real_sig,292.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-19,n_real_sig,630.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-1Ra,n_real_sig,363.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-2,n_real_sig,550.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-20,n_real_sig,94.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-21,n_real_sig,411.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-22,n_real_sig,160.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-23,n_real_sig,141.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-24,n_real_sig,122.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-26,n_real_sig,82.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-27,n_real_sig,99.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-3,n_real_sig,251.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-31,n_real_sig,115.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-32-beta,n_real_sig,574.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-33,n_real_sig,300.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-34,n_real_sig,265.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-35,n_real_sig,74.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-36-alpha,n_real_sig,142.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-36Ra,n_real_sig,137.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-4,n_real_sig,771.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-5,n_real_sig,79.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-6,n_real_sig,211.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-7,n_real_sig,692.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-8,n_real_sig,36.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,IL-9,n_real_sig,236.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,LIF,n_real_sig,43.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,LIGHT,n_real_sig,456.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,LT-alpha1-beta2,n_real_sig,240.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,LT-alpha2-beta1,n_real_sig,36.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,Leptin,n_real_sig,273.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,M-CSF,n_real_sig,79.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,Noggin,n_real_sig,499.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,OSM,n_real_sig,102.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,OX40L,n_real_sig,437.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,PRL,n_real_sig,132.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,PSPN,n_real_sig,75.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,RANKL,n_real_sig,110.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,SCF,n_real_sig,149.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,TGF-beta1,n_real_sig,135.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,TL1A,n_real_sig,304.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,TNF-alpha,n_real_sig,221.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,TPO,n_real_sig,73.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,TRAIL,n_real_sig,102.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,TSLP,n_real_sig,192.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,TWEAK,n_real_sig,75.0,stack_matched_sampled_hvg2000
+celltype,B_Intermediate_Memory,VEGF,n_real_sig,61.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,4-1BBL,n_real_sig,498.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,ADSF,n_real_sig,924.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,APRIL,n_real_sig,556.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,BAFF,n_real_sig,444.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,C3a,n_real_sig,409.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,C5a,n_real_sig,1093.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,CD27L,n_real_sig,552.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,CD30L,n_real_sig,718.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,CD40L,n_real_sig,544.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,CT-1,n_real_sig,1146.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,Decorin,n_real_sig,515.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,EGF,n_real_sig,872.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,EPO,n_real_sig,728.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,FGF-beta,n_real_sig,511.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,FLT3L,n_real_sig,376.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,FasL,n_real_sig,749.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,G-CSF,n_real_sig,969.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,GDNF,n_real_sig,609.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,GITRL,n_real_sig,830.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,GM-CSF,n_real_sig,1066.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,HGF,n_real_sig,555.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IFN-alpha1,n_real_sig,806.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IFN-beta,n_real_sig,1170.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IFN-epsilon,n_real_sig,644.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IFN-gamma,n_real_sig,1018.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IFN-lambda1,n_real_sig,753.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IFN-lambda2,n_real_sig,513.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IFN-lambda3,n_real_sig,708.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IFN-omega,n_real_sig,1300.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IGF-1,n_real_sig,493.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-1-alpha,n_real_sig,821.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-1-beta,n_real_sig,999.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-10,n_real_sig,1025.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-11,n_real_sig,627.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-12,n_real_sig,977.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-13,n_real_sig,1307.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-15,n_real_sig,1004.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-16,n_real_sig,776.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-17A,n_real_sig,675.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-17B,n_real_sig,699.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-17C,n_real_sig,533.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-17D,n_real_sig,494.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-17E,n_real_sig,642.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-17F,n_real_sig,423.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-18,n_real_sig,739.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-19,n_real_sig,1051.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-1Ra,n_real_sig,801.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-2,n_real_sig,993.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-20,n_real_sig,416.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-21,n_real_sig,754.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-22,n_real_sig,677.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-23,n_real_sig,611.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-24,n_real_sig,694.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-26,n_real_sig,589.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-27,n_real_sig,547.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-3,n_real_sig,1019.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-31,n_real_sig,561.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-32-beta,n_real_sig,1379.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-33,n_real_sig,825.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-34,n_real_sig,731.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-35,n_real_sig,529.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-36-alpha,n_real_sig,780.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-36Ra,n_real_sig,525.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-4,n_real_sig,1290.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-5,n_real_sig,500.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-6,n_real_sig,901.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-7,n_real_sig,1116.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-8,n_real_sig,427.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,IL-9,n_real_sig,661.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,LIF,n_real_sig,412.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,LIGHT,n_real_sig,787.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,LT-alpha1-beta2,n_real_sig,752.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,LT-alpha2-beta1,n_real_sig,477.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,Leptin,n_real_sig,616.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,M-CSF,n_real_sig,948.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,Noggin,n_real_sig,799.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,OSM,n_real_sig,467.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,OX40L,n_real_sig,1011.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,PRL,n_real_sig,480.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,PSPN,n_real_sig,480.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,RANKL,n_real_sig,481.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,SCF,n_real_sig,786.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,TGF-beta1,n_real_sig,680.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,TL1A,n_real_sig,751.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,TNF-alpha,n_real_sig,721.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,TPO,n_real_sig,582.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,TRAIL,n_real_sig,769.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,TSLP,n_real_sig,772.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,TWEAK,n_real_sig,440.0,stack_matched_sampled_hvg2000
+celltype,CD14_Mono,VEGF,n_real_sig,487.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,4-1BBL,n_real_sig,241.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,ADSF,n_real_sig,1153.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,APRIL,n_real_sig,666.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,BAFF,n_real_sig,505.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,C3a,n_real_sig,583.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,C5a,n_real_sig,635.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,CD27L,n_real_sig,424.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,CD30L,n_real_sig,916.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,CD40L,n_real_sig,213.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,CT-1,n_real_sig,1240.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,Decorin,n_real_sig,625.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,EGF,n_real_sig,1127.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,EPO,n_real_sig,845.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,FGF-beta,n_real_sig,605.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,FLT3L,n_real_sig,732.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,FasL,n_real_sig,795.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,G-CSF,n_real_sig,1130.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,GDNF,n_real_sig,540.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,GITRL,n_real_sig,860.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,GM-CSF,n_real_sig,747.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,HGF,n_real_sig,471.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IFN-alpha1,n_real_sig,614.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IFN-beta,n_real_sig,1006.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IFN-epsilon,n_real_sig,414.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IFN-gamma,n_real_sig,823.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IFN-lambda1,n_real_sig,896.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IFN-lambda2,n_real_sig,444.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IFN-lambda3,n_real_sig,800.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IFN-omega,n_real_sig,947.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IGF-1,n_real_sig,395.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-1-alpha,n_real_sig,561.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-1-beta,n_real_sig,1148.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-10,n_real_sig,1070.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-11,n_real_sig,960.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-12,n_real_sig,942.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-13,n_real_sig,1137.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-15,n_real_sig,992.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-16,n_real_sig,584.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-17A,n_real_sig,733.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-17B,n_real_sig,651.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-17C,n_real_sig,386.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-17D,n_real_sig,652.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-17E,n_real_sig,585.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-17F,n_real_sig,298.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-18,n_real_sig,606.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-19,n_real_sig,1238.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-1Ra,n_real_sig,499.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-2,n_real_sig,969.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-20,n_real_sig,527.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-21,n_real_sig,552.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-22,n_real_sig,794.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-23,n_real_sig,487.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-24,n_real_sig,821.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-26,n_real_sig,587.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-27,n_real_sig,643.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-3,n_real_sig,506.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-31,n_real_sig,416.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-32-beta,n_real_sig,987.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-33,n_real_sig,850.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-34,n_real_sig,1106.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-35,n_real_sig,422.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-36-alpha,n_real_sig,1093.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-36Ra,n_real_sig,489.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-4,n_real_sig,1078.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-5,n_real_sig,396.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-6,n_real_sig,923.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-7,n_real_sig,1268.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-8,n_real_sig,261.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,IL-9,n_real_sig,512.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,LIF,n_real_sig,378.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,LIGHT,n_real_sig,963.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,LT-alpha1-beta2,n_real_sig,639.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,LT-alpha2-beta1,n_real_sig,232.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,Leptin,n_real_sig,742.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,M-CSF,n_real_sig,378.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,Noggin,n_real_sig,887.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,OSM,n_real_sig,259.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,OX40L,n_real_sig,1127.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,PRL,n_real_sig,545.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,PSPN,n_real_sig,407.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,RANKL,n_real_sig,557.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,SCF,n_real_sig,780.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,TGF-beta1,n_real_sig,623.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,TL1A,n_real_sig,515.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,TNF-alpha,n_real_sig,571.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,TPO,n_real_sig,301.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,TRAIL,n_real_sig,886.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,TSLP,n_real_sig,622.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,TWEAK,n_real_sig,386.0,stack_matched_sampled_hvg2000
+celltype,CD4_Memory,VEGF,n_real_sig,376.0,stack_matched_sampled_hvg2000
+celltype,pDC,4-1BBL,n_real_sig,1.0,stack_matched_sampled_hvg2000
+celltype,pDC,ADSF,n_real_sig,44.0,stack_matched_sampled_hvg2000
+celltype,pDC,APRIL,n_real_sig,233.0,stack_matched_sampled_hvg2000
+celltype,pDC,BAFF,n_real_sig,32.0,stack_matched_sampled_hvg2000
+celltype,pDC,C3a,n_real_sig,4.0,stack_matched_sampled_hvg2000
+celltype,pDC,C5a,n_real_sig,8.0,stack_matched_sampled_hvg2000
+celltype,pDC,CD27L,n_real_sig,53.0,stack_matched_sampled_hvg2000
+celltype,pDC,CD30L,n_real_sig,35.0,stack_matched_sampled_hvg2000
+celltype,pDC,CD40L,n_real_sig,2.0,stack_matched_sampled_hvg2000
+celltype,pDC,CT-1,n_real_sig,201.0,stack_matched_sampled_hvg2000
+celltype,pDC,Decorin,n_real_sig,11.0,stack_matched_sampled_hvg2000
+celltype,pDC,EGF,n_real_sig,26.0,stack_matched_sampled_hvg2000
+celltype,pDC,EPO,n_real_sig,107.0,stack_matched_sampled_hvg2000
+celltype,pDC,FGF-beta,n_real_sig,7.0,stack_matched_sampled_hvg2000
+celltype,pDC,FLT3L,n_real_sig,8.0,stack_matched_sampled_hvg2000
+celltype,pDC,FasL,n_real_sig,8.0,stack_matched_sampled_hvg2000
+celltype,pDC,G-CSF,n_real_sig,161.0,stack_matched_sampled_hvg2000
+celltype,pDC,GDNF,n_real_sig,23.0,stack_matched_sampled_hvg2000
+celltype,pDC,GITRL,n_real_sig,24.0,stack_matched_sampled_hvg2000
+celltype,pDC,GM-CSF,n_real_sig,317.0,stack_matched_sampled_hvg2000
+celltype,pDC,HGF,n_real_sig,27.0,stack_matched_sampled_hvg2000
+celltype,pDC,IFN-alpha1,n_real_sig,157.0,stack_matched_sampled_hvg2000
+celltype,pDC,IFN-beta,n_real_sig,385.0,stack_matched_sampled_hvg2000
+celltype,pDC,IFN-epsilon,n_real_sig,45.0,stack_matched_sampled_hvg2000
+celltype,pDC,IFN-gamma,n_real_sig,234.0,stack_matched_sampled_hvg2000
+celltype,pDC,IFN-lambda1,n_real_sig,95.0,stack_matched_sampled_hvg2000
+celltype,pDC,IFN-lambda2,n_real_sig,23.0,stack_matched_sampled_hvg2000
+celltype,pDC,IFN-lambda3,n_real_sig,27.0,stack_matched_sampled_hvg2000
+celltype,pDC,IFN-omega,n_real_sig,162.0,stack_matched_sampled_hvg2000
+celltype,pDC,IGF-1,n_real_sig,32.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-1-alpha,n_real_sig,33.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-1-beta,n_real_sig,198.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-10,n_real_sig,260.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-11,n_real_sig,82.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-12,n_real_sig,173.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-13,n_real_sig,22.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-15,n_real_sig,262.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-16,n_real_sig,97.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-17A,n_real_sig,22.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-17B,n_real_sig,120.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-17C,n_real_sig,18.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-17D,n_real_sig,15.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-17E,n_real_sig,173.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-17F,n_real_sig,9.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-18,n_real_sig,41.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-19,n_real_sig,73.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-1Ra,n_real_sig,19.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-2,n_real_sig,236.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-20,n_real_sig,27.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-21,n_real_sig,44.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-22,n_real_sig,63.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-23,n_real_sig,10.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-24,n_real_sig,12.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-26,n_real_sig,12.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-27,n_real_sig,8.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-3,n_real_sig,257.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-31,n_real_sig,66.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-33,n_real_sig,171.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-34,n_real_sig,42.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-35,n_real_sig,19.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-36-alpha,n_real_sig,36.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-36Ra,n_real_sig,149.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-4,n_real_sig,283.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-5,n_real_sig,2.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-6,n_real_sig,63.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-7,n_real_sig,374.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-8,n_real_sig,7.0,stack_matched_sampled_hvg2000
+celltype,pDC,IL-9,n_real_sig,380.0,stack_matched_sampled_hvg2000
+celltype,pDC,LIF,n_real_sig,18.0,stack_matched_sampled_hvg2000
+celltype,pDC,LIGHT,n_real_sig,17.0,stack_matched_sampled_hvg2000
+celltype,pDC,LT-alpha1-beta2,n_real_sig,24.0,stack_matched_sampled_hvg2000
+celltype,pDC,LT-alpha2-beta1,n_real_sig,40.0,stack_matched_sampled_hvg2000
+celltype,pDC,Leptin,n_real_sig,18.0,stack_matched_sampled_hvg2000
+celltype,pDC,M-CSF,n_real_sig,34.0,stack_matched_sampled_hvg2000
+celltype,pDC,Noggin,n_real_sig,112.0,stack_matched_sampled_hvg2000
+celltype,pDC,OSM,n_real_sig,12.0,stack_matched_sampled_hvg2000
+celltype,pDC,OX40L,n_real_sig,50.0,stack_matched_sampled_hvg2000
+celltype,pDC,PRL,n_real_sig,13.0,stack_matched_sampled_hvg2000
+celltype,pDC,PSPN,n_real_sig,36.0,stack_matched_sampled_hvg2000
+celltype,pDC,RANKL,n_real_sig,24.0,stack_matched_sampled_hvg2000
+celltype,pDC,SCF,n_real_sig,12.0,stack_matched_sampled_hvg2000
+celltype,pDC,TGF-beta1,n_real_sig,20.0,stack_matched_sampled_hvg2000
+celltype,pDC,TL1A,n_real_sig,28.0,stack_matched_sampled_hvg2000
+celltype,pDC,TNF-alpha,n_real_sig,169.0,stack_matched_sampled_hvg2000
+celltype,pDC,TPO,n_real_sig,11.0,stack_matched_sampled_hvg2000
+celltype,pDC,TRAIL,n_real_sig,96.0,stack_matched_sampled_hvg2000
+celltype,pDC,TSLP,n_real_sig,189.0,stack_matched_sampled_hvg2000
+celltype,pDC,TWEAK,n_real_sig,8.0,stack_matched_sampled_hvg2000
+celltype,pDC,VEGF,n_real_sig,4.0,stack_matched_sampled_hvg2000
+donor,Donor3,4-1BBL,n_real_sig,244.0,stack_matched_sampled_hvg2000
+donor,Donor3,ADSF,n_real_sig,621.0,stack_matched_sampled_hvg2000
+donor,Donor3,APRIL,n_real_sig,886.0,stack_matched_sampled_hvg2000
+donor,Donor3,BAFF,n_real_sig,626.0,stack_matched_sampled_hvg2000
+donor,Donor3,C3a,n_real_sig,348.0,stack_matched_sampled_hvg2000
+donor,Donor3,C5a,n_real_sig,422.0,stack_matched_sampled_hvg2000
+donor,Donor3,CD27L,n_real_sig,451.0,stack_matched_sampled_hvg2000
+donor,Donor3,CD30L,n_real_sig,455.0,stack_matched_sampled_hvg2000
+donor,Donor3,CD40L,n_real_sig,441.0,stack_matched_sampled_hvg2000
+donor,Donor3,CT-1,n_real_sig,477.0,stack_matched_sampled_hvg2000
+donor,Donor3,Decorin,n_real_sig,394.0,stack_matched_sampled_hvg2000
+donor,Donor3,EGF,n_real_sig,531.0,stack_matched_sampled_hvg2000
+donor,Donor3,EPO,n_real_sig,411.0,stack_matched_sampled_hvg2000
+donor,Donor3,FGF-beta,n_real_sig,421.0,stack_matched_sampled_hvg2000
+donor,Donor3,FLT3L,n_real_sig,327.0,stack_matched_sampled_hvg2000
+donor,Donor3,FasL,n_real_sig,462.0,stack_matched_sampled_hvg2000
+donor,Donor3,G-CSF,n_real_sig,322.0,stack_matched_sampled_hvg2000
+donor,Donor3,GDNF,n_real_sig,392.0,stack_matched_sampled_hvg2000
+donor,Donor3,GITRL,n_real_sig,172.0,stack_matched_sampled_hvg2000
+donor,Donor3,GM-CSF,n_real_sig,817.0,stack_matched_sampled_hvg2000
+donor,Donor3,HGF,n_real_sig,229.0,stack_matched_sampled_hvg2000
+donor,Donor3,IFN-alpha1,n_real_sig,875.0,stack_matched_sampled_hvg2000
+donor,Donor3,IFN-beta,n_real_sig,675.0,stack_matched_sampled_hvg2000
+donor,Donor3,IFN-epsilon,n_real_sig,597.0,stack_matched_sampled_hvg2000
+donor,Donor3,IFN-gamma,n_real_sig,703.0,stack_matched_sampled_hvg2000
+donor,Donor3,IFN-lambda1,n_real_sig,642.0,stack_matched_sampled_hvg2000
+donor,Donor3,IFN-lambda2,n_real_sig,560.0,stack_matched_sampled_hvg2000
+donor,Donor3,IFN-lambda3,n_real_sig,501.0,stack_matched_sampled_hvg2000
+donor,Donor3,IFN-omega,n_real_sig,1055.0,stack_matched_sampled_hvg2000
+donor,Donor3,IGF-1,n_real_sig,341.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-1-alpha,n_real_sig,1092.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-1-beta,n_real_sig,486.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-10,n_real_sig,1007.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-11,n_real_sig,553.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-12,n_real_sig,760.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-13,n_real_sig,812.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-15,n_real_sig,1122.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-16,n_real_sig,374.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-17A,n_real_sig,665.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-17B,n_real_sig,182.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-17C,n_real_sig,311.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-17D,n_real_sig,181.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-17E,n_real_sig,432.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-17F,n_real_sig,291.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-18,n_real_sig,1215.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-19,n_real_sig,455.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-1Ra,n_real_sig,1001.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-2,n_real_sig,771.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-20,n_real_sig,213.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-21,n_real_sig,482.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-22,n_real_sig,598.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-23,n_real_sig,346.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-24,n_real_sig,855.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-26,n_real_sig,274.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-27,n_real_sig,307.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-3,n_real_sig,1184.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-31,n_real_sig,324.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-32-beta,n_real_sig,1205.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-33,n_real_sig,1171.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-34,n_real_sig,454.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-35,n_real_sig,299.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-36-alpha,n_real_sig,845.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-36Ra,n_real_sig,825.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-4,n_real_sig,899.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-5,n_real_sig,442.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-6,n_real_sig,329.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-7,n_real_sig,939.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-8,n_real_sig,251.0,stack_matched_sampled_hvg2000
+donor,Donor3,IL-9,n_real_sig,1194.0,stack_matched_sampled_hvg2000
+donor,Donor3,LIF,n_real_sig,296.0,stack_matched_sampled_hvg2000
+donor,Donor3,LIGHT,n_real_sig,630.0,stack_matched_sampled_hvg2000
+donor,Donor3,LT-alpha1-beta2,n_real_sig,404.0,stack_matched_sampled_hvg2000
+donor,Donor3,LT-alpha2-beta1,n_real_sig,208.0,stack_matched_sampled_hvg2000
+donor,Donor3,Leptin,n_real_sig,483.0,stack_matched_sampled_hvg2000
+donor,Donor3,M-CSF,n_real_sig,386.0,stack_matched_sampled_hvg2000
+donor,Donor3,Noggin,n_real_sig,537.0,stack_matched_sampled_hvg2000
+donor,Donor3,OSM,n_real_sig,458.0,stack_matched_sampled_hvg2000
+donor,Donor3,OX40L,n_real_sig,605.0,stack_matched_sampled_hvg2000
+donor,Donor3,PRL,n_real_sig,128.0,stack_matched_sampled_hvg2000
+donor,Donor3,PSPN,n_real_sig,210.0,stack_matched_sampled_hvg2000
+donor,Donor3,RANKL,n_real_sig,367.0,stack_matched_sampled_hvg2000
+donor,Donor3,SCF,n_real_sig,364.0,stack_matched_sampled_hvg2000
+donor,Donor3,TGF-beta1,n_real_sig,102.0,stack_matched_sampled_hvg2000
+donor,Donor3,TL1A,n_real_sig,684.0,stack_matched_sampled_hvg2000
+donor,Donor3,TNF-alpha,n_real_sig,290.0,stack_matched_sampled_hvg2000
+donor,Donor3,TPO,n_real_sig,141.0,stack_matched_sampled_hvg2000
+donor,Donor3,TRAIL,n_real_sig,255.0,stack_matched_sampled_hvg2000
+donor,Donor3,TSLP,n_real_sig,995.0,stack_matched_sampled_hvg2000
+donor,Donor3,TWEAK,n_real_sig,344.0,stack_matched_sampled_hvg2000
+donor,Donor3,VEGF,n_real_sig,111.0,stack_matched_sampled_hvg2000
+donor,Donor4,4-1BBL,n_real_sig,535.0,stack_matched_sampled_hvg2000
+donor,Donor4,ADSF,n_real_sig,216.0,stack_matched_sampled_hvg2000
+donor,Donor4,APRIL,n_real_sig,235.0,stack_matched_sampled_hvg2000
+donor,Donor4,BAFF,n_real_sig,219.0,stack_matched_sampled_hvg2000
+donor,Donor4,C3a,n_real_sig,292.0,stack_matched_sampled_hvg2000
+donor,Donor4,C5a,n_real_sig,482.0,stack_matched_sampled_hvg2000
+donor,Donor4,CD27L,n_real_sig,494.0,stack_matched_sampled_hvg2000
+donor,Donor4,CD30L,n_real_sig,426.0,stack_matched_sampled_hvg2000
+donor,Donor4,CD40L,n_real_sig,1037.0,stack_matched_sampled_hvg2000
+donor,Donor4,CT-1,n_real_sig,434.0,stack_matched_sampled_hvg2000
+donor,Donor4,Decorin,n_real_sig,300.0,stack_matched_sampled_hvg2000
+donor,Donor4,EGF,n_real_sig,443.0,stack_matched_sampled_hvg2000
+donor,Donor4,EPO,n_real_sig,550.0,stack_matched_sampled_hvg2000
+donor,Donor4,FGF-beta,n_real_sig,354.0,stack_matched_sampled_hvg2000
+donor,Donor4,FLT3L,n_real_sig,167.0,stack_matched_sampled_hvg2000
+donor,Donor4,FasL,n_real_sig,283.0,stack_matched_sampled_hvg2000
+donor,Donor4,G-CSF,n_real_sig,833.0,stack_matched_sampled_hvg2000
+donor,Donor4,GDNF,n_real_sig,101.0,stack_matched_sampled_hvg2000
+donor,Donor4,GITRL,n_real_sig,247.0,stack_matched_sampled_hvg2000
+donor,Donor4,GM-CSF,n_real_sig,728.0,stack_matched_sampled_hvg2000
+donor,Donor4,HGF,n_real_sig,265.0,stack_matched_sampled_hvg2000
+donor,Donor4,IFN-alpha1,n_real_sig,526.0,stack_matched_sampled_hvg2000
+donor,Donor4,IFN-beta,n_real_sig,823.0,stack_matched_sampled_hvg2000
+donor,Donor4,IFN-epsilon,n_real_sig,555.0,stack_matched_sampled_hvg2000
+donor,Donor4,IFN-gamma,n_real_sig,684.0,stack_matched_sampled_hvg2000
+donor,Donor4,IFN-lambda1,n_real_sig,499.0,stack_matched_sampled_hvg2000
+donor,Donor4,IFN-lambda2,n_real_sig,642.0,stack_matched_sampled_hvg2000
+donor,Donor4,IFN-lambda3,n_real_sig,693.0,stack_matched_sampled_hvg2000
+donor,Donor4,IFN-omega,n_real_sig,878.0,stack_matched_sampled_hvg2000
+donor,Donor4,IGF-1,n_real_sig,255.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-1-alpha,n_real_sig,1367.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-1-beta,n_real_sig,747.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-10,n_real_sig,1003.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-11,n_real_sig,809.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-12,n_real_sig,581.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-13,n_real_sig,1186.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-15,n_real_sig,1170.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-16,n_real_sig,147.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-17A,n_real_sig,185.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-17B,n_real_sig,101.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-17C,n_real_sig,507.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-17D,n_real_sig,783.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-17E,n_real_sig,867.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-17F,n_real_sig,189.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-18,n_real_sig,1295.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-19,n_real_sig,225.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-1Ra,n_real_sig,1388.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-2,n_real_sig,787.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-20,n_real_sig,298.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-21,n_real_sig,523.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-22,n_real_sig,608.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-23,n_real_sig,524.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-24,n_real_sig,872.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-26,n_real_sig,76.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-27,n_real_sig,709.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-3,n_real_sig,1202.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-31,n_real_sig,1107.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-32-beta,n_real_sig,1007.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-33,n_real_sig,1409.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-34,n_real_sig,630.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-35,n_real_sig,397.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-36-alpha,n_real_sig,1148.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-36Ra,n_real_sig,1311.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-4,n_real_sig,984.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-5,n_real_sig,390.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-6,n_real_sig,731.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-7,n_real_sig,1166.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-8,n_real_sig,93.0,stack_matched_sampled_hvg2000
+donor,Donor4,IL-9,n_real_sig,1330.0,stack_matched_sampled_hvg2000
+donor,Donor4,LIF,n_real_sig,810.0,stack_matched_sampled_hvg2000
+donor,Donor4,LIGHT,n_real_sig,668.0,stack_matched_sampled_hvg2000
+donor,Donor4,LT-alpha1-beta2,n_real_sig,680.0,stack_matched_sampled_hvg2000
+donor,Donor4,LT-alpha2-beta1,n_real_sig,71.0,stack_matched_sampled_hvg2000
+donor,Donor4,Leptin,n_real_sig,711.0,stack_matched_sampled_hvg2000
+donor,Donor4,M-CSF,n_real_sig,607.0,stack_matched_sampled_hvg2000
+donor,Donor4,Noggin,n_real_sig,815.0,stack_matched_sampled_hvg2000
+donor,Donor4,OSM,n_real_sig,948.0,stack_matched_sampled_hvg2000
+donor,Donor4,OX40L,n_real_sig,577.0,stack_matched_sampled_hvg2000
+donor,Donor4,PRL,n_real_sig,480.0,stack_matched_sampled_hvg2000
+donor,Donor4,PSPN,n_real_sig,87.0,stack_matched_sampled_hvg2000
+donor,Donor4,RANKL,n_real_sig,205.0,stack_matched_sampled_hvg2000
+donor,Donor4,SCF,n_real_sig,1163.0,stack_matched_sampled_hvg2000
+donor,Donor4,TGF-beta1,n_real_sig,180.0,stack_matched_sampled_hvg2000
+donor,Donor4,TL1A,n_real_sig,719.0,stack_matched_sampled_hvg2000
+donor,Donor4,TNF-alpha,n_real_sig,151.0,stack_matched_sampled_hvg2000
+donor,Donor4,TPO,n_real_sig,244.0,stack_matched_sampled_hvg2000
+donor,Donor4,TRAIL,n_real_sig,71.0,stack_matched_sampled_hvg2000
+donor,Donor4,TSLP,n_real_sig,1300.0,stack_matched_sampled_hvg2000
+donor,Donor4,TWEAK,n_real_sig,468.0,stack_matched_sampled_hvg2000
+donor,Donor4,VEGF,n_real_sig,134.0,stack_matched_sampled_hvg2000
+donor,Donor6,4-1BBL,n_real_sig,357.0,stack_matched_sampled_hvg2000
+donor,Donor6,ADSF,n_real_sig,848.0,stack_matched_sampled_hvg2000
+donor,Donor6,APRIL,n_real_sig,474.0,stack_matched_sampled_hvg2000
+donor,Donor6,BAFF,n_real_sig,453.0,stack_matched_sampled_hvg2000
+donor,Donor6,C3a,n_real_sig,450.0,stack_matched_sampled_hvg2000
+donor,Donor6,C5a,n_real_sig,536.0,stack_matched_sampled_hvg2000
+donor,Donor6,CD27L,n_real_sig,464.0,stack_matched_sampled_hvg2000
+donor,Donor6,CD30L,n_real_sig,854.0,stack_matched_sampled_hvg2000
+donor,Donor6,CD40L,n_real_sig,626.0,stack_matched_sampled_hvg2000
+donor,Donor6,CT-1,n_real_sig,1008.0,stack_matched_sampled_hvg2000
+donor,Donor6,Decorin,n_real_sig,801.0,stack_matched_sampled_hvg2000
+donor,Donor6,EGF,n_real_sig,728.0,stack_matched_sampled_hvg2000
+donor,Donor6,EPO,n_real_sig,964.0,stack_matched_sampled_hvg2000
+donor,Donor6,FGF-beta,n_real_sig,671.0,stack_matched_sampled_hvg2000
+donor,Donor6,FLT3L,n_real_sig,887.0,stack_matched_sampled_hvg2000
+donor,Donor6,FasL,n_real_sig,556.0,stack_matched_sampled_hvg2000
+donor,Donor6,G-CSF,n_real_sig,627.0,stack_matched_sampled_hvg2000
+donor,Donor6,GDNF,n_real_sig,108.0,stack_matched_sampled_hvg2000
+donor,Donor6,GITRL,n_real_sig,700.0,stack_matched_sampled_hvg2000
+donor,Donor6,GM-CSF,n_real_sig,684.0,stack_matched_sampled_hvg2000
+donor,Donor6,HGF,n_real_sig,264.0,stack_matched_sampled_hvg2000
+donor,Donor6,IFN-alpha1,n_real_sig,756.0,stack_matched_sampled_hvg2000
+donor,Donor6,IFN-beta,n_real_sig,1168.0,stack_matched_sampled_hvg2000
+donor,Donor6,IFN-epsilon,n_real_sig,675.0,stack_matched_sampled_hvg2000
+donor,Donor6,IFN-gamma,n_real_sig,760.0,stack_matched_sampled_hvg2000
+donor,Donor6,IFN-lambda1,n_real_sig,924.0,stack_matched_sampled_hvg2000
+donor,Donor6,IFN-lambda2,n_real_sig,644.0,stack_matched_sampled_hvg2000
+donor,Donor6,IFN-lambda3,n_real_sig,380.0,stack_matched_sampled_hvg2000
+donor,Donor6,IFN-omega,n_real_sig,1005.0,stack_matched_sampled_hvg2000
+donor,Donor6,IGF-1,n_real_sig,223.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-1-alpha,n_real_sig,791.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-1-beta,n_real_sig,980.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-10,n_real_sig,979.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-11,n_real_sig,580.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-12,n_real_sig,858.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-13,n_real_sig,1149.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-15,n_real_sig,1067.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-16,n_real_sig,460.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-17A,n_real_sig,702.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-17B,n_real_sig,493.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-17C,n_real_sig,359.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-17D,n_real_sig,541.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-17E,n_real_sig,414.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-17F,n_real_sig,486.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-18,n_real_sig,416.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-19,n_real_sig,938.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-1Ra,n_real_sig,683.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-2,n_real_sig,1050.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-20,n_real_sig,717.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-21,n_real_sig,743.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-22,n_real_sig,902.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-23,n_real_sig,754.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-24,n_real_sig,452.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-26,n_real_sig,826.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-27,n_real_sig,375.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-3,n_real_sig,1082.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-31,n_real_sig,544.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-32-beta,n_real_sig,1159.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-33,n_real_sig,462.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-34,n_real_sig,1111.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-35,n_real_sig,148.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-36-alpha,n_real_sig,874.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-36Ra,n_real_sig,899.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-4,n_real_sig,847.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-5,n_real_sig,165.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-6,n_real_sig,812.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-7,n_real_sig,1160.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-8,n_real_sig,651.0,stack_matched_sampled_hvg2000
+donor,Donor6,IL-9,n_real_sig,742.0,stack_matched_sampled_hvg2000
+donor,Donor6,LIF,n_real_sig,578.0,stack_matched_sampled_hvg2000
+donor,Donor6,LIGHT,n_real_sig,391.0,stack_matched_sampled_hvg2000
+donor,Donor6,LT-alpha1-beta2,n_real_sig,332.0,stack_matched_sampled_hvg2000
+donor,Donor6,LT-alpha2-beta1,n_real_sig,110.0,stack_matched_sampled_hvg2000
+donor,Donor6,Leptin,n_real_sig,367.0,stack_matched_sampled_hvg2000
+donor,Donor6,M-CSF,n_real_sig,895.0,stack_matched_sampled_hvg2000
+donor,Donor6,Noggin,n_real_sig,840.0,stack_matched_sampled_hvg2000
+donor,Donor6,OSM,n_real_sig,642.0,stack_matched_sampled_hvg2000
+donor,Donor6,OX40L,n_real_sig,598.0,stack_matched_sampled_hvg2000
+donor,Donor6,PRL,n_real_sig,219.0,stack_matched_sampled_hvg2000
+donor,Donor6,PSPN,n_real_sig,315.0,stack_matched_sampled_hvg2000
+donor,Donor6,RANKL,n_real_sig,725.0,stack_matched_sampled_hvg2000
+donor,Donor6,SCF,n_real_sig,616.0,stack_matched_sampled_hvg2000
+donor,Donor6,TGF-beta1,n_real_sig,146.0,stack_matched_sampled_hvg2000
+donor,Donor6,TL1A,n_real_sig,425.0,stack_matched_sampled_hvg2000
+donor,Donor6,TNF-alpha,n_real_sig,458.0,stack_matched_sampled_hvg2000
+donor,Donor6,TPO,n_real_sig,289.0,stack_matched_sampled_hvg2000
+donor,Donor6,TRAIL,n_real_sig,708.0,stack_matched_sampled_hvg2000
+donor,Donor6,TSLP,n_real_sig,856.0,stack_matched_sampled_hvg2000
+donor,Donor6,TWEAK,n_real_sig,471.0,stack_matched_sampled_hvg2000
+donor,Donor6,VEGF,n_real_sig,141.0,stack_matched_sampled_hvg2000

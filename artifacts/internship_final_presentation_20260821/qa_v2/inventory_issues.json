@@ -1,0 +1,17 @@
+{
+  "slide-08": {
+    "shape-039": {
+      "name": "TextBox 39",
+      "text": "\u8c22\u8c22",
+      "bounds_in": {
+        "x": 5.86,
+        "y": 6.82,
+        "w": 1.6,
+        "h": 0.24
+      },
+      "overflow": {
+        "overflow_inches": 0.154
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+任务,能力层,指标 A,指标 B,Spearman rho,配对条件数
+donor,干预识别,PDS L1,PDS L2,0.9673030588179816,1620
+donor,干预识别,PDS cosine,PDS L2,0.6782690497902223,1620
+donor,全局效应,Pearson delta,Delta cosine,0.9963859633866367,1620
+donor,全局效应,Pearson delta,Spearman delta,0.9333122491409779,1620
+donor,全局效应,Pearson delta,Sign match topK,0.9455812594804913,1620
+donor,DEG 恢复,Overlap@100,Signed@100,0.9296676007420621,1620
+donor,DEG 恢复,Overlap@100,Overlap@200,0.9139587935788231,1620
+donor,DEG 恢复,Recovery@Nreal,Signed@Nreal,0.9155375608050845,1620
+donor,分布恢复,Energy PCA,Sliced Wasserstein,0.9895657606151324,1620
+donor,分布恢复,Energy PCA,MMD RBF,0.9667740676232144,1620
+donor,分布恢复,Covariance corr,PC variance corr,0.8140258379047426,1350
+celltype,干预识别,PDS L1,PDS L2,0.9690264398023946,2160
+celltype,干预识别,PDS cosine,PDS L2,0.7747189321858979,2160
+celltype,全局效应,Pearson delta,Delta cosine,0.998591296386328,2154
+celltype,全局效应,Pearson delta,Spearman delta,0.8781128380529161,2154
+celltype,全局效应,Pearson delta,Sign match topK,0.927198358100844,2154
+celltype,DEG 恢复,Overlap@100,Signed@100,0.9298890969660221,2160
+celltype,DEG 恢复,Overlap@100,Overlap@200,0.9228946266090937,2160
+celltype,DEG 恢复,Recovery@Nreal,Signed@Nreal,0.9505707209429526,2160
+celltype,分布恢复,Energy PCA,Sliced Wasserstein,0.9616916803416854,2154
+celltype,分布恢复,Energy PCA,MMD RBF,0.6107664032453242,2154
+celltype,分布恢复,Covariance corr,PC variance corr,0.6085382556504717,1795

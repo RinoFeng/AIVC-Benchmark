@@ -1,0 +1,55 @@
+task,gene_space,model,metric,score_0_1
+celltype,hvg2000,CellFlow,discrimination_score_cosine,0.045274476513865375
+celltype,hvg2000,Context mean,discrimination_score_cosine,0.0
+celltype,hvg2000,PerturbDiff,discrimination_score_cosine,1.0
+celltype,hvg2000,Perturbation mean,discrimination_score_cosine,0.26910016977928697
+celltype,hvg2000,ST+HVG,discrimination_score_cosine,0.88388983210715
+celltype,hvg2000,CellFlow,pearson_delta,0.41872733036569887
+celltype,hvg2000,Context mean,pearson_delta,0.0
+celltype,hvg2000,PerturbDiff,pearson_delta,1.0
+celltype,hvg2000,Perturbation mean,pearson_delta,0.39556377506762447
+celltype,hvg2000,ST+HVG,pearson_delta,0.6585512477072568
+celltype,hvg2000,CellFlow,spearman_delta,0.497354063634236
+celltype,hvg2000,Context mean,spearman_delta,0.0
+celltype,hvg2000,PerturbDiff,spearman_delta,1.0
+celltype,hvg2000,Perturbation mean,spearman_delta,0.5458746221607207
+celltype,hvg2000,ST+HVG,spearman_delta,0.9869959815861736
+celltype,hvg2000,CellFlow,delta_cosine_similarity,0.41242965518407965
+celltype,hvg2000,Context mean,delta_cosine_similarity,0.0
+celltype,hvg2000,PerturbDiff,delta_cosine_similarity,1.0
+celltype,hvg2000,Perturbation mean,delta_cosine_similarity,0.40424633259957954
+celltype,hvg2000,ST+HVG,delta_cosine_similarity,0.683233042911682
+celltype,hvg2000,CellFlow,abs_log2_delta_norm_ratio,0.6519799888690175
+celltype,hvg2000,Context mean,abs_log2_delta_norm_ratio,0.0
+celltype,hvg2000,PerturbDiff,abs_log2_delta_norm_ratio,0.7819178408952453
+celltype,hvg2000,Perturbation mean,abs_log2_delta_norm_ratio,0.9847276915033785
+celltype,hvg2000,ST+HVG,abs_log2_delta_norm_ratio,1.0
+celltype,hvg2000,CellFlow,overlap_at_100,0.967483827034389
+celltype,hvg2000,Context mean,overlap_at_100,0.0
+celltype,hvg2000,PerturbDiff,overlap_at_100,0.7987742594484167
+celltype,hvg2000,Perturbation mean,overlap_at_100,1.0
+celltype,hvg2000,ST+HVG,overlap_at_100,0.5052774940415391
+celltype,hvg2000,CellFlow,signed_recovery_at_100,0.9867941712204007
+celltype,hvg2000,Context mean,signed_recovery_at_100,0.0
+celltype,hvg2000,PerturbDiff,signed_recovery_at_100,0.8551912568306012
+celltype,hvg2000,Perturbation mean,signed_recovery_at_100,1.0
+celltype,hvg2000,ST+HVG,signed_recovery_at_100,0.39913479052823314
+celltype,hvg2000,CellFlow,recovery_at_N_real,0.8661409736359452
+celltype,hvg2000,Context mean,recovery_at_N_real,0.0
+celltype,hvg2000,PerturbDiff,recovery_at_N_real,0.821953367919734
+celltype,hvg2000,Perturbation mean,recovery_at_N_real,1.0
+celltype,hvg2000,ST+HVG,recovery_at_N_real,0.4747046269759715
+celltype,hvg2000,CellFlow,energy_distance_pca,0.0
+celltype,hvg2000,Context mean,energy_distance_pca,0.2757115433911273
+celltype,hvg2000,PerturbDiff,energy_distance_pca,0.749818219524615
+celltype,hvg2000,Perturbation mean,energy_distance_pca,1.0
+celltype,hvg2000,ST+HVG,energy_distance_pca,0.7592025072908395
+celltype,hvg2000,CellFlow,mmd_rbf_pca,0.0
+celltype,hvg2000,Context mean,mmd_rbf_pca,1.0
+celltype,hvg2000,PerturbDiff,mmd_rbf_pca,0.7547477297286277
+celltype,hvg2000,Perturbation mean,mmd_rbf_pca,0.9897140423694782
+celltype,hvg2000,ST+HVG,mmd_rbf_pca,0.86113798286034
+celltype,hvg2000,CellFlow,covariance_corr_pca,0.27290928526703395
+celltype,hvg2000,PerturbDiff,covariance_corr_pca,0.0
+celltype,hvg2000,Perturbation mean,covariance_corr_pca,1.0
+celltype,hvg2000,ST+HVG,covariance_corr_pca,0.5604451025271465

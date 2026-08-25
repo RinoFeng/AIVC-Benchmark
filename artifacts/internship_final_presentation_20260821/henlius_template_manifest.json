@@ -1,0 +1,611 @@
+{
+  "schema_version": "reference_deck_manifest_v1",
+  "source": {
+    "filename": "Henlius PPT模板_英_2026_V1.0.pptx",
+    "normalized_office_sha256": "dee18636f1b054a8b3d944ec71dd8c7cc2c95a1dd4f08f49c65cb0e94730c15b"
+  },
+  "slide_size_emu": {
+    "width": 12192000,
+    "height": 6858000
+  },
+  "slide_count": 8,
+  "slides": [
+    {
+      "slide_id": "slide-256",
+      "slide_index": 1,
+      "powerpoint_slide_id": 256,
+      "element_count": 2,
+      "elements": [
+        {
+          "element_id": "shape-2",
+          "shape_id": 2,
+          "name": "Title 1",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 426720,
+            "y": 1827169,
+            "w": 9144000,
+            "h": 641712,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "4afb5399d2ba1ccd9dd8835319dc066b1ef58bdd76f60300073c861aad48ae59",
+          "style_sha256": "3b28289f1d24954d9257b85eb57319dac9b0e86e904f855b5ebb0cb369a7dfa1",
+          "text": "Click to edit Master title style",
+          "text_sha256": "575c2aafa69d0be2dd4e36c56d9325ce041e821118f4b5df9fd20a791ed1eec1",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-3",
+          "shape_id": 3,
+          "name": "Subtitle 2",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 426720,
+            "y": 2869263,
+            "w": 9144000,
+            "h": 498507,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "f23e1d7318291621d13116f99789c76f3b5e7175c73142c8ef2c821abbe8591f",
+          "style_sha256": "24a544cd878124de757f652d8f83230cadf12acefff87000c75831bdc44315b3",
+          "text": "Click to edit Master subtitle style",
+          "text_sha256": "278513fdd1ea641bb80424684d3282d47230f5a5842b72edfe10426b1d0511d5",
+          "alt_text": ""
+        }
+      ]
+    },
+    {
+      "slide_id": "slide-258",
+      "slide_index": 2,
+      "powerpoint_slide_id": 258,
+      "element_count": 5,
+      "elements": [
+        {
+          "element_id": "shape-2",
+          "shape_id": 2,
+          "name": "矩形 1",
+          "object_kind": "shape",
+          "editable": true,
+          "geometry": {
+            "x": 0,
+            "y": 0,
+            "w": 12191999,
+            "h": 6858000,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "13df38a02420915df43c6abc015b8ccfcd44c12d3d1d598f48f6568e9263b587",
+          "style_sha256": "ae2c0e9fe2a9a03abf2f0db4b99fdac3cb874557d552ae0186014ddbc90126fd",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-5",
+          "shape_id": 5,
+          "name": "图片 4",
+          "object_kind": "image",
+          "editable": true,
+          "geometry": {
+            "x": 0,
+            "y": 0,
+            "w": 12192000,
+            "h": 6858000,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "51e2e77ee65117b89e69adbc57ce87a3bce73669dccf1252d737a84cef313305",
+          "style_sha256": "fb16e329761be31beb2c48403d1b0c8d8422ef0c0dd9c8e494223d42d26f267b",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": "卡通人物\n\n中度可信度描述已自动生成"
+        },
+        {
+          "element_id": "shape-10",
+          "shape_id": 10,
+          "name": "图片 9",
+          "object_kind": "image",
+          "editable": true,
+          "geometry": {
+            "x": 10264157,
+            "y": 201804,
+            "w": 1647106,
+            "h": 627539,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "54ec3aa70dcaf2aa7cab43155f306eb47c8c239cb3129128527a1d2cc3ca8b14",
+          "style_sha256": "144bf90088f1feaf9523b8b0a1bf5e1dff20f455f934ae1d42151b8a197be641",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": "徽标\n\n描述已自动生成"
+        },
+        {
+          "element_id": "shape-13",
+          "shape_id": 13,
+          "name": "文本框 12",
+          "object_kind": "text",
+          "editable": true,
+          "geometry": {
+            "x": 711767,
+            "y": 795872,
+            "w": 3076752,
+            "h": 608099,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "7a798a9b9a89bc58a618e098373e1ce54ae679d250acafd3ba0c6df93f8d330c",
+          "style_sha256": "49fdc933199938f6ad24f89c7c405ccbbefdd47cb1c66ac9be88c94fb238a286",
+          "text": "CONTENTS",
+          "text_sha256": "eabe6aca2f0dcdbddb32c8f06e6edfa1b78618efaf57d677950d443b91d99175",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-9",
+          "shape_id": 9,
+          "name": "标题 1",
+          "object_kind": "text",
+          "editable": true,
+          "geometry": {
+            "x": 711767,
+            "y": 1629747,
+            "w": 5932420,
+            "h": 3860551,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "88d9088282c5e7da9d26a349382be8316f3251aea94882296b36f2519499e530",
+          "style_sha256": "42261aecbefe977269af87f4c03c1366197184e133f540bc95efc03201f161ba",
+          "text": "Click to edit title\nClick to edit title\nClick to edit title\nClick to edit title\nClick to edit title",
+          "text_sha256": "3dcd45f692ebc7a2ffdf04cb120e001939cc443b21e1b93b8b76145fa1024fa9",
+          "alt_text": ""
+        }
+      ]
+    },
+    {
+      "slide_id": "slide-271",
+      "slide_index": 3,
+      "powerpoint_slide_id": 271,
+      "element_count": 4,
+      "elements": [
+        {
+          "element_id": "shape-2",
+          "shape_id": 2,
+          "name": "Title 1",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 2611120,
+            "y": 2326278,
+            "w": 8097520,
+            "h": 833121,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "68c41c9ef4e36402746e695acb05c5c9b979c39a70447e23a5aadd46d94e2909",
+          "style_sha256": "3b28289f1d24954d9257b85eb57319dac9b0e86e904f855b5ebb0cb369a7dfa1",
+          "text": "Click to edit Master title style",
+          "text_sha256": "575c2aafa69d0be2dd4e36c56d9325ce041e821118f4b5df9fd20a791ed1eec1",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-3",
+          "shape_id": 3,
+          "name": "Text Placeholder 2",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 2611120,
+            "y": 3298555,
+            "w": 8097520,
+            "h": 652416,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "0392c8834793f8463128a6037cf700a54f3599b0c797a99dbb86d64dcd62f9e8",
+          "style_sha256": "2acbeb18c931d29984eef56446d85978c902dad557f819524e2959c07c0c21a9",
+          "text": "Click to edit Master text styles",
+          "text_sha256": "855775eb8d549b8a3889a58396cf9aefaa146ecc87db4580f95ea769e377b877",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-4",
+          "shape_id": 4,
+          "name": "文本框 6",
+          "object_kind": "text",
+          "editable": true,
+          "geometry": {
+            "x": 413599,
+            "y": 2217335,
+            "w": 1565564,
+            "h": 1621597,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "1394cbb801cdc2f964cce0d79937f1e5b78af122492ee925c1b520f34379b7f7",
+          "style_sha256": "1ffca97db29cb392281a543d59d9ba8141f0b9c51d8bee74f5d42dfefadeb2fc",
+          "text": "01",
+          "text_sha256": "938db8c9f82c8cb58d3f3ef4fd250036a48d26a712753d2fde5abd03a85cabf4",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-5",
+          "shape_id": 5,
+          "name": "灯片编号占位符 4",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 434898,
+            "y": 6549599,
+            "w": 296555,
+            "h": 313546,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "ed1254cad1e5cfdcfa8d503a1cdf32b29d93c73b43d10d7af926c7c0f7e2d341",
+          "style_sha256": "9b99c2bd17d0387e9efeedced2824c2d09f6656108382cefaee698697f5ed5e7",
+          "text": "3",
+          "text_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "alt_text": ""
+        }
+      ]
+    },
+    {
+      "slide_id": "slide-270",
+      "slide_index": 4,
+      "powerpoint_slide_id": 270,
+      "element_count": 3,
+      "elements": [
+        {
+          "element_id": "shape-2",
+          "shape_id": 2,
+          "name": "Title 1",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 434898,
+            "y": 365125,
+            "w": 11363090,
+            "h": 467995,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "b8bbc2239dcfcdadf855e2e6d9db6fd39e4552137deff4d04bcfbbe51ceaa3a3",
+          "style_sha256": "3b28289f1d24954d9257b85eb57319dac9b0e86e904f855b5ebb0cb369a7dfa1",
+          "text": "Click to edit Master title style",
+          "text_sha256": "575c2aafa69d0be2dd4e36c56d9325ce041e821118f4b5df9fd20a791ed1eec1",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-4",
+          "shape_id": 4,
+          "name": "灯片编号占位符 3",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 434898,
+            "y": 6549599,
+            "w": 296555,
+            "h": 313546,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "ed1254cad1e5cfdcfa8d503a1cdf32b29d93c73b43d10d7af926c7c0f7e2d341",
+          "style_sha256": "299f3f8ace446d8146b567b0a8e8c03bf13d0a1e696aadc8fddd47b572854157",
+          "text": "4",
+          "text_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-3",
+          "shape_id": 3,
+          "name": "Content Placeholder 2",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 420688,
+            "y": 1103313,
+            "w": 11393487,
+            "h": 4543425,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "41df9a58f79cd6144f1cb89412a1d9c0095962fc8c48197e6193a3349c49e31d",
+          "style_sha256": "2ecfb399a772f03e9f1c1de26ce80752c81780faf8bf38be5113ec2d9cceb204",
+          "text": "Click to edit Master text styles\nSecond level\nThird level\nFourth level\nFifth level",
+          "text_sha256": "727c1665ea7ca5df175e8598f9b51ff618813f7b00a8de7fb189294021d9a1e7",
+          "alt_text": ""
+        }
+      ]
+    },
+    {
+      "slide_id": "slide-7401",
+      "slide_index": 5,
+      "powerpoint_slide_id": 7401,
+      "element_count": 3,
+      "elements": [
+        {
+          "element_id": "shape-2",
+          "shape_id": 2,
+          "name": "标题 1",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 434898,
+            "y": 365125,
+            "w": 11363090,
+            "h": 467995,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "b8bbc2239dcfcdadf855e2e6d9db6fd39e4552137deff4d04bcfbbe51ceaa3a3",
+          "style_sha256": "91bc2c506c11bea6d763f37c97f9e5cc8dd3d19134f06d8347d17b4c5fc93456",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-3",
+          "shape_id": 3,
+          "name": "灯片编号占位符 2",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 434898,
+            "y": 6549599,
+            "w": 296555,
+            "h": 313546,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "ed1254cad1e5cfdcfa8d503a1cdf32b29d93c73b43d10d7af926c7c0f7e2d341",
+          "style_sha256": "267747364cd39e5d57d762faaa0ba0128265d8a1b3c5cf3b177ce90f10275eca",
+          "text": "5",
+          "text_sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-4",
+          "shape_id": 4,
+          "name": "内容占位符 3",
+          "object_kind": "placeholder",
+          "editable": true,
+          "geometry": {
+            "x": 420688,
+            "y": 1103313,
+            "w": 11393487,
+            "h": 4543425,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "41df9a58f79cd6144f1cb89412a1d9c0095962fc8c48197e6193a3349c49e31d",
+          "style_sha256": "7dd03cd4b36191d2b80cf7a52a681629447c04a6bff6eefc5857305d39a66a2a",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": ""
+        }
+      ]
+    },
+    {
+      "slide_id": "slide-7399",
+      "slide_index": 6,
+      "powerpoint_slide_id": 7399,
+      "element_count": 4,
+      "elements": [
+        {
+          "element_id": "shape-5",
+          "shape_id": 5,
+          "name": "矩形 4",
+          "object_kind": "shape",
+          "editable": true,
+          "geometry": {
+            "x": 0,
+            "y": 0,
+            "w": 12191999,
+            "h": 6858000,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "13df38a02420915df43c6abc015b8ccfcd44c12d3d1d598f48f6568e9263b587",
+          "style_sha256": "0c6746f1fd069feaf7f7512ce69124deda7e32129db586beb89498fd3de57c3f",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-10",
+          "shape_id": 10,
+          "name": "图片 9",
+          "object_kind": "image",
+          "editable": true,
+          "geometry": {
+            "x": 0,
+            "y": 0,
+            "w": 12192000,
+            "h": 6858000,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "51e2e77ee65117b89e69adbc57ce87a3bce73669dccf1252d737a84cef313305",
+          "style_sha256": "144bf90088f1feaf9523b8b0a1bf5e1dff20f455f934ae1d42151b8a197be641",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": "卡通人物\n\n中度可信度描述已自动生成"
+        },
+        {
+          "element_id": "shape-27",
+          "shape_id": 27,
+          "name": "文本框 26",
+          "object_kind": "text",
+          "editable": true,
+          "geometry": {
+            "x": 4820574,
+            "y": 2091041,
+            "w": 3038195,
+            "h": 1015663,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "059f63e213751fe32fd880a55256c20e20a9c83a13e97814aa98b2c0867572d6",
+          "style_sha256": "126f62444c163a18a51533fca377ac66a7357941cafec771dc203f0e4d249c33",
+          "text": "Thanks！",
+          "text_sha256": "42a30062b234c6605fd774b598eb7dba52b867b5022f3a8e1aa5fb60a7a772d4",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-4",
+          "shape_id": 4,
+          "name": "图片 3",
+          "object_kind": "image",
+          "editable": true,
+          "geometry": {
+            "x": 527503,
+            "y": 5524501,
+            "w": 2095500,
+            "h": 889000,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "f873902bd92f20800f96d8ee2dd2c85491f70aef92755791e1fa008f00e5654a",
+          "style_sha256": "dcb8ea1d010945b843e546e299ea4d1ebf8c9cc1350aa81c5de8c2f8d7f04029",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": "图片包含 游戏机, 画, 食物\n\n描述已自动生成"
+        }
+      ]
+    },
+    {
+      "slide_id": "slide-264",
+      "slide_index": 7,
+      "powerpoint_slide_id": 264,
+      "element_count": 4,
+      "elements": [
+        {
+          "element_id": "shape-9",
+          "shape_id": 9,
+          "name": "矩形 8",
+          "object_kind": "shape",
+          "editable": true,
+          "geometry": {
+            "x": 228599,
+            "y": 72335,
+            "w": 11963401,
+            "h": 2479841,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "1599125cace3b905c65818eef9247d705895ef39e2cb7b27d67aa6e758e43222",
+          "style_sha256": "36b5de9959de309f97d32a0c4667379e1c2b56316f7edc1270e2434e21e236ba",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-4",
+          "shape_id": 4,
+          "name": "直线连接符 4",
+          "object_kind": "line",
+          "editable": false,
+          "geometry": {
+            "x": 5261600,
+            "y": 1892651,
+            "w": 1668800,
+            "h": 0,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "260edc944e6b83000f120c8e94404bfab2d35060becb0969e41d2417906e4408",
+          "style_sha256": "082749e79d458ab130a8d81c52d8cdccbc36b447a68d336194d96df91611a741",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-6",
+          "shape_id": 6,
+          "name": "文本框 5",
+          "object_kind": "text",
+          "editable": true,
+          "geometry": {
+            "x": 725571,
+            "y": 2552176,
+            "w": 10726340,
+            "h": 1785104,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "0827648c5d2d133e063a77c4a7cebd94e8c6a2367fc7710af4f0241000a33d8f",
+          "style_sha256": "098343219a949b475cb3fb284dfd66437ebfd5da5c650867da2ba6a836a5605f",
+          "text": "Henlius, the representor or the provider does not make express or implied warranties, statements or representations on the content of this document (the content of this document may also include forward-looking statements), including but not limited to the statements about the timeliness, universality and accuracy of the content for any specific purpose or with regard to the correctness of the information obtained by using the content of this document. If any conduct or consequence is caused due to any mistake, omission or incorrectness of relevant content, Henlius, the representor or the provider shall not be liable.\n\nAll rights, including copyrights, of this document and the content contained herein shall be exclusively owned by Henlius, among which the relevant words “Henlius” and “复宏汉霖”, patterns and relevant logos are the names, trademarks and logos legally owned by Henlius. No third party could use them by any means including reproduction without written consent from Henlius.\n\nThe content of this document does not include and shall not be deemed as any advice (including but not limited to medical advice and investment advice). You shall be liable for any decision made by yourself based on the content of this document.",
+          "text_sha256": "07c1f0f2027e7278bdd8c74ffb1777c6624d5b610fbffc5fa0c663675c87cbb5",
+          "alt_text": ""
+        },
+        {
+          "element_id": "shape-7",
+          "shape_id": 7,
+          "name": "标题 1",
+          "object_kind": "text",
+          "editable": true,
+          "geometry": {
+            "x": 4833886,
+            "y": 1312255,
+            "w": 2524227,
+            "h": 580396,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "a0fc3cad9b3167b09cc946dc472726ce6d9c18b47c2804a69279be450731f321",
+          "style_sha256": "5d8911bf1ff1426dce8fb36db6891a7e2aa67e0403d36221fe95a48ddc25e850",
+          "text": "Disclaimer",
+          "text_sha256": "129c678fce59acee7ac6a6fdb67b63107a6fece4ff4dbbcaca8bb40bcc92874a",
+          "alt_text": ""
+        }
+      ]
+    },
+    {
+      "slide_id": "slide-269",
+      "slide_index": 8,
+      "powerpoint_slide_id": 269,
+      "element_count": 3,
+      "elements": [
+        {
+          "element_id": "shape-7",
+          "shape_id": 7,
+          "name": "图片 6",
+          "object_kind": "image",
+          "editable": true,
+          "geometry": {
+            "x": 3174,
+            "y": 0,
+            "w": 12185651,
+            "h": 6858000,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "01d37469e0bca34da1e5766a96163d465e06f15f905daf1c2e1217a05d75a9e6",
+          "style_sha256": "fe0746f3f3ed477d2ada3a2455cae08428506ca9de4efa900057cec95a361fa0",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": "图片包含 文本\n\n描述已自动生成"
+        },
+        {
+          "element_id": "shape-4",
+          "shape_id": 4,
+          "name": "图片 3",
+          "object_kind": "image",
+          "editable": true,
+          "geometry": {
+            "x": 10855948,
+            "y": 5525436,
+            "w": 1055003,
+            "h": 1054563,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "2379fe3133b40ce69dc0eb04cc418c5ff55cf0ea53e44702b53a525c05160190",
+          "style_sha256": "dcb8ea1d010945b843e546e299ea4d1ebf8c9cc1350aa81c5de8c2f8d7f04029",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": "QR 代码\n\n描述已自动生成"
+        },
+        {
+          "element_id": "shape-5",
+          "shape_id": 5,
+          "name": "图片 4",
+          "object_kind": "image",
+          "editable": true,
+          "geometry": {
+            "x": 4552866,
+            "y": 1870347,
+            "w": 2875069,
+            "h": 1099324,
+            "rotation": 0.0
+          },
+          "geometry_sha256": "ef74eea832faa35bf62212596d37fe975011c15400a2e7faf745c0038c11a679",
+          "style_sha256": "fb16e329761be31beb2c48403d1b0c8d8422ef0c0dd9c8e494223d42d26f267b",
+          "text": "",
+          "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "alt_text": "徽标\n\n描述已自动生成"
+        }
+      ]
+    }
+  ],
+  "manifest_sha256": "0f671de98a163790d764f02a9f434c985b931336bfd39009287d6be38bc272f2"
+}

@@ -1,0 +1,57 @@
+# Raw and processed biological data
+*.h5ad
+*.h5
+*.hdf5
+*.loom
+*.zarr/
+*.zarr.zip
+
+# Model checkpoints and embeddings
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Large or reproducible intermediate tables
+metric_long*.csv
+merged_pred_de.csv
+merged_real_de.csv
+**/de_inputs/
+**/sampled_pairs/
+
+# Runtime output and caches
+*.log
+*.nohup.log
+nohup.out
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+tmp/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+credentials*
+*secret*
+*token*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

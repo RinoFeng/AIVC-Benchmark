@@ -1,0 +1,25 @@
+task,layer,metric,best_model,best_value,protocol
+donor,Perturbation identity,discrimination_score_cosine,ST+SE,0.7906584362139917,standard_full_prediction
+donor,Global effect,pearson_delta,ST+SE,0.3517821499355079,standard_full_prediction
+donor,Global effect,spearman_delta,ST+SE,0.29271344849236997,standard_full_prediction
+donor,Global effect,delta_cosine_similarity,ST+SE,0.3545138627714939,standard_full_prediction
+donor,Global effect,abs_log2_delta_norm_ratio,ST+HVG,0.5467402667787387,standard_full_prediction
+donor,DEG recovery,overlap_at_100,ST+SE,0.21237037037037035,standard_full_prediction
+donor,DEG recovery,signed_recovery_at_100,ST+SE,0.155,standard_full_prediction
+donor,DEG recovery,recovery_at_N_real,ST+SE,0.48152704006405345,standard_full_prediction
+donor,Distribution recovery,energy_distance_pca,ST+SE,0.26993919655128756,standard_full_prediction
+donor,Distribution recovery,mmd_rbf_pca,ST+SE,0.010577411158362734,standard_full_prediction
+donor,Distribution recovery,sliced_wasserstein_pca,ST+SE,0.21151612483792834,standard_full_prediction
+donor,Distribution recovery,covariance_corr_pca,ST+HVG,0.8584319297139117,standard_full_prediction
+celltype,Perturbation identity,discrimination_score_cosine,ST+SE,0.9528086419753087,standard_full_prediction
+celltype,Global effect,pearson_delta,ST+SE,0.4095186068215851,standard_full_prediction
+celltype,Global effect,spearman_delta,ST+SE,0.2723374137234453,standard_full_prediction
+celltype,Global effect,delta_cosine_similarity,ST+SE,0.4081344656411752,standard_full_prediction
+celltype,Global effect,abs_log2_delta_norm_ratio,ST+HVG,0.9663552863737754,standard_full_prediction
+celltype,DEG recovery,overlap_at_100,Perturbation mean,0.18513888888888888,standard_full_prediction
+celltype,DEG recovery,signed_recovery_at_100,Perturbation mean,0.13383333333333333,standard_full_prediction
+celltype,DEG recovery,recovery_at_N_real,Perturbation mean,0.3710659756113065,standard_full_prediction
+celltype,Distribution recovery,energy_distance_pca,Perturbation mean,0.5814776887905583,standard_full_prediction
+celltype,Distribution recovery,mmd_rbf_pca,ST+SE,0.023152335610240608,standard_full_prediction
+celltype,Distribution recovery,sliced_wasserstein_pca,Perturbation mean,0.2242257264099745,standard_full_prediction
+celltype,Distribution recovery,covariance_corr_pca,Perturbation mean,0.7839059004085023,standard_full_prediction

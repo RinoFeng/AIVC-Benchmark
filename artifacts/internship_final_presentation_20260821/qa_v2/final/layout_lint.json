@@ -1,0 +1,176 @@
+{
+  "input": "/data/zyfeng/State/results/summary/internship_final_presentation_20260821/zyfeng_internship_final_presentation_20260824_v2.pptx",
+  "style_preset": "executive-clinical",
+  "renderer_detected": "python-pptx",
+  "summary": {
+    "slide_count": 8,
+    "violation_count": 7,
+    "error_count": 3,
+    "warning_count": 4,
+    "density_score_by_slide": [
+      {
+        "slide_index": 0,
+        "density_score": 0.3787
+      },
+      {
+        "slide_index": 1,
+        "density_score": 0.8957
+      },
+      {
+        "slide_index": 2,
+        "density_score": 0.6291
+      },
+      {
+        "slide_index": 3,
+        "density_score": 0.7328
+      },
+      {
+        "slide_index": 4,
+        "density_score": 1.0
+      },
+      {
+        "slide_index": 5,
+        "density_score": 1.0
+      },
+      {
+        "slide_index": 6,
+        "density_score": 0.8717
+      },
+      {
+        "slide_index": 7,
+        "density_score": 0.7891
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slide_index": 0,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "margin_right",
+          "shape_ids": [
+            "shape-0"
+          ],
+          "severity": "error",
+          "delta_inches": 1.017,
+          "suggested_fix": "Reduce width or shift left to respect right margin token."
+        },
+        {
+          "type": "empty_ratio_too_high",
+          "shape_ids": [],
+          "severity": "warning",
+          "delta_inches": 0.0013,
+          "suggested_fix": "Increase purposeful visual structure to reduce dead zones.",
+          "slide_type": "content",
+          "effective_max_empty_ratio": 0.62
+        }
+      ],
+      "density_score": 0.3787,
+      "empty_ratio": 0.6213
+    },
+    {
+      "slide_index": 1,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 0.8957,
+      "empty_ratio": 0.1043
+    },
+    {
+      "slide_index": 2,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 0.6291,
+      "empty_ratio": 0.3709
+    },
+    {
+      "slide_index": 3,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "column_misalignment",
+          "shape_ids": [
+            "shape-4",
+            "shape-34"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.07,
+          "suggested_fix": "Align left edges across repeated card columns."
+        }
+      ],
+      "density_score": 0.7328,
+      "empty_ratio": 0.2672
+    },
+    {
+      "slide_index": 4,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 1.0,
+      "empty_ratio": 0.0
+    },
+    {
+      "slide_index": 5,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 1.0,
+      "empty_ratio": 0.0
+    },
+    {
+      "slide_index": 6,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "column_misalignment",
+          "shape_ids": [
+            "shape-4",
+            "shape-21",
+            "shape-33"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.08,
+          "suggested_fix": "Align left edges across repeated card columns."
+        }
+      ],
+      "density_score": 0.8717,
+      "empty_ratio": 0.1283
+    },
+    {
+      "slide_index": 7,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "gutter_too_small",
+          "shape_ids": [
+            "shape-4",
+            "shape-9"
+          ],
+          "severity": "error",
+          "delta_inches": 0.08,
+          "suggested_fix": "Increase horizontal spacing to meet gutter token."
+        },
+        {
+          "type": "gutter_too_small",
+          "shape_ids": [
+            "shape-9",
+            "shape-14"
+          ],
+          "severity": "error",
+          "delta_inches": 0.08,
+          "suggested_fix": "Increase horizontal spacing to meet gutter token."
+        },
+        {
+          "type": "column_misalignment",
+          "shape_ids": [
+            "shape-4",
+            "shape-19"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.06,
+          "suggested_fix": "Align left edges across repeated card columns."
+        }
+      ],
+      "density_score": 0.7891,
+      "empty_ratio": 0.2109
+    }
+  ]
+}

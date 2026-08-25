@@ -1,0 +1,25 @@
+task,layer,metric,best_model,best_value,gene_space,protocol
+donor,Perturbation identity,discrimination_score_cosine,ST+SE,0.8527983539094649,native_full_protein,standard_full_prediction
+donor,Global effect,pearson_delta,ST+SE,0.4293447665464892,native_full_protein,standard_full_prediction
+donor,Global effect,spearman_delta,ST+HVG,0.20167825280723894,hvg2000,standard_full_prediction
+donor,Global effect,delta_cosine_similarity,ST+HVG,0.28112592483231896,hvg2000,standard_full_prediction
+donor,Global effect,abs_log2_delta_norm_ratio,ST+HVG,0.5467402667787387,hvg2000,standard_full_prediction
+donor,DEG recovery,overlap_at_100,CellFlow,0.2014074074074074,hvg2000,standard_full_prediction
+donor,DEG recovery,signed_recovery_at_100,CellFlow,0.14596296296296296,hvg2000,standard_full_prediction
+donor,DEG recovery,recovery_at_N_real,ST+HVG,0.474392990869173,hvg2000,standard_full_prediction
+donor,Distribution recovery,energy_distance_pca,CellFlow,0.4497792950382939,hvg2000,standard_full_prediction
+donor,Distribution recovery,mmd_rbf_pca,CellFlow,0.018427890187768855,hvg2000,standard_full_prediction
+donor,Distribution recovery,sliced_wasserstein_pca,CellFlow,0.26310221933656264,hvg2000,standard_full_prediction
+donor,Distribution recovery,covariance_corr_pca,ST+HVG,0.8584319297139117,hvg2000,standard_full_prediction
+celltype,Perturbation identity,discrimination_score_cosine,ST+SE,0.9555555555555556,native_full_protein,standard_full_prediction
+celltype,Global effect,pearson_delta,ST+SE,0.36771212193024333,native_full_protein,standard_full_prediction
+celltype,Global effect,spearman_delta,Stack matched,0.2047078486620426,native_stack_gene_overlap,matched_stratified_sampled
+celltype,Global effect,delta_cosine_similarity,PerturbDiff,0.3028678517770314,hvg2000,standard_full_prediction
+celltype,Global effect,abs_log2_delta_norm_ratio,ST+SE,0.7306469025591478,native_full_protein,standard_full_prediction
+celltype,DEG recovery,overlap_at_100,Perturbation mean,0.18513888888888888,hvg2000,standard_full_prediction
+celltype,DEG recovery,signed_recovery_at_100,Perturbation mean,0.13383333333333333,hvg2000,standard_full_prediction
+celltype,DEG recovery,recovery_at_N_real,Perturbation mean,0.3710659756113065,hvg2000,standard_full_prediction
+celltype,Distribution recovery,energy_distance_pca,Perturbation mean,0.5814776887905583,hvg2000,standard_full_prediction
+celltype,Distribution recovery,mmd_rbf_pca,Context mean,0.0235668867188048,hvg2000,standard_full_prediction
+celltype,Distribution recovery,sliced_wasserstein_pca,Perturbation mean,0.2242257264099745,hvg2000,standard_full_prediction
+celltype,Distribution recovery,covariance_corr_pca,Perturbation mean,0.7839059004085023,hvg2000,standard_full_prediction

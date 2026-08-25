@@ -1,0 +1,179 @@
+{
+  "input": "/data/zyfeng/State/results/summary/internship_final_presentation_20260821/zyfeng_internship_final_presentation_20260824_v2.pptx",
+  "outdir": "/data/zyfeng/State/results/summary/internship_final_presentation_20260821/qa_v2/final",
+  "style_preset": "executive-clinical",
+  "max_loops": 1,
+  "overflow_count": 0,
+  "overlap_count": 0,
+  "placeholder_hits": [],
+  "issue_slide_count": 0,
+  "issue_shape_count": 0,
+  "geometry_violations": [
+    {
+      "type": "margin_right",
+      "shape_ids": [
+        "shape-0"
+      ],
+      "severity": "error",
+      "delta_inches": 1.017,
+      "suggested_fix": "Reduce width or shift left to respect right margin token.",
+      "slide_index": 0
+    },
+    {
+      "type": "empty_ratio_too_high",
+      "shape_ids": [],
+      "severity": "warning",
+      "delta_inches": 0.0013,
+      "suggested_fix": "Increase purposeful visual structure to reduce dead zones.",
+      "slide_type": "content",
+      "effective_max_empty_ratio": 0.62,
+      "slide_index": 0
+    },
+    {
+      "type": "column_misalignment",
+      "shape_ids": [
+        "shape-4",
+        "shape-34"
+      ],
+      "severity": "warning",
+      "delta_inches": 0.07,
+      "suggested_fix": "Align left edges across repeated card columns.",
+      "slide_index": 3
+    },
+    {
+      "type": "column_misalignment",
+      "shape_ids": [
+        "shape-4",
+        "shape-21",
+        "shape-33"
+      ],
+      "severity": "warning",
+      "delta_inches": 0.08,
+      "suggested_fix": "Align left edges across repeated card columns.",
+      "slide_index": 6
+    },
+    {
+      "type": "gutter_too_small",
+      "shape_ids": [
+        "shape-4",
+        "shape-9"
+      ],
+      "severity": "error",
+      "delta_inches": 0.08,
+      "suggested_fix": "Increase horizontal spacing to meet gutter token.",
+      "slide_index": 7
+    },
+    {
+      "type": "gutter_too_small",
+      "shape_ids": [
+        "shape-9",
+        "shape-14"
+      ],
+      "severity": "error",
+      "delta_inches": 0.08,
+      "suggested_fix": "Increase horizontal spacing to meet gutter token.",
+      "slide_index": 7
+    },
+    {
+      "type": "column_misalignment",
+      "shape_ids": [
+        "shape-4",
+        "shape-19"
+      ],
+      "severity": "warning",
+      "delta_inches": 0.06,
+      "suggested_fix": "Align left edges across repeated card columns.",
+      "slide_index": 7
+    }
+  ],
+  "geometry_error_count": 3,
+  "geometry_warning_count": 4,
+  "whitespace_warning_count": 1,
+  "whitespace_warnings": [
+    {
+      "type": "empty_ratio_too_high",
+      "shape_ids": [],
+      "severity": "warning",
+      "delta_inches": 0.0013,
+      "suggested_fix": "Increase purposeful visual structure to reduce dead zones.",
+      "slide_type": "content",
+      "effective_max_empty_ratio": 0.62,
+      "slide_index": 0
+    }
+  ],
+  "visual_warning_count": 1,
+  "visual_info_count": 0,
+  "visual_report": "/data/zyfeng/State/results/summary/internship_final_presentation_20260821/qa_v2/final/visual_qa.json",
+  "visual_rc": 1,
+  "render_rc": 0,
+  "render_stdout_tail": "",
+  "rendered_slide_count": 0,
+  "expected_slide_count": 8,
+  "visual_review_warning_count": 0,
+  "visual_review_info_count": 0,
+  "visual_review_report": "",
+  "visual_review_markdown": "",
+  "visual_review_contact_sheet": "",
+  "visual_review_rc": 0,
+  "visual_review_stdout_tail": "",
+  "design_error_count": 0,
+  "design_warning_count": 7,
+  "design_report": "/data/zyfeng/State/results/summary/internship_final_presentation_20260821/qa_v2/final/design_rules.json",
+  "design_rc": 1,
+  "design_brief": "",
+  "accessibility_enabled": false,
+  "accessibility_strict": false,
+  "accessibility_error_count": 0,
+  "accessibility_warning_count": 0,
+  "accessibility_report": "",
+  "accessibility_rc": 0,
+  "accessibility_stdout_tail": "",
+  "density_score_by_slide": [
+    {
+      "slide_index": 0,
+      "density_score": 0.3787
+    },
+    {
+      "slide_index": 1,
+      "density_score": 0.8957
+    },
+    {
+      "slide_index": 2,
+      "density_score": 0.6291
+    },
+    {
+      "slide_index": 3,
+      "density_score": 0.7328
+    },
+    {
+      "slide_index": 4,
+      "density_score": 1.0
+    },
+    {
+      "slide_index": 5,
+      "density_score": 1.0
+    },
+    {
+      "slide_index": 6,
+      "density_score": 0.8717
+    },
+    {
+      "slide_index": 7,
+      "density_score": 0.7891
+    }
+  ],
+  "font_families": [
+    "Microsoft YaHei"
+  ],
+  "manual_review_passed": false,
+  "legacy_manual_flag_present": false,
+  "bound_visual_review_passed": false,
+  "visual_review_receipt": {
+    "passed": false,
+    "schema_version": "visual_review_receipt_v1",
+    "failures": [
+      "No visual-review receipt supplied."
+    ]
+  },
+  "strict_geometry": false
+}

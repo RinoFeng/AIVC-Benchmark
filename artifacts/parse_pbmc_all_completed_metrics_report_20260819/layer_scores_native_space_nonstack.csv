@@ -1,0 +1,47 @@
+task,model,layer,mean_scaled_score,n_metrics
+donor,CellFlow,DEG recovery,0.9774231027903202,3
+donor,CellFlow,Distribution recovery,0.9241913215605593,4
+donor,CellFlow,Global effect,0.3818658181993555,4
+donor,CellFlow,Perturbation identity,0.18333728371652042,1
+donor,Context mean,DEG recovery,0.0,3
+donor,Context mean,Distribution recovery,0.16083190440503284,3
+donor,Context mean,Global effect,0.005996676642702437,4
+donor,Context mean,Perturbation identity,0.0,1
+donor,PerturbDiff,DEG recovery,0.8519356660111616,3
+donor,PerturbDiff,Distribution recovery,0.5554666405480158,4
+donor,PerturbDiff,Global effect,0.314446305567528,4
+donor,PerturbDiff,Perturbation identity,0.5719364778383502,1
+donor,Perturbation mean,DEG recovery,0.2507012536487953,3
+donor,Perturbation mean,Distribution recovery,0.19775926940989716,4
+donor,Perturbation mean,Global effect,0.26193457620661936,4
+donor,Perturbation mean,Perturbation identity,0.23299360037923686,1
+donor,ST+HVG,DEG recovery,0.8849455913622584,3
+donor,ST+HVG,Distribution recovery,0.9968323260306731,4
+donor,ST+HVG,Global effect,0.9147512199151941,4
+donor,ST+HVG,Perturbation identity,0.7837165205024887,1
+donor,ST+SE,DEG recovery,0.023195317580750077,1
+donor,ST+SE,Global effect,1.0,1
+donor,ST+SE,Perturbation identity,1.0,1
+celltype,CellFlow,DEG recovery,0.9461712852947889,3
+celltype,CellFlow,Distribution recovery,0.06822732131675849,4
+celltype,CellFlow,Global effect,0.45108915382475934,4
+celltype,CellFlow,Perturbation identity,0.03292181069958852,1
+celltype,Context mean,DEG recovery,0.08779173375663284,3
+celltype,Context mean,Distribution recovery,0.4530013110713762,3
+celltype,Context mean,Global effect,0.0,4
+celltype,Context mean,Perturbation identity,0.0,1
+celltype,PerturbDiff,DEG recovery,0.840932906115202,3
+celltype,PerturbDiff,Distribution recovery,0.48477011238098544,4
+celltype,PerturbDiff,Global effect,0.856188775469294,4
+celltype,PerturbDiff,Perturbation identity,0.7271604938271603,1
+celltype,Perturbation mean,DEG recovery,1.0,3
+celltype,Perturbation mean,Distribution recovery,0.9974285105923696,4
+celltype,Perturbation mean,Global effect,0.5339601892287387,4
+celltype,Perturbation mean,Perturbation identity,0.19567901234567897,1
+celltype,ST+HVG,DEG recovery,0.506512728852309,3
+celltype,ST+HVG,Distribution recovery,0.7092770583592756,4
+celltype,ST+HVG,Global effect,0.7554461271243775,4
+celltype,ST+HVG,Perturbation identity,0.642729766803841,1
+celltype,ST+SE,DEG recovery,0.0,3
+celltype,ST+SE,Global effect,0.9990097425576051,4
+celltype,ST+SE,Perturbation identity,1.0,1

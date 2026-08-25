@@ -1,0 +1,14 @@
+category	label	source_path	destination	selection_rule
+code	state_top_level	/data/zyfeng/State/Script	code/state	Top-level Python, shell, Markdown, and text scripts; notebooks and logs excluded
+code	cellflow_top_level	/data/zyfeng/CellFlow/Script	code/cellflow	Top-level Python, shell, Markdown, and text scripts; notebooks and logs excluded
+workflow	state_parse_pbmc	/data/zyfeng/State/Script/env_files/Parse_PBMC_context_zeroshot_protein_hvg2000_20260804	workflows/state_parse_pbmc	Scripts and compact manifests only; logs, env files, caches, and generated data excluded
+workflow	extra_metrics	/data/zyfeng/State/Script/env_files/extra_metrics_framework_20260812	workflows/extra_metrics	Scripts and compact manifests only; logs and outputs excluded
+workflow	cellflow_parse_pbmc	/data/zyfeng/CellFlow/Script/env_files/Parse_PBMC_cellflow_context_zeroshot_protein_hvg2000_20260804	workflows/cellflow_parse_pbmc	Scripts and compact manifests only; logs, env files, caches, and generated data excluded
+artifact	metrics_framework	/data/zyfeng/State/results/summary/extra_metrics_framework_20260812	artifacts/metrics_framework	Framework reports, gene maps, and sanity summaries only
+artifact	protocol	/data/zyfeng/State/results/summary/parse_pbmc_protocol_20260730	artifacts/parse_pbmc_protocol_20260730	Curated protocol bundle under 50 MiB per file
+artifact	donor_comparison	/data/zyfeng/State/results/summary/parse_pbmc_donor_full_cell_eval_comparison_20260814	artifacts/parse_pbmc_donor_full_cell_eval_comparison_20260814	Reports, figures, presentations, and compact tables
+artifact	nonstack_comparison	/data/zyfeng/State/results/summary/parse_pbmc_nonstack_metrics_comparison_20260818	artifacts/parse_pbmc_nonstack_metrics_comparison_20260818	Excludes metric_long tables
+artifact	all_completed_metrics	/data/zyfeng/State/results/summary/parse_pbmc_all_completed_metrics_report_20260819	artifacts/parse_pbmc_all_completed_metrics_report_20260819	Final reports, figures, presentations, and compact summary tables; excludes metric_long tables
+artifact	internship_presentation	/data/zyfeng/State/results/summary/internship_final_presentation_20260821	artifacts/internship_final_presentation_20260821	Presentation sources and deliverables under 50 MiB per file
+artifact	completion_status	/data/zyfeng/State/results/summary	artifacts/status	Parse-PBMC evaluation status Markdown files and the 2026-08-13 metric report PDF
+

@@ -1,0 +1,13 @@
+task,context_col,context,split_role,n_cells,n_control,n_perturbed,n_reference_cells
+donor,donor,Donor1,val,1267690,90452,1177238,90452
+donor,donor,Donor10,train,580786,35850,544936,580786
+donor,donor,Donor11,train,613365,43955,569410,613365
+donor,donor,Donor12,train,1054708,71179,983529,1054708
+donor,donor,Donor2,train,931569,70520,861049,931569
+donor,donor,Donor3,test,695158,48567,646591,48567
+donor,donor,Donor4,test,578242,44518,533724,44518
+donor,donor,Donor5,train,1066725,55293,1011432,1066725
+donor,donor,Donor6,test,974030,59158,914872,59158
+donor,donor,Donor7,train,652386,37816,614570,652386
+donor,donor,Donor8,train,650974,43064,607910,650974
+donor,donor,Donor9,train,632341,29329,603012,632341

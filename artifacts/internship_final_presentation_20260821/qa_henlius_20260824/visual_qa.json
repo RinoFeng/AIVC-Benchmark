@@ -1,0 +1,41 @@
+[
+  {
+    "slide": 1,
+    "severity": "info",
+    "type": "sparse_slide",
+    "shape_count": 13,
+    "coverage_pct": 17,
+    "suggestion": "Only ~17% of the slide area is used. Consider a denser pattern, larger evidence block, or a secondary visual anchor."
+  },
+  {
+    "slide": 2,
+    "severity": "warning",
+    "type": "underfilled_card_row",
+    "count": 2,
+    "y": 1.87,
+    "box_h": 1.13,
+    "avg_fill_pct": 20,
+    "suggestion": "2 cards in a row are visually underfilled (~20% text fill). Reduce height toward 0.6\" or add supporting content."
+  },
+  {
+    "slide": 7,
+    "severity": "warning",
+    "type": "underfilled_card_row",
+    "count": 2,
+    "y": 4.59,
+    "box_h": 0.93,
+    "avg_fill_pct": 22,
+    "suggestion": "2 cards in a row are visually underfilled (~22% text fill). Reduce height toward 0.6\" or add supporting content."
+  },
+  {
+    "slide": 8,
+    "severity": "warning",
+    "type": "underfilled_textbox",
+    "shape": "TextBox 13",
+    "position": "(9.15, 1.87)",
+    "box_h": 1.01,
+    "est_text_h": 0.22,
+    "fill_pct": 22,
+    "suggestion": "Text fills ~22% of the box. Reduce height toward 0.6\" or densify the content."
+  }
+]
