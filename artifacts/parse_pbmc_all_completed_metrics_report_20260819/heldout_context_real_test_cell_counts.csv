@@ -1,0 +1,8 @@
+task,heldout,real_test_perturbed_cells,rank_more_to_fewer_cells
+celltype,CD4 Memory,2223556,1
+celltype,CD14 Mono,1471569,2
+celltype,B Intermediate-Memory,305311,3
+celltype,pDC,17661,4
+donor,Donor6,914872,1
+donor,Donor3,646591,2
+donor,Donor4,533724,3

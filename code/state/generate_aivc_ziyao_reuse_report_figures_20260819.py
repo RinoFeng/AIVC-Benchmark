@@ -30,6 +30,21 @@ PPTX_OUT = OUT / "aivc_ziyao_parse_pbmc_results_plan_reuse_figures_20260826.pptx
 OUTLINE_OUT = OUT / "aivc_ziyao_parse_pbmc_results_plan_reuse_figures_outline_zh_20260826.md"
 CONTEXT_DATA = BASE / "metric_context_macro_by_heldout.csv"
 CONTEXT_FIG = FIG / "heldout_context_model_lines_common_hvg2000.png"
+CONTEXT_COUNT_OUT = BASE / "heldout_context_real_test_cell_counts.csv"
+CONTEXT_COUNT_FILES = {
+    "donor": Path(
+        "/data/zyfeng/State/results/state/parse_pbmc_context_zeroshot_protein_hvg2000_20260804/"
+        "st_se_hvg2000_clean/donor8_train1_val3_test_zeroshot/seed_42/"
+        "donor8train_valDonor1_test3_seed42_st_se_protein_sorted_consecutive_150k/eval_best.ckpt/"
+        "cell_eval_plus_hvg2000/delta/cell_eval_plus_delta_group_counts.csv"
+    ),
+    "celltype": Path(
+        "/data/zyfeng/State/results/state/parse_pbmc_context_zeroshot_protein_hvg2000_20260804/"
+        "st_se_hvg2000_clean/celltype13_train1_val4_test_zeroshot/seed_42/"
+        "celltype_val_cDC_test4_seed42_st_se_protein_sorted_safeconsecutive_150k/eval_best.ckpt/"
+        "cell_eval_plus_hvg2000/delta/cell_eval_plus_delta_group_counts.csv"
+    ),
+}
 
 W, H = 13.333, 7.5
 FONT = "Microsoft YaHei"
@@ -421,16 +436,39 @@ def plot_heldout_context_comparison() -> None:
         "Perturbation mean": "Perturbation mean (baseline)",
         "Stack matched": "Stack matched*",
     }
+    count_rows = []
+    for task, path in CONTEXT_COUNT_FILES.items():
+        counts = pd.read_csv(path)
+        group_col = "donor" if task == "donor" else "cell_type"
+        counts = counts.groupby(group_col, as_index=False)["n_real"].sum()
+        counts = counts.rename(columns={group_col: "heldout", "n_real": "real_test_perturbed_cells"})
+        counts["heldout"] = counts["heldout"].replace(
+            {"B Intermediate/Memory": "B Intermediate-Memory"}
+        )
+        counts.insert(0, "task", task)
+        count_rows.append(counts)
+    count_table = pd.concat(count_rows, ignore_index=True)
+    count_table["rank_more_to_fewer_cells"] = count_table.groupby("task")[
+        "real_test_perturbed_cells"
+    ].rank(method="first", ascending=False).astype(int)
+    count_table = count_table.sort_values(["task", "rank_more_to_fewer_cells"])
+    count_table.to_csv(CONTEXT_COUNT_OUT, index=False)
     heldout_order = {
-        "donor": ["Donor3", "Donor4", "Donor6"],
-        "celltype": ["B Intermediate-Memory", "CD14 Mono", "CD4 Memory", "pDC"],
+        task: count_table[count_table["task"].eq(task)]["heldout"].tolist()
+        for task in ["donor", "celltype"]
     }
+    heldout_count = count_table.set_index(["task", "heldout"])["real_test_perturbed_cells"].to_dict()
     heldout_label = {
         "B Intermediate-Memory": "B Int/Memory",
         "CD14 Mono": "CD14 Mono",
         "CD4 Memory": "CD4 Memory",
         "pDC": "pDC",
     }
+
+    def format_cell_count(value: int) -> str:
+        if value >= 1_000_000:
+            return f"{value / 1_000_000:.2f}M"
+        return f"{value / 1_000:.0f}k"
     metric_title = {
         "discrimination_score_cosine": "Perturbation identity\nPDS cosine ↑",
         "pearson_delta": "Global effect\nPearson Δ ↑",
@@ -459,8 +497,8 @@ def plot_heldout_context_comparison() -> None:
             "font.family": "DejaVu Sans",
             "axes.titlesize": 16,
             "axes.labelsize": 13,
-            "xtick.labelsize": 11.5,
-            "ytick.labelsize": 11.5,
+            "xtick.labelsize": 12.5,
+            "ytick.labelsize": 12.0,
         }
     )
     # Two task rows by four capability-layer columns keeps the layer structure explicit.
@@ -517,7 +555,10 @@ def plot_heldout_context_comparison() -> None:
                 )
             ax.set_xticks(x)
             ax.set_xticklabels(
-                [heldout_label.get(label, label) for label in pivot.columns],
+                [
+                    f"{heldout_label.get(label, label)}\n(n={format_cell_count(heldout_count[(task, label)])})"
+                    for label in pivot.columns
+                ],
                 rotation=18 if task == "celltype" else 0,
                 ha="right" if task == "celltype" else "center",
             )
@@ -549,7 +590,7 @@ def plot_heldout_context_comparison() -> None:
         bbox_to_anchor=(0.5, 0.992),
         ncol=4,
         frameon=True,
-        fontsize=12.2,
+        fontsize=13.0,
         columnspacing=1.45,
         handlelength=2.7,
         title="Gray band = range between the two mean baselines",
@@ -562,13 +603,14 @@ def plot_heldout_context_comparison() -> None:
     fig.text(
         0.99,
         0.012,
+        "More real test perturbed cells (expected easier) → fewer cells (expected harder); sample size is a proxy only.\n"
         "↑ higher is better; ↓ lower is better. * Stack uses matched-stratified sampling and has no frozen-PCA Energy metric.",
         ha="right",
         va="bottom",
-        fontsize=10.5,
+        fontsize=11.0,
         color="#4B5563",
     )
-    fig.tight_layout(rect=[0.035, 0.065, 0.992, 0.825], h_pad=1.8, w_pad=1.15)
+    fig.tight_layout(rect=[0.035, 0.095, 0.992, 0.825], h_pad=1.55, w_pad=1.15)
     fig.savefig(CONTEXT_FIG, bbox_inches="tight", facecolor="white")
     plt.close(fig)
 
@@ -579,11 +621,11 @@ def slide_context_comparison(prs: Presentation):
     add_image_fit(slide, CONTEXT_FIG, 0.45, 1.12, 12.42, 5.08)
     add_takeaway(
         slide,
-        "ST+SE 在 cell type 的 PDS 均较高，但 Pearson Δ 波动、Signed@100 仅约 5%；Energy 在 pDC 明显升高，说明“识别干预”不等于完整恢复响应。",
+        "按真实测试细胞数从多到少排列：pDC 少样本且多层退化；但 Donor4 细胞最少却并非所有指标最差，说明样本量只是难度代理。",
         6.36,
         AMBER,
     )
-    add_footer(slide, "四层：扰动识别 / 效应恢复 / 关键基因 / 分布恢复｜灰带=baseline 范围｜Stack Energy=N/A")
+    add_footer(slide, "context 按真实测试扰动细胞数从多到少排列｜四层指标｜灰带=baseline 范围｜Stack Energy=N/A")
 
 
 def slide_de(prs: Presentation):
@@ -916,7 +958,7 @@ def write_outline():
 | R2 | 公平主比较总体版图 | donor/celltype 12 指标雷达图 | Stack 展示已有 8 项，4 个 PCA 分布指标留空；雷达是任务内相对分，不是准确率。 | 1.2 min |
 | R3 | 新 donor 结果 | baseline 阴影 + held-out 点柱状图 | ST+SE / ST+HVG 跨 donor 较稳；可做候选排序，不能输出精确 biomarker。 | 1.2 min |
 | R4 | 新 cell type 结果 | baseline 阴影 + held-out 点柱状图 | PDS/总体方向尚可，但 Signed@100 低且简单 baseline 很强，说明条件特异机制未学稳。 | 1.2 min |
-| R5 | Held-out context 四层差异 | donor/celltype × 四层指标折线矩阵 | 单独展示每个 donor/cell type 的 PDS、Pearson Δ、Signed@100 与 Energy；baseline 用灰带和粗虚线突出，Stack Energy 保持 N/A。 | 1.2 min |
+| R5 | Held-out context 四层差异 | donor/celltype × 四层指标折线矩阵 | Context 按真实测试扰动细胞数从多到少排列并标注 n；展示 PDS、Pearson Δ、Signed@100 与 Energy，强调样本量只是难度代理。 | 1.2 min |
 | R6 | DEG 证据边界 | N_real ECDF + donor/celltype Top-K 曲线 | Top100 是强效应核心，Top500/Nreal 是广义恢复；显著 DE 数不是越多越好。 | 1.3 min |
 | R7 | 异质性与 cytokine 强度 | donor/celltype cytokine strength 原图 | 强响应通常更容易恢复；弱响应与新 cell type 风险更大。 | 1.0 min |
 | R8 | 不同 cytokine 的可预测性 | cytokine 因素散点图 | Pearson 层多数超过 baseline，但 celltype Signed@100 仅 1%；样本量不是主要解释因素。 | 1.2 min |
@@ -935,7 +977,7 @@ def write_outline():
 
 - Donor common-HVG：ST+SE PDS 0.79，Pearson delta 0.35，Signed recovery@100 0.155，Recovery@N_real 0.482。
 - Celltype common-HVG：ST+SE PDS 0.95，Pearson delta 0.41，但 Signed recovery@100 仅 0.053；简单 perturbation mean 在 DEG 层仍有竞争力。
-- Context 稳健性：ST+SE Pearson delta 在 donor 间为 0.285-0.386（范围约 0.10），在 celltype 间为 0.305-0.603（范围约 0.30）；celltype PDS 仍高，但四个 context 中 Perturbation mean 的 Signed@100 均高于 ST+SE，且 pDC 的 ST+SE Energy 上升到 1.65。
+- Context 稳健性：测试扰动细胞数从多到少为 Donor6/3/4 和 CD4/CD14/B/pDC。pDC 少样本且多层退化；但 Donor4 细胞最少却不是所有指标最差，因此细胞数只能作为难度代理。ST+SE celltype PDS 仍高，但 Perturbation mean 的 Signed@100 在四个 context 中均更高。
 - Cytokine 层：ST+SE 的 Pearson delta 在 donor/celltype 分别对 73%/97% cytokine 超过较强 baseline；Signed@100 对应为 98%/1%。
 - 训练/测试细胞数与 Pearson 增益相关性弱；donor 中真实 DEG 数与 Pearson 增益 rho=0.44，而 celltype 中仅 0.02。
 - N_real 中位数：donor 658，celltype 497。因此 Top100 适合严格核心，Top500/N_real 适合广义恢复。

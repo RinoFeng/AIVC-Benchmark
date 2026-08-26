@@ -2,7 +2,7 @@
   "schema_version": "reference_deck_manifest_v1",
   "source": {
     "filename": "aivc_ziyao_parse_pbmc_results_plan_reuse_figures_20260826.pptx",
-    "normalized_office_sha256": "d790bfbf2c83e0f0eb24d5571e43ed7378ab78598eab59689cf3169c3dd59ef5"
+    "normalized_office_sha256": "3906d9c71955eecc656691441bf89e7bd68a0eb9ccbad03a81830e866b9e8e94"
   },
   "slide_size_emu": {
     "width": 12191695,
@@ -2792,12 +2792,12 @@
           "editable": true,
           "geometry": {
             "x": 411480,
-            "y": 1072149,
+            "y": 1073476,
             "w": 11356848,
-            "h": 4549109,
+            "h": 4546454,
             "rotation": 0.0
           },
-          "geometry_sha256": "1ae25cac25d0a76b67b9e81c8b6226719a64c00da73c981d0c2f0077ff0cb658",
+          "geometry_sha256": "d7c605538c6d2e181c0bba5b750016728dd470a1cd7e62b28f6e6659027f0fab",
           "style_sha256": "d5c4afca5b5769efc49324cc14fa1ba113bc5d903cc371bcd05ae1ef80aec6ac",
           "text": "",
           "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -2856,8 +2856,8 @@
           },
           "geometry_sha256": "78b95386d968d1759f71d7bcd266f175825015824e0ff0180869c7a9dd5f024a",
           "style_sha256": "491b632e7a1a7d2df38c3bab1e0770cebea053df2c09990ef61c40899cb7edd9",
-          "text": "ST+SE 在 cell type 的 PDS 均较高，但 Pearson Δ 波动、Signed@100 仅约 5%；Energy 在 pDC 明显升高，说明“识别干预”不等于完整恢复响应。",
-          "text_sha256": "4ff0beb899aca025849f2199e70a861be40632a90047b1e81011dd97065945c6",
+          "text": "按真实测试细胞数从多到少排列：pDC 少样本且多层退化；但 Donor4 细胞最少却并非所有指标最差，说明样本量只是难度代理。",
+          "text_sha256": "3638df9656005f66dfce430f121abe225e40af37fdb779128197f6094410eb26",
           "alt_text": ""
         },
         {
@@ -2875,8 +2875,8 @@
           },
           "geometry_sha256": "f234f8f462855e1f34ba3b5cf5e5d32505fbd110579ebdedb2c21efc33d39b60",
           "style_sha256": "0df57f2dc2c0f2ffd111c9c3ddc7207727613f0c05b11470f1a00c0d290b4d57",
-          "text": "四层：扰动识别 / 效应恢复 / 关键基因 / 分布恢复｜灰带=baseline 范围｜Stack Energy=N/A",
-          "text_sha256": "739f295e582af77601ac5d9a372a8aca4d8d7d870509880fcf60759e32637436",
+          "text": "context 按真实测试扰动细胞数从多到少排列｜四层指标｜灰带=baseline 范围｜Stack Energy=N/A",
+          "text_sha256": "21d9bbcc440b7fda091e6f587db115c4bd6134c8f50a2fadc78730ce073f193e",
           "alt_text": ""
         },
         {
@@ -6285,5 +6285,5 @@
       ]
     }
   ],
-  "manifest_sha256": "9aa9732e02c9f044812a20c83adf67517ba88b41c8f43a06c61dc995fc9c52ec"
+  "manifest_sha256": "0c16a9f6df2a30d572831a01cfcf754a9ecc4cc7dc64c735e8f751ab04ead6e9"
 }
