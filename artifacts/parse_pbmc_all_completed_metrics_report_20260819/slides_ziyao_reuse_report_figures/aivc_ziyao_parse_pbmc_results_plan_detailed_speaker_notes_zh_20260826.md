@@ -205,41 +205,47 @@
 
 ---
 
-## R5 Held-out context 难度并不均一：cell type 的总体效应波动更大
+## R5 四层能力在不同 context 上并不同步
 
 ### 本页目标
 
-把聚合柱状图中的黑点展开，直接比较每个 held-out donor / cell type；同时观察复杂模型是否在每个 context 上都稳定超过两个 baseline。
+把聚合柱状图中的黑点展开，直接比较每个 held-out donor / cell type，并用扰动识别、总体效应、关键基因和分布恢复四层指标判断模型在哪一层开始失效。
 
 ### 建议时间
 
-约 1 分 10 秒。
+约 1 分 20 秒。
 
 ### 指图顺序
 
-1. 先解释四个面板：上排是总体效应 Pearson Δ，下排是关键基因 Signed@100；左侧 donor，右侧 cell type。
-2. 指灰色阴影和两条粗虚线：这是两个 mean baseline 的范围。
-3. 看左上 ST+SE 跨 donor 的棕色线，再看右上同一条线跨 cell type 的波动。
-4. 最后看右下：Perturbation mean baseline 与 ST+SE 的相对位置。
+1. 先解释布局：上排是 held-out donor，下排是 held-out cell type。
+2. 从左到右讲四层：PDS、Pearson Δ、Signed@100、Energy distance。
+3. 指灰色阴影和两条粗虚线：这是两个 mean baseline 的范围。
+4. 横向跟踪 ST+SE 的棕色线，说明同一 context 中四层能力并不同步。
+5. 最后指出 Energy 越低越好，Stack 因缺 frozen PCA 保持 N/A。
 
 ### 建议话术
 
-> 前两页的柱状图已经用散点和误差条展示了条件差异，但看不出具体是哪一个 donor 或 cell type。这里把 held-out context 单独展开。每个点是该 context 下对所有 cytokine 等权平均后的指标；同一条线表示同一模型。灰色阴影是两个均值 baseline 之间的范围，两条粗虚线分别是 Context mean 和 Perturbation mean。
+> 前两页的柱状图已经用散点和误差条展示了条件差异，但看不出具体是哪一个 donor 或 cell type。这里把 held-out context 单独展开。上排是新 donor，下排是新 cell type；从左到右分别是扰动识别 PDS、总体效应 Pearson Δ、关键基因 Signed@100 和单细胞分布 Energy distance。前三项越高越好，Energy 越低越好。
 
-> 先看左上角的总体效应。ST+SE 在 Donor3、Donor4 和 Donor6 的 Pearson Δ 分别约为 0.29、0.39 和 0.38，最大差约 0.10。它在三个 donor 上都超过两个 baseline，说明跨个体总体响应有相对稳定的增量信号。Donor3 整体更难，Donor6 对多数训练模型更容易。
+> 每个点是该 context 下对所有 cytokine 等权平均后的指标，同一条线表示同一模型。灰色阴影是两个均值 baseline 之间的范围，两条粗虚线分别是 Context mean 和 Perturbation mean。Stack 使用 matched-sampled 特殊口径，而且没有 frozen-PCA Energy，因此最后一列保持 N/A，没有补成 0。
 
-> 再看右上角。ST+SE 在四个新 cell type 上从约 0.31 到 0.60，范围扩大到约 0.30；CD14 Mono 最好，pDC 最低。其他模型的最优 cell type 也不完全一致。这说明 cell type 任务不能只报一个平均值，模型可靠性明显依赖具体细胞状态。
+> 第一列 PDS 显示，ST+SE 在三个 donor 上约为 0.74 到 0.84，在四个 cell type 上约为 0.88 到 0.99。也就是说，模型通常能够识别出正确 cytokine，只有 pDC 相对更难。但 PDS 是相对识别，不代表后面三层都恢复正确。
 
-> 下排是更严格的关键基因指标。Donor 中 ST+SE 和 CellFlow 在不同 donor 上各有优势，没有一个模型在所有 context 都绝对领先。Cell type 中，ST+SE 的 Signed@100 在四个 context 都只有约 5%，而 Perturbation mean baseline 始终更高。这进一步证明 ST+SE 的高 Pearson 主要代表总体响应方向，不代表细胞类型特异关键基因已经恢复。
+> 第二列是总体效应。ST+SE 在 Donor3、Donor4 和 Donor6 的 Pearson Δ 分别约为 0.29、0.39 和 0.38，最大差约 0.10；在四个新 cell type 上则从约 0.31 到 0.60，范围扩大到约 0.30。CD14 Mono 最好，pDC 最低，说明 cell type 外推明显依赖具体细胞状态。
+
+> 第三列是更严格的关键基因。Donor 中 ST+SE 和 CellFlow 在不同 donor 上各有优势，没有一个模型在所有 context 都绝对领先。Cell type 中，ST+SE 的 Signed@100 在四个 context 都只有约 5%，而 Perturbation mean baseline 始终更高。这说明高 PDS 和较高 Pearson 仍不能证明细胞类型特异关键基因已经恢复。
+
+> 第四列是分布恢复。ST+SE 在 donor 上的 Energy 大约 0.25 到 0.28，整体较低且稳定；在 cell type 上，前三个 context 约为 0.65 到 0.71，但 pDC 上升到约 1.65。这里再次看到：一个模型可以识别出 pDC 中的 cytokine 身份，但预测的单细胞状态分布仍明显偏离真实分布。
 
 > 对早研决策，context 图的价值是暴露失败条件。候选如果只在一个 donor 或一个 cell type 上表现好，应降级为局部证据；只有在多个 held-out context 上持续超过 baseline，才适合作为更高优先级的验证对象。
 
 ### 必须讲
 
+- PDS、总体效应、关键基因和分布恢复必须分层解释，不能由 PDS 推导其他层可靠。
 - ST+SE Pearson Δ 的 donor 范围约 0.10，cell type 范围约 0.30。
-- Donor3 整体更难；cell type 中 CD14 Mono 的 ST+SE 总体效应最好，pDC 较低。
 - Cell type 的 Signed@100 上，Perturbation mean 在四个 context 都高于 ST+SE。
-- 灰带是 baseline 范围；Stack 星号表示 matched-sampled 特殊 protocol，只作补充证据。
+- ST+SE donor Energy 稳定较低，但 pDC Energy 升至约 1.65。
+- 灰带是 baseline 范围；Stack 星号表示 matched-sampled 特殊 protocol，Energy 为 N/A。
 
 ### 转场
 
@@ -477,7 +483,7 @@
 | R2 | 总体能力层不同步；Stack 的 PCA 缺失不插值 | 40 秒 |
 | R3 | Donor：Pearson 0.35、Signed@100 15.5%、可做排序 | 45 秒 |
 | R4 | Celltype：PDS 高但 Signed@100 5.3%、baseline 强 | 50 秒 |
-| R5 | ST+SE donor 波动约 0.10、celltype 波动约 0.30；celltype DEG baseline 更强 | 40 秒 |
+| R5 | 四层不同步：PDS 高，celltype Pearson 波动、Signed 低，pDC Energy 较差 | 50 秒 |
 | R6 | Top100 vs Top500；防止 DE 过度检出 | 45 秒 |
 | R7 | 只讲强弱响应和 worst-context | 30 秒 |
 | R8 | 只讲 73%/97% 与 98%/1% 的反差 | 40 秒 |

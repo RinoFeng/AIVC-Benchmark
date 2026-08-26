@@ -384,7 +384,12 @@ def slide_celltype(prs: Presentation):
 def plot_heldout_context_comparison() -> None:
     """Plot per-context model trajectories using only the common-HVG benchmark."""
     context = pd.read_csv(CONTEXT_DATA)
-    metrics = ["pearson_delta", "signed_recovery_at_100"]
+    metrics = [
+        "discrimination_score_cosine",
+        "pearson_delta",
+        "signed_recovery_at_100",
+        "energy_distance_pca",
+    ]
     context = context[
         context["gene_space"].eq("hvg2000")
         & context["task"].isin(["donor", "celltype"])
@@ -420,13 +425,33 @@ def plot_heldout_context_comparison() -> None:
         "donor": ["Donor3", "Donor4", "Donor6"],
         "celltype": ["B Intermediate-Memory", "CD14 Mono", "CD4 Memory", "pDC"],
     }
+    heldout_label = {
+        "B Intermediate-Memory": "B Int/Memory",
+        "CD14 Mono": "CD14 Mono",
+        "CD4 Memory": "CD4 Memory",
+        "pDC": "pDC",
+    }
     metric_title = {
-        "pearson_delta": "Global effect | Pearson Δ",
-        "signed_recovery_at_100": "Key genes | Signed recovery@100",
+        "discrimination_score_cosine": "Perturbation identity\nPDS cosine ↑",
+        "pearson_delta": "Global effect\nPearson Δ ↑",
+        "signed_recovery_at_100": "Key-gene recovery\nSigned@100 ↑",
+        "energy_distance_pca": "Distribution recovery\nEnergy distance PCA ↓",
+    }
+    metric_color = {
+        "discrimination_score_cosine": "#0F8B8D",
+        "pearson_delta": "#3B6FB6",
+        "signed_recovery_at_100": "#E69F00",
+        "energy_distance_pca": "#C44E52",
     }
     metric_ylim = {
-        "pearson_delta": (-0.15, 0.66),
-        "signed_recovery_at_100": (0.0, 0.22),
+        ("donor", "discrimination_score_cosine"): (0.45, 0.88),
+        ("celltype", "discrimination_score_cosine"): (0.45, 1.03),
+        ("donor", "pearson_delta"): (-0.15, 0.45),
+        ("celltype", "pearson_delta"): (-0.15, 0.66),
+        ("donor", "signed_recovery_at_100"): (0.0, 0.22),
+        ("celltype", "signed_recovery_at_100"): (0.0, 0.19),
+        ("donor", "energy_distance_pca"): (0.0, 7.0),
+        ("celltype", "energy_distance_pca"): (0.0, 9.8),
     }
 
     plt.rcParams.update(
@@ -438,10 +463,10 @@ def plot_heldout_context_comparison() -> None:
             "ytick.labelsize": 11.5,
         }
     )
-    # Match the wide PPT content area so labels remain large after insertion.
-    fig, axes = plt.subplots(2, 2, figsize=(20.0, 8.0), dpi=180, sharey="row")
-    for row, metric in enumerate(metrics):
-        for col, task in enumerate(["donor", "celltype"]):
+    # Two task rows by four capability-layer columns keeps the layer structure explicit.
+    fig, axes = plt.subplots(2, 4, figsize=(24.0, 9.6), dpi=180)
+    for row, task in enumerate(["donor", "celltype"]):
+        for col, metric in enumerate(metrics):
             ax = axes[row, col]
             sub = context[(context["task"].eq(task)) & (context["metric"].eq(metric))]
             pivot = sub.pivot_table(
@@ -461,6 +486,8 @@ def plot_heldout_context_comparison() -> None:
             )
             for model in model_order:
                 values = pivot.loc[model].to_numpy(dtype=float)
+                if not np.isfinite(values).any():
+                    continue
                 style = styles[model].copy()
                 markerfacecolor = style.pop("markerfacecolor", style["color"])
                 ax.plot(
@@ -475,25 +502,51 @@ def plot_heldout_context_comparison() -> None:
                     **style,
                 )
 
-            ax.set_title(f"{'Held-out donor' if task == 'donor' else 'Held-out cell type'}\n{metric_title[metric]}", pad=10, fontweight="bold")
+            if row == 0:
+                ax.set_title(
+                    metric_title[metric],
+                    pad=11,
+                    fontweight="bold",
+                    color=metric_color[metric],
+                    bbox=dict(
+                        boxstyle="round,pad=0.28",
+                        facecolor=metric_color[metric] + "14",
+                        edgecolor=metric_color[metric],
+                        linewidth=1.0,
+                    ),
+                )
             ax.set_xticks(x)
-            ax.set_xticklabels(pivot.columns, rotation=0)
-            ax.set_ylim(*metric_ylim[metric])
+            ax.set_xticklabels(
+                [heldout_label.get(label, label) for label in pivot.columns],
+                rotation=18 if task == "celltype" else 0,
+                ha="right" if task == "celltype" else "center",
+            )
+            ax.set_ylim(*metric_ylim[(task, metric)])
             ax.grid(axis="y", color="#D1D5DB", linewidth=0.8, alpha=0.75)
             ax.axhline(0, color="#9CA3AF", linewidth=0.8, zorder=1)
             ax.spines[["top", "right"]].set_visible(False)
             ax.spines[["left", "bottom"]].set_color("#9CA3AF")
             if col == 0:
                 ax.set_ylabel("Context macro mean")
-            if row == 1:
-                ax.set_xlabel("Held-out context")
+            if metric == "energy_distance_pca":
+                ax.text(
+                    0.97,
+                    0.94,
+                    "Stack: N/A",
+                    transform=ax.transAxes,
+                    ha="right",
+                    va="top",
+                    fontsize=10.2,
+                    color="#E377C2",
+                    fontweight="bold",
+                )
 
     handles, labels = axes[0, 0].get_legend_handles_labels()
     legend = fig.legend(
         handles,
         labels,
         loc="upper center",
-        bbox_to_anchor=(0.5, 0.985),
+        bbox_to_anchor=(0.5, 0.992),
         ncol=4,
         frameon=True,
         fontsize=12.2,
@@ -504,31 +557,33 @@ def plot_heldout_context_comparison() -> None:
     )
     legend.get_frame().set_facecolor("#F3F4F6")
     legend.get_frame().set_edgecolor("#6B7280")
+    fig.text(0.012, 0.59, "Held-out donor", rotation=90, ha="center", va="center", fontsize=15.5, fontweight="bold", color="#17384A")
+    fig.text(0.012, 0.235, "Held-out cell type", rotation=90, ha="center", va="center", fontsize=15.5, fontweight="bold", color="#17384A")
     fig.text(
         0.99,
         0.012,
-        "* Stack uses a matched-stratified sampled protocol; compare as supplementary evidence.",
+        "↑ higher is better; ↓ lower is better. * Stack uses matched-stratified sampling and has no frozen-PCA Energy metric.",
         ha="right",
         va="bottom",
         fontsize=10.5,
         color="#4B5563",
     )
-    fig.tight_layout(rect=[0.025, 0.065, 0.985, 0.84], h_pad=1.25, w_pad=1.4)
+    fig.tight_layout(rect=[0.035, 0.065, 0.992, 0.825], h_pad=1.8, w_pad=1.15)
     fig.savefig(CONTEXT_FIG, bbox_inches="tight", facecolor="white")
     plt.close(fig)
 
 
 def slide_context_comparison(prs: Presentation):
     slide = blank_slide(prs)
-    add_header(slide, "R5", "Held-out context 难度并不均一：cell type 的总体效应波动更大")
+    add_header(slide, "R5", "四层能力在不同 context 上并不同步")
     add_image_fit(slide, CONTEXT_FIG, 0.45, 1.12, 12.42, 5.08)
     add_takeaway(
         slide,
-        "ST+SE 的 Pearson Δ 在 donor 间范围约 0.10、在 cell type 间约 0.30；新 cell type 的 Signed@100 上，简单干预均值仍系统性高于 ST+SE。",
+        "ST+SE 在 cell type 的 PDS 均较高，但 Pearson Δ 波动、Signed@100 仅约 5%；Energy 在 pDC 明显升高，说明“识别干预”不等于完整恢复响应。",
         6.36,
         AMBER,
     )
-    add_footer(slide, "common 2000HVG | 每点=held-out context 宏平均；灰带=两个 baseline 的范围；Stack*=matched-sampled 特殊口径")
+    add_footer(slide, "四层：扰动识别 / 效应恢复 / 关键基因 / 分布恢复｜灰带=baseline 范围｜Stack Energy=N/A")
 
 
 def slide_de(prs: Presentation):
@@ -840,7 +895,7 @@ def write_outline():
 - 建议全稿采用紧凑配置：背景 2 页 + 课题设计 4 页 + 何进结果方法 4 页 + ziyao 10 页 = 20 页。
 - ziyao 部分为 10 页：Parse-PBMC 结果 8 页，结论/不足/计划合并 1 页，研发应用 1 页。
 - 建议 ziyao 讲述 11-13 分钟，全场控制在 30 分钟内。
-- 本版包含比较对象示意页、含 Stack 的 12 指标雷达图、baseline 阴影柱状图、held-out context 四联折线图，以及“结论 + 不足 + 未来计划”三栏收束页。
+- 本版包含比较对象示意页、含 Stack 的 12 指标雷达图、baseline 阴影柱状图、held-out context 四层折线矩阵，以及“结论 + 不足 + 未来计划”三栏收束页。
 
 ## 指标解释框架
 
@@ -861,7 +916,7 @@ def write_outline():
 | R2 | 公平主比较总体版图 | donor/celltype 12 指标雷达图 | Stack 展示已有 8 项，4 个 PCA 分布指标留空；雷达是任务内相对分，不是准确率。 | 1.2 min |
 | R3 | 新 donor 结果 | baseline 阴影 + held-out 点柱状图 | ST+SE / ST+HVG 跨 donor 较稳；可做候选排序，不能输出精确 biomarker。 | 1.2 min |
 | R4 | 新 cell type 结果 | baseline 阴影 + held-out 点柱状图 | PDS/总体方向尚可，但 Signed@100 低且简单 baseline 很强，说明条件特异机制未学稳。 | 1.2 min |
-| R5 | Held-out context 差异 | donor/celltype 四联折线图 | 单独展示每个 donor/cell type；baseline 用灰带和粗虚线突出。ST+SE donor 较稳，celltype 总体效应波动更大且关键基因弱。 | 1.1 min |
+| R5 | Held-out context 四层差异 | donor/celltype × 四层指标折线矩阵 | 单独展示每个 donor/cell type 的 PDS、Pearson Δ、Signed@100 与 Energy；baseline 用灰带和粗虚线突出，Stack Energy 保持 N/A。 | 1.2 min |
 | R6 | DEG 证据边界 | N_real ECDF + donor/celltype Top-K 曲线 | Top100 是强效应核心，Top500/Nreal 是广义恢复；显著 DE 数不是越多越好。 | 1.3 min |
 | R7 | 异质性与 cytokine 强度 | donor/celltype cytokine strength 原图 | 强响应通常更容易恢复；弱响应与新 cell type 风险更大。 | 1.0 min |
 | R8 | 不同 cytokine 的可预测性 | cytokine 因素散点图 | Pearson 层多数超过 baseline，但 celltype Signed@100 仅 1%；样本量不是主要解释因素。 | 1.2 min |
@@ -880,7 +935,7 @@ def write_outline():
 
 - Donor common-HVG：ST+SE PDS 0.79，Pearson delta 0.35，Signed recovery@100 0.155，Recovery@N_real 0.482。
 - Celltype common-HVG：ST+SE PDS 0.95，Pearson delta 0.41，但 Signed recovery@100 仅 0.053；简单 perturbation mean 在 DEG 层仍有竞争力。
-- Context 稳健性：ST+SE Pearson delta 在 donor 间为 0.285-0.386（范围约 0.10），在 celltype 间为 0.305-0.603（范围约 0.30）；celltype 四个 context 中 Perturbation mean 的 Signed@100 均高于 ST+SE。
+- Context 稳健性：ST+SE Pearson delta 在 donor 间为 0.285-0.386（范围约 0.10），在 celltype 间为 0.305-0.603（范围约 0.30）；celltype PDS 仍高，但四个 context 中 Perturbation mean 的 Signed@100 均高于 ST+SE，且 pDC 的 ST+SE Energy 上升到 1.65。
 - Cytokine 层：ST+SE 的 Pearson delta 在 donor/celltype 分别对 73%/97% cytokine 超过较强 baseline；Signed@100 对应为 98%/1%。
 - 训练/测试细胞数与 Pearson 增益相关性弱；donor 中真实 DEG 数与 Pearson 增益 rho=0.44，而 celltype 中仅 0.02。
 - N_real 中位数：donor 658，celltype 497。因此 Top100 适合严格核心，Top500/N_real 适合广义恢复。

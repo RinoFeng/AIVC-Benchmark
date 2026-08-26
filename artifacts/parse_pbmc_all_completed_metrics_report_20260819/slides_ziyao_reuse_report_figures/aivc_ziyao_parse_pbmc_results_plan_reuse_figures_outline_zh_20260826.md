@@ -5,7 +5,7 @@
 - 建议全稿采用紧凑配置：背景 2 页 + 课题设计 4 页 + 何进结果方法 4 页 + ziyao 10 页 = 20 页。
 - ziyao 部分为 10 页：Parse-PBMC 结果 8 页，结论/不足/计划合并 1 页，研发应用 1 页。
 - 建议 ziyao 讲述 11-13 分钟，全场控制在 30 分钟内。
-- 本版包含比较对象示意页、含 Stack 的 12 指标雷达图、baseline 阴影柱状图、held-out context 四联折线图，以及“结论 + 不足 + 未来计划”三栏收束页。
+- 本版包含比较对象示意页、含 Stack 的 12 指标雷达图、baseline 阴影柱状图、held-out context 四层折线矩阵，以及“结论 + 不足 + 未来计划”三栏收束页。
 
 ## 指标解释框架
 
@@ -26,7 +26,7 @@
 | R2 | 公平主比较总体版图 | donor/celltype 12 指标雷达图 | Stack 展示已有 8 项，4 个 PCA 分布指标留空；雷达是任务内相对分，不是准确率。 | 1.2 min |
 | R3 | 新 donor 结果 | baseline 阴影 + held-out 点柱状图 | ST+SE / ST+HVG 跨 donor 较稳；可做候选排序，不能输出精确 biomarker。 | 1.2 min |
 | R4 | 新 cell type 结果 | baseline 阴影 + held-out 点柱状图 | PDS/总体方向尚可，但 Signed@100 低且简单 baseline 很强，说明条件特异机制未学稳。 | 1.2 min |
-| R5 | Held-out context 差异 | donor/celltype 四联折线图 | 单独展示每个 donor/cell type；baseline 用灰带和粗虚线突出。ST+SE donor 较稳，celltype 总体效应波动更大且关键基因弱。 | 1.1 min |
+| R5 | Held-out context 四层差异 | donor/celltype × 四层指标折线矩阵 | 单独展示每个 donor/cell type 的 PDS、Pearson Δ、Signed@100 与 Energy；baseline 用灰带和粗虚线突出，Stack Energy 保持 N/A。 | 1.2 min |
 | R6 | DEG 证据边界 | N_real ECDF + donor/celltype Top-K 曲线 | Top100 是强效应核心，Top500/Nreal 是广义恢复；显著 DE 数不是越多越好。 | 1.3 min |
 | R7 | 异质性与 cytokine 强度 | donor/celltype cytokine strength 原图 | 强响应通常更容易恢复；弱响应与新 cell type 风险更大。 | 1.0 min |
 | R8 | 不同 cytokine 的可预测性 | cytokine 因素散点图 | Pearson 层多数超过 baseline，但 celltype Signed@100 仅 1%；样本量不是主要解释因素。 | 1.2 min |
@@ -45,7 +45,7 @@
 
 - Donor common-HVG：ST+SE PDS 0.79，Pearson delta 0.35，Signed recovery@100 0.155，Recovery@N_real 0.482。
 - Celltype common-HVG：ST+SE PDS 0.95，Pearson delta 0.41，但 Signed recovery@100 仅 0.053；简单 perturbation mean 在 DEG 层仍有竞争力。
-- Context 稳健性：ST+SE Pearson delta 在 donor 间为 0.285-0.386（范围约 0.10），在 celltype 间为 0.305-0.603（范围约 0.30）；celltype 四个 context 中 Perturbation mean 的 Signed@100 均高于 ST+SE。
+- Context 稳健性：ST+SE Pearson delta 在 donor 间为 0.285-0.386（范围约 0.10），在 celltype 间为 0.305-0.603（范围约 0.30）；celltype PDS 仍高，但四个 context 中 Perturbation mean 的 Signed@100 均高于 ST+SE，且 pDC 的 ST+SE Energy 上升到 1.65。
 - Cytokine 层：ST+SE 的 Pearson delta 在 donor/celltype 分别对 73%/97% cytokine 超过较强 baseline；Signed@100 对应为 98%/1%。
 - 训练/测试细胞数与 Pearson 增益相关性弱；donor 中真实 DEG 数与 Pearson 增益 rho=0.44，而 celltype 中仅 0.02。
 - N_real 中位数：donor 658，celltype 497。因此 Top100 适合严格核心，Top500/N_real 适合广义恢复。

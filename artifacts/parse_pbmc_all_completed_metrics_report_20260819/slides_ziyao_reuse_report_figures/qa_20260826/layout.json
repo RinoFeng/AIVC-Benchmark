@@ -26,7 +26,7 @@
       },
       {
         "slide_index": 4,
-        "density_score": 0.8377
+        "density_score": 0.8263
       },
       {
         "slide_index": 5,
@@ -204,14 +204,14 @@
           "type": "density_too_high",
           "shape_ids": [],
           "severity": "warning",
-          "delta_inches": 0.0205,
+          "delta_inches": 0.009,
           "suggested_fix": "Reduce number/size of blocks or split content across slides.",
           "slide_type": "content",
-          "visual_density_score": 0.8377
+          "visual_density_score": 0.8263
         }
       ],
-      "density_score": 0.8377,
-      "empty_ratio": 0.1623
+      "density_score": 0.8263,
+      "empty_ratio": 0.1737
     },
     {
       "slide_index": 5,
