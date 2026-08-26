@@ -1,0 +1,1332 @@
+{
+  "error_count": 0,
+  "finding_count": 82,
+  "findings": [
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "BASELINE"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 8,
+      "shape_name": "TextBox 7",
+      "slide_number": 1,
+      "xml_order": "7"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.2,
+        "role": "body",
+        "text_sample": "\u540c\u4e00 context \u53ef\u89c1\u975e\u5bf9\u7167\u7ec6\u80de"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 12,
+      "shape_name": "TextBox 11",
+      "slide_number": 1,
+      "xml_order": "11"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.5,
+        "role": "body",
+        "text_sample": "\u6c42\u5747\u503c \u03bccontext"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 15,
+      "shape_name": "TextBox 14",
+      "slide_number": 1,
+      "xml_order": "14"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.2,
+        "role": "body",
+        "text_sample": "\u8be5 context \u4e0b \u6240\u6709\u5e72\u9884\u5171\u7528"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 18,
+      "shape_name": "TextBox 17",
+      "slide_number": 1,
+      "xml_order": "17"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.5,
+        "role": "body",
+        "text_sample": "\u68c0\u9a8c\u662f\u5426\u53ea\u8bb0\u4f4f\u5b9e\u9a8c\u6761\u4ef6\u7684\u5e73\u5747\u72b6\u6001"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 19,
+      "shape_name": "TextBox 18",
+      "slide_number": 1,
+      "xml_order": "18"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.2,
+        "role": "body",
+        "text_sample": "\u5404\u53ef\u89c1 context \u8ba1\u7b97 \u0394(c,p)"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 22,
+      "shape_name": "TextBox 21",
+      "slide_number": 1,
+      "xml_order": "21"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.2,
+        "role": "body",
+        "text_sample": "\u8de8 context \u7b49\u6743\u5e73\u5747 \u0394p"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 25,
+      "shape_name": "TextBox 24",
+      "slide_number": 1,
+      "xml_order": "24"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.2,
+        "role": "body",
+        "text_sample": "\u76ee\u6807 context control + \u0394p"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 28,
+      "shape_name": "TextBox 27",
+      "slide_number": 1,
+      "xml_order": "27"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.5,
+        "role": "body",
+        "text_sample": "\u68c0\u9a8c\u6a21\u578b\u662f\u5426\u8d85\u8fc7\u8de8\u6761\u4ef6\u5171\u4eab\u7684 cytokine \u54cd\u5e94"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 29,
+      "shape_name": "TextBox 28",
+      "slide_number": 1,
+      "xml_order": "28"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "STATE"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 33,
+      "shape_name": "TextBox 32",
+      "slide_number": 1,
+      "xml_order": "32"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.5,
+        "role": "body",
+        "text_sample": "2,000 HVG \u8868\u8fbe"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 37,
+      "shape_name": "TextBox 36",
+      "slide_number": 1,
+      "xml_order": "36"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.5,
+        "role": "body",
+        "text_sample": "State \u6a21\u578b"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 40,
+      "shape_name": "TextBox 39",
+      "slide_number": 1,
+      "xml_order": "39"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.3,
+        "role": "body",
+        "text_sample": "\u9884\u6d4b 2,000 HVG"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 43,
+      "shape_name": "TextBox 42",
+      "slide_number": 1,
+      "xml_order": "42"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.2,
+        "role": "body",
+        "text_sample": "\u6570\u636e\u96c6\u7279\u5f02\u3001\u8ba1\u7b97\u6210\u672c\u8f83\u4f4e\u3001native space \u5c31\u662f HVG2000"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 44,
+      "shape_name": "TextBox 43",
+      "slide_number": 1,
+      "xml_order": "43"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.8,
+        "role": "body",
+        "text_sample": "protein-coding \u8868\u8fbe"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 47,
+      "shape_name": "TextBox 46",
+      "slide_number": 1,
+      "xml_order": "46"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.8,
+        "role": "body",
+        "text_sample": "SE-600M \u9884\u8bad\u7ec3\u7f16\u7801"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 50,
+      "shape_name": "TextBox 49",
+      "slide_number": 1,
+      "xml_order": "49"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.6,
+        "role": "body",
+        "text_sample": "State + decoder protein-space \u8f93\u51fa"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 53,
+      "shape_name": "TextBox 52",
+      "slide_number": 1,
+      "xml_order": "52"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.2,
+        "role": "body",
+        "text_sample": "\u5229\u7528\u9884\u8bad\u7ec3\u8868\u793a\u3001\u8f93\u51fa\u66f4\u5e7f\u4f46\u6210\u672c\u66f4\u9ad8\uff1b\u4e3b\u6bd4\u8f83\u518d\u5bf9\u9f50\u5230 common 2000HVG"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 54,
+      "shape_name": "TextBox 53",
+      "slide_number": 1,
+      "xml_order": "53"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "Context mean"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 7,
+      "shape_name": "TextBox 6",
+      "slide_number": 2,
+      "xml_order": "6"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "Perturbation mean"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 9,
+      "shape_name": "TextBox 8",
+      "slide_number": 2,
+      "xml_order": "8"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "CellFlow"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 11,
+      "shape_name": "TextBox 10",
+      "slide_number": 2,
+      "xml_order": "10"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "PerturbDiff"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 13,
+      "shape_name": "TextBox 12",
+      "slide_number": 2,
+      "xml_order": "12"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "Stack matched"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 19,
+      "shape_name": "TextBox 18",
+      "slide_number": 2,
+      "xml_order": "18"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "\u65b0 donor"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 21,
+      "shape_name": "TextBox 20",
+      "slide_number": 2,
+      "xml_order": "20"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "\u65b0 cell type"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 23,
+      "shape_name": "TextBox 22",
+      "slide_number": 2,
+      "xml_order": "22"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "radar_common_hvg2000_donor_ppt_all_with_stack.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 24,
+      "shape_name": "Picture 23",
+      "slide_number": 2,
+      "xml_order": "23"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "radar_common_hvg2000_celltype_ppt_all_with_stack.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 25,
+      "shape_name": "Picture 24",
+      "slide_number": 2,
+      "xml_order": "24"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "bar_points_common_hvg2000_donor.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 6,
+      "shape_name": "Picture 5",
+      "slide_number": 3,
+      "xml_order": "5"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.5,
+        "role": "body",
+        "text_sample": "Energy\uff1a0.27\uff0c\u8d8a\u4f4e\u8d8a\u597d"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 22,
+      "shape_name": "TextBox 21",
+      "slide_number": 3,
+      "xml_order": "21"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "bar_points_common_hvg2000_celltype.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 6,
+      "shape_name": "Picture 5",
+      "slide_number": 4,
+      "xml_order": "5"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.7,
+        "role": "body",
+        "text_sample": "PDS 0.96\uff1bPearson \u0394 0.36\uff1bTop100 0.6%"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 22,
+      "shape_name": "TextBox 21",
+      "slide_number": 4,
+      "xml_order": "21"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "heldout_context_model_lines_common_hvg2000.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 6,
+      "shape_name": "Picture 5",
+      "slide_number": 5,
+      "xml_order": "5"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "real_de_count_distribution_ecdf_common_hvg2000.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 8,
+      "shape_name": "Picture 7",
+      "slide_number": 6,
+      "xml_order": "7"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "Top-K \u654f\u611f\u6027\uff1adonor"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 10,
+      "shape_name": "TextBox 9",
+      "slide_number": 6,
+      "xml_order": "9"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "topk_metric_curves_donor_common_hvg2000.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 11,
+      "shape_name": "Picture 10",
+      "slide_number": 6,
+      "xml_order": "10"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "Top-K \u654f\u611f\u6027\uff1acell type"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 13,
+      "shape_name": "TextBox 12",
+      "slide_number": 6,
+      "xml_order": "12"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "topk_metric_curves_celltype_common_hvg2000.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 14,
+      "shape_name": "Picture 13",
+      "slide_number": 6,
+      "xml_order": "13"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "\u65b0 donor"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 7,
+      "shape_name": "TextBox 6",
+      "slide_number": 7,
+      "xml_order": "6"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "cytokine_strength_common_hvg2000_donor.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 8,
+      "shape_name": "Picture 7",
+      "slide_number": 7,
+      "xml_order": "7"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "\u65b0 cell type"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 10,
+      "shape_name": "TextBox 9",
+      "slide_number": 7,
+      "xml_order": "9"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "cytokine_strength_common_hvg2000_celltype.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 11,
+      "shape_name": "Picture 10",
+      "slide_number": 7,
+      "xml_order": "10"
+    },
+    {
+      "base_severity": "warning",
+      "code": "generic_alt_text",
+      "details": {
+        "alt_text": [
+          "cytokine_baseline_group_factor_boxplots_pearson_delta_common_hvg2000.png"
+        ],
+        "visual_kind": "image"
+      },
+      "message": "Image alternative text appears generic.",
+      "severity": "warning",
+      "shape_id": 6,
+      "shape_name": "Picture 5",
+      "slide_number": 8,
+      "xml_order": "5"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.8,
+        "role": "body",
+        "text_sample": "73% cytokine \u8d85\u8fc7\u8f83\u5f3a baseline"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 10,
+      "shape_name": "TextBox 9",
+      "slide_number": 8,
+      "xml_order": "9"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.8,
+        "role": "body",
+        "text_sample": "98% \u8d85\u8fc7 baseline"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 14,
+      "shape_name": "TextBox 13",
+      "slide_number": 8,
+      "xml_order": "13"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.8,
+        "role": "body",
+        "text_sample": "97% \u8d85\u8fc7 baseline"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 18,
+      "shape_name": "TextBox 17",
+      "slide_number": 8,
+      "xml_order": "17"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.8,
+        "role": "body",
+        "text_sample": "\u4ec5 1% \u8d85\u8fc7 baseline"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 22,
+      "shape_name": "TextBox 21",
+      "slide_number": 8,
+      "xml_order": "21"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.8,
+        "role": "body",
+        "text_sample": "\u5f71\u54cd\u56e0\u7d20"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 25,
+      "shape_name": "TextBox 24",
+      "slide_number": 8,
+      "xml_order": "24"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "\u8bad\u7ec3/\u6d4b\u8bd5\u91cf\u76f8\u5173\u6027\u5f31\uff1bdonor \u7684\u771f\u5b9e DEG \u6570\u66f4\u6709\u89e3\u91ca\u529b"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 26,
+      "shape_name": "TextBox 25",
+      "slide_number": 8,
+      "xml_order": "25"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "01"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 8,
+      "shape_name": "TextBox 7",
+      "slide_number": 9,
+      "xml_order": "7"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "1"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 11,
+      "shape_name": "TextBox 10",
+      "slide_number": 9,
+      "xml_order": "10"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "donor \u591a\u5c42\u6307\u6807\u6700\u7a33\uff1bcelltype \u7684\u8eab\u4efd\u8bc6\u522b\u548c\u603b\u4f53\u65b9\u5411\u8f83\u5f3a\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 13,
+      "shape_name": "TextBox 12",
+      "slide_number": 9,
+      "xml_order": "12"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "2"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 15,
+      "shape_name": "TextBox 14",
+      "slide_number": 9,
+      "xml_order": "14"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "celltype Signed@100 \u5f88\u4f4e\uff0c\u7b80\u5355 perturbation mean \u4ecd\u6709\u7ade\u4e89\u529b\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 17,
+      "shape_name": "TextBox 16",
+      "slide_number": 9,
+      "xml_order": "16"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "3"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 19,
+      "shape_name": "TextBox 18",
+      "slide_number": 9,
+      "xml_order": "18"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "donor \u66f4\u53d7\u771f\u5b9e\u6548\u5e94\u5f3a\u5ea6\u5f71\u54cd\uff1bcelltype \u4e3b\u8981\u53d7\u6761\u4ef6\u5f02\u8d28\u6027\u9650\u5236\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 21,
+      "shape_name": "TextBox 20",
+      "slide_number": 9,
+      "xml_order": "20"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "4"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 23,
+      "shape_name": "TextBox 22",
+      "slide_number": 9,
+      "xml_order": "22"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "\u53ef\u505a\u5019\u9009\u6392\u5e8f\u548c response triage\uff0c\u4e0d\u80fd\u66ff\u4ee3 biomarker\u3001MoA \u6216\u5b89\u5168\u6027\u5b9e\u9a8c\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 25,
+      "shape_name": "TextBox 24",
+      "slide_number": 9,
+      "xml_order": "24"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "02"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 28,
+      "shape_name": "TextBox 27",
+      "slide_number": 9,
+      "xml_order": "27"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "1"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 31,
+      "shape_name": "TextBox 30",
+      "slide_number": 9,
+      "xml_order": "30"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "\u5f53\u524d\u4ee5 Parse-PBMC cytokine \u4e3a\u4e3b\uff1b\u5c0f\u5206\u5b50\u3001\u5242\u91cf\u3001\u65f6\u95f4\u548c\u75be\u75c5\u6570\u636e\u4e0d\u8db3\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 33,
+      "shape_name": "TextBox 32",
+      "slide_number": 9,
+      "xml_order": "32"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "2"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 35,
+      "shape_name": "TextBox 34",
+      "slide_number": 9,
+      "xml_order": "34"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "\u5e76\u975e\u6240\u6709\u6a21\u578b\u90fd\u8986\u76d6 full-protein\u3001native Eval+ \u548c frozen-PCA\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 37,
+      "shape_name": "TextBox 36",
+      "slide_number": 9,
+      "xml_order": "36"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "3"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 39,
+      "shape_name": "TextBox 38",
+      "slide_number": 9,
+      "xml_order": "38"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "\u968f\u673a\u79cd\u5b50\u3001\u8d85\u53c2\u641c\u7d22\u548c\u8bad\u7ec3\u9884\u7b97\u4e0d\u8db3\uff0c\u4e0d\u80fd\u4ee3\u8868\u6a21\u578b\u7406\u8bba\u4e0a\u9650\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 41,
+      "shape_name": "TextBox 40",
+      "slide_number": 9,
+      "xml_order": "40"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "4"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 43,
+      "shape_name": "TextBox 42",
+      "slide_number": 9,
+      "xml_order": "42"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "equal-cell repeated DE\u3001\u673a\u5236\u901a\u8def\u3001\u6bd2\u6027\u7ec8\u70b9\u548c\u72ec\u7acb\u5b9e\u9a8c\u4ecd\u5f85\u8865\u9f50\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 45,
+      "shape_name": "TextBox 44",
+      "slide_number": 9,
+      "xml_order": "44"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "03"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 48,
+      "shape_name": "TextBox 47",
+      "slide_number": 9,
+      "xml_order": "47"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "1"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 51,
+      "shape_name": "TextBox 50",
+      "slide_number": 9,
+      "xml_order": "50"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "\u52a0\u5165\u5242\u91cf-\u6548\u5e94\u3001\u65f6\u95f4-\u6548\u5e94\u3001few-shot\u3001\u672a\u89c1\u53ca\u7ec4\u5408\u5e72\u9884\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 53,
+      "shape_name": "TextBox 52",
+      "slide_number": 9,
+      "xml_order": "52"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "2"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 55,
+      "shape_name": "TextBox 54",
+      "slide_number": 9,
+      "xml_order": "54"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "\u7eb3\u5165 Tahoe100M\u3001\u591a\u5242\u91cf\u591a\u65f6\u95f4\u70b9\u3001\u75be\u75c5\u4e0e\u5b89\u5168\u6027\u6570\u636e\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 57,
+      "shape_name": "TextBox 56",
+      "slide_number": 9,
+      "xml_order": "56"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "3"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 59,
+      "shape_name": "TextBox 58",
+      "slide_number": 9,
+      "xml_order": "58"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "\u7edf\u4e00 full-space\u3001\u968f\u673a\u79cd\u5b50\u3001uncertainty \u548c\u5916\u90e8\u6027\u80fd\u95e8\u69db\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 61,
+      "shape_name": "TextBox 60",
+      "slide_number": 9,
+      "xml_order": "60"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "4"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 63,
+      "shape_name": "TextBox 62",
+      "slide_number": 9,
+      "xml_order": "62"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 10.9,
+        "role": "body",
+        "text_sample": "\u4ee5\u60a3\u8005\u7ea7 IBD anti-TNF \u4e3a\u8d77\u70b9\uff0c\u8f93\u51fa\u5019\u9009\u3001\u8bc1\u636e\u7b49\u7ea7\u4e0e\u9a8c\u8bc1\u5efa\u8bae\u3002"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 65,
+      "shape_name": "TextBox 64",
+      "slide_number": 9,
+      "xml_order": "64"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "01"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 8,
+      "shape_name": "TextBox 7",
+      "slide_number": 10,
+      "xml_order": "7"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "02"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 14,
+      "shape_name": "TextBox 13",
+      "slide_number": 10,
+      "xml_order": "13"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "03"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 20,
+      "shape_name": "TextBox 19",
+      "slide_number": 10,
+      "xml_order": "19"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 9.5,
+        "role": "body",
+        "text_sample": "04"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 26,
+      "shape_name": "TextBox 25",
+      "slide_number": 10,
+      "xml_order": "25"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.5,
+        "role": "body",
+        "text_sample": "\u75be\u75c5\u7a0b\u5e8f\u662f\u5426\u9006\u8f6c\u3001\u7ec4\u7ec7\u662f\u5426\u4fee\u590d"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 32,
+      "shape_name": "TextBox 31",
+      "slide_number": 10,
+      "xml_order": "31"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.5,
+        "role": "body",
+        "text_sample": "\u662f\u5426\u53ea\u5f71\u54cd\u81f4\u75c5\u7ec6\u80de\u800c\u975e\u5e7f\u6cdb\u6291\u5236"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 36,
+      "shape_name": "TextBox 35",
+      "slide_number": 10,
+      "xml_order": "35"
+    },
+    {
+      "base_severity": "warning",
+      "code": "text_below_minimum",
+      "details": {
+        "minimum_pt": 12.0,
+        "observed_min_pt": 11.5,
+        "role": "body",
+        "text_sample": "\u8de8\u60a3\u8005\u4e00\u81f4\u3001\u6b63\u5e38\u7ec6\u80de\u635f\u4f24\u53ef\u63a7"
+      },
+      "message": "Body text is below the configured minimum size.",
+      "severity": "warning",
+      "shape_id": 40,
+      "shape_name": "TextBox 39",
+      "slide_number": 10,
+      "xml_order": "39"
+    }
+  ],
+  "input": "/data/zyfeng/State/results/summary/parse_pbmc_all_completed_metrics_report_20260819/slides_ziyao_reuse_report_figures/aivc_ziyao_parse_pbmc_results_plan_reuse_figures_20260826.pptx",
+  "passed": true,
+  "schema": "pptx_accessibility_qa",
+  "schema_version": "pptx_accessibility_qa_v1",
+  "slide_count": 10,
+  "strict": false,
+  "thresholds": {
+    "large_visual_area_ratio": 0.2,
+    "min_body_pt": 12.0,
+    "min_metadata_pt": 8.0,
+    "min_support_pt": 13.0
+  },
+  "version": 1,
+  "warning_count": 82
+}

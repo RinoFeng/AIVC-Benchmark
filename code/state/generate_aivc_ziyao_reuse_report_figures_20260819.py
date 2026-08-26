@@ -3,6 +3,12 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
 from PIL import Image
 from pptx import Presentation
 from pptx.dml.color import RGBColor
@@ -20,8 +26,10 @@ DE = BASE / "de_topk_choice"
 OUT = BASE / "slides_ziyao_reuse_report_figures"
 OUT.mkdir(parents=True, exist_ok=True)
 
-PPTX_OUT = OUT / "aivc_ziyao_parse_pbmc_results_plan_reuse_figures_20260825.pptx"
-OUTLINE_OUT = OUT / "aivc_ziyao_parse_pbmc_results_plan_reuse_figures_outline_zh_20260825.md"
+PPTX_OUT = OUT / "aivc_ziyao_parse_pbmc_results_plan_reuse_figures_20260826.pptx"
+OUTLINE_OUT = OUT / "aivc_ziyao_parse_pbmc_results_plan_reuse_figures_outline_zh_20260826.md"
+CONTEXT_DATA = BASE / "metric_context_macro_by_heldout.csv"
+CONTEXT_FIG = FIG / "heldout_context_model_lines_common_hvg2000.png"
 
 W, H = 13.333, 7.5
 FONT = "Microsoft YaHei"
@@ -146,7 +154,7 @@ def add_header(slide, page: str, title: str, kicker: str = "PARSE-PBMC RESULTS")
 
 def add_footer(slide, source: str):
     add_text(slide, source, 0.58, 7.10, 9.95, 0.22, 8.0, MUTED)
-    add_text(slide, "Ziyao section | 2026-08-25", 10.82, 7.10, 1.93, 0.22, 8.0, MUTED, align=PP_ALIGN.RIGHT)
+    add_text(slide, "Ziyao section | 2026-08-26", 10.82, 7.10, 1.93, 0.22, 8.0, MUTED, align=PP_ALIGN.RIGHT)
 
 
 def add_shared_model_legend(slide, y: float = 1.12):
@@ -373,9 +381,159 @@ def slide_celltype(prs: Presentation):
     add_footer(slide, "分层颜色：青=扰动识别｜蓝=效应恢复｜橙=关键基因识别｜红=分布预测；主图=common 2000HVG")
 
 
+def plot_heldout_context_comparison() -> None:
+    """Plot per-context model trajectories using only the common-HVG benchmark."""
+    context = pd.read_csv(CONTEXT_DATA)
+    metrics = ["pearson_delta", "signed_recovery_at_100"]
+    context = context[
+        context["gene_space"].eq("hvg2000")
+        & context["task"].isin(["donor", "celltype"])
+        & context["metric"].isin(metrics)
+    ].copy()
+    if context.empty:
+        raise RuntimeError(f"No common-HVG context data found in {CONTEXT_DATA}")
+
+    model_order = [
+        "Context mean",
+        "Perturbation mean",
+        "CellFlow",
+        "PerturbDiff",
+        "ST+HVG",
+        "ST+SE",
+        "Stack matched",
+    ]
+    styles = {
+        "Context mean": dict(color="#6B7280", linestyle="--", marker="s", linewidth=3.1, markerfacecolor="white"),
+        "Perturbation mean": dict(color="#111827", linestyle="--", marker="D", linewidth=3.1, markerfacecolor="white"),
+        "CellFlow": dict(color="#2CA02C", linestyle="-", marker="o", linewidth=2.35),
+        "PerturbDiff": dict(color="#D62728", linestyle="-", marker="o", linewidth=2.35),
+        "ST+HVG": dict(color="#9467BD", linestyle="-", marker="o", linewidth=2.35),
+        "ST+SE": dict(color="#8C564B", linestyle="-", marker="o", linewidth=2.75),
+        "Stack matched": dict(color="#E377C2", linestyle=":", marker="^", linewidth=2.35),
+    }
+    display_name = {
+        "Context mean": "Context mean (baseline)",
+        "Perturbation mean": "Perturbation mean (baseline)",
+        "Stack matched": "Stack matched*",
+    }
+    heldout_order = {
+        "donor": ["Donor3", "Donor4", "Donor6"],
+        "celltype": ["B Intermediate-Memory", "CD14 Mono", "CD4 Memory", "pDC"],
+    }
+    metric_title = {
+        "pearson_delta": "Global effect | Pearson Δ",
+        "signed_recovery_at_100": "Key genes | Signed recovery@100",
+    }
+    metric_ylim = {
+        "pearson_delta": (-0.15, 0.66),
+        "signed_recovery_at_100": (0.0, 0.22),
+    }
+
+    plt.rcParams.update(
+        {
+            "font.family": "DejaVu Sans",
+            "axes.titlesize": 16,
+            "axes.labelsize": 13,
+            "xtick.labelsize": 11.5,
+            "ytick.labelsize": 11.5,
+        }
+    )
+    # Match the wide PPT content area so labels remain large after insertion.
+    fig, axes = plt.subplots(2, 2, figsize=(20.0, 8.0), dpi=180, sharey="row")
+    for row, metric in enumerate(metrics):
+        for col, task in enumerate(["donor", "celltype"]):
+            ax = axes[row, col]
+            sub = context[(context["task"].eq(task)) & (context["metric"].eq(metric))]
+            pivot = sub.pivot_table(
+                index="model", columns="heldout", values="context_macro_mean", aggfunc="mean"
+            ).reindex(index=model_order, columns=heldout_order[task])
+            x = np.arange(len(pivot.columns))
+
+            baseline_a = pivot.loc["Context mean"].to_numpy(dtype=float)
+            baseline_b = pivot.loc["Perturbation mean"].to_numpy(dtype=float)
+            ax.fill_between(
+                x,
+                np.minimum(baseline_a, baseline_b),
+                np.maximum(baseline_a, baseline_b),
+                color="#9CA3AF",
+                alpha=0.18,
+                zorder=0,
+            )
+            for model in model_order:
+                values = pivot.loc[model].to_numpy(dtype=float)
+                style = styles[model].copy()
+                markerfacecolor = style.pop("markerfacecolor", style["color"])
+                ax.plot(
+                    x,
+                    values,
+                    label=display_name.get(model, model),
+                    markersize=7.2 if model in {"Context mean", "Perturbation mean", "ST+SE"} else 6.3,
+                    markeredgewidth=1.4,
+                    markeredgecolor=style["color"],
+                    markerfacecolor=markerfacecolor,
+                    zorder=4 if model in {"Context mean", "Perturbation mean", "ST+SE"} else 3,
+                    **style,
+                )
+
+            ax.set_title(f"{'Held-out donor' if task == 'donor' else 'Held-out cell type'}\n{metric_title[metric]}", pad=10, fontweight="bold")
+            ax.set_xticks(x)
+            ax.set_xticklabels(pivot.columns, rotation=0)
+            ax.set_ylim(*metric_ylim[metric])
+            ax.grid(axis="y", color="#D1D5DB", linewidth=0.8, alpha=0.75)
+            ax.axhline(0, color="#9CA3AF", linewidth=0.8, zorder=1)
+            ax.spines[["top", "right"]].set_visible(False)
+            ax.spines[["left", "bottom"]].set_color("#9CA3AF")
+            if col == 0:
+                ax.set_ylabel("Context macro mean")
+            if row == 1:
+                ax.set_xlabel("Held-out context")
+
+    handles, labels = axes[0, 0].get_legend_handles_labels()
+    legend = fig.legend(
+        handles,
+        labels,
+        loc="upper center",
+        bbox_to_anchor=(0.5, 0.985),
+        ncol=4,
+        frameon=True,
+        fontsize=12.2,
+        columnspacing=1.45,
+        handlelength=2.7,
+        title="Gray band = range between the two mean baselines",
+        title_fontsize=11.5,
+    )
+    legend.get_frame().set_facecolor("#F3F4F6")
+    legend.get_frame().set_edgecolor("#6B7280")
+    fig.text(
+        0.99,
+        0.012,
+        "* Stack uses a matched-stratified sampled protocol; compare as supplementary evidence.",
+        ha="right",
+        va="bottom",
+        fontsize=10.5,
+        color="#4B5563",
+    )
+    fig.tight_layout(rect=[0.025, 0.065, 0.985, 0.84], h_pad=1.25, w_pad=1.4)
+    fig.savefig(CONTEXT_FIG, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+
+
+def slide_context_comparison(prs: Presentation):
+    slide = blank_slide(prs)
+    add_header(slide, "R5", "Held-out context 难度并不均一：cell type 的总体效应波动更大")
+    add_image_fit(slide, CONTEXT_FIG, 0.45, 1.12, 12.42, 5.08)
+    add_takeaway(
+        slide,
+        "ST+SE 的 Pearson Δ 在 donor 间范围约 0.10、在 cell type 间约 0.30；新 cell type 的 Signed@100 上，简单干预均值仍系统性高于 ST+SE。",
+        6.36,
+        AMBER,
+    )
+    add_footer(slide, "common 2000HVG | 每点=held-out context 宏平均；灰带=两个 baseline 的范围；Stack*=matched-sampled 特殊口径")
+
+
 def slide_de(prs: Presentation):
     slide = blank_slide(prs)
-    add_header(slide, "R5", "DEG 证据要分“强效应核心”和“广义响应集合”")
+    add_header(slide, "R6", "DEG 证据要分“强效应核心”和“广义响应集合”")
     add_tag(slide, "真实 DE 数分布", 0.72, 1.18, 1.42, TEAL)
     add_image_fit(
         slide,
@@ -409,7 +567,7 @@ def slide_de(prs: Presentation):
 
 def slide_heterogeneity(prs: Presentation):
     slide = blank_slide(prs)
-    add_header(slide, "R6", "真实难点来自实验条件：弱响应和新细胞类型更容易失真")
+    add_header(slide, "R7", "真实难点来自实验条件：弱响应和新细胞类型更容易失真")
     add_tag(slide, "新 donor", 0.72, 1.17, 1.1, TEAL)
     add_image_fit(
         slide,
@@ -434,7 +592,7 @@ def slide_heterogeneity(prs: Presentation):
 
 def slide_cytokine_predictability(prs: Presentation):
     slide = blank_slide(prs)
-    add_header(slide, "R7", "不同 cytokine 的可预测性：总体方向与关键基因是两件事")
+    add_header(slide, "R8", "不同 cytokine 的可预测性：总体方向与关键基因是两件事")
     add_image_fit(
         slide,
         FIG / "cytokine_baseline_group_factor_boxplots_pearson_delta_common_hvg2000.png",
@@ -511,7 +669,7 @@ def slide_summary(prs: Presentation):
 
 def slide_results_conclusion_and_limits(prs: Presentation):
     slide = blank_slide(prs)
-    add_header(slide, "R8", "阶段总结与下一步：当前结论、主要不足、未来计划", "SUMMARY & ROADMAP")
+    add_header(slide, "R9", "阶段总结与下一步：当前结论、主要不足、未来计划", "SUMMARY & ROADMAP")
 
     columns = [
         (
@@ -679,10 +837,10 @@ def write_outline():
 
 ## 总页数控制
 
-- 建议全稿采用紧凑配置：背景 2 页 + 课题设计 4 页 + 何进结果方法 4 页 + ziyao 9 页 = 19 页。
-- ziyao 部分为 9 页：Parse-PBMC 结果 7 页，结论/不足/计划合并 1 页，研发应用 1 页。
-- 建议 ziyao 讲述 10-12 分钟，全场控制在 30 分钟内。
-- 本版包含比较对象示意页、含 Stack 的 12 指标雷达图、baseline 阴影柱状图，以及“结论 + 不足 + 未来计划”三栏收束页。
+- 建议全稿采用紧凑配置：背景 2 页 + 课题设计 4 页 + 何进结果方法 4 页 + ziyao 10 页 = 20 页。
+- ziyao 部分为 10 页：Parse-PBMC 结果 8 页，结论/不足/计划合并 1 页，研发应用 1 页。
+- 建议 ziyao 讲述 11-13 分钟，全场控制在 30 分钟内。
+- 本版包含比较对象示意页、含 Stack 的 12 指标雷达图、baseline 阴影柱状图、held-out context 四联折线图，以及“结论 + 不足 + 未来计划”三栏收束页。
 
 ## 指标解释框架
 
@@ -703,10 +861,11 @@ def write_outline():
 | R2 | 公平主比较总体版图 | donor/celltype 12 指标雷达图 | Stack 展示已有 8 项，4 个 PCA 分布指标留空；雷达是任务内相对分，不是准确率。 | 1.2 min |
 | R3 | 新 donor 结果 | baseline 阴影 + held-out 点柱状图 | ST+SE / ST+HVG 跨 donor 较稳；可做候选排序，不能输出精确 biomarker。 | 1.2 min |
 | R4 | 新 cell type 结果 | baseline 阴影 + held-out 点柱状图 | PDS/总体方向尚可，但 Signed@100 低且简单 baseline 很强，说明条件特异机制未学稳。 | 1.2 min |
-| R5 | DEG 证据边界 | N_real ECDF + donor/celltype Top-K 曲线 | Top100 是强效应核心，Top500/Nreal 是广义恢复；显著 DE 数不是越多越好。 | 1.3 min |
-| R6 | 异质性与 cytokine 强度 | donor/celltype cytokine strength 原图 | 强响应通常更容易恢复；弱响应与新 cell type 风险更大。 | 1.0 min |
-| R7 | 不同 cytokine 的可预测性 | cytokine 因素散点图 | Pearson 层多数超过 baseline，但 celltype Signed@100 仅 1%；样本量不是主要解释因素。 | 1.2 min |
-| R8 | 阶段总结与下一步 | 当前结论 / 主要不足 / 未来计划三栏 | ST+SE 当前整体最好；同时明确数据、口径、资源和验证缺口，并给出剂量、时间、few-shot、Tahoe 与外部验证路线。 | 1.8 min |
+| R5 | Held-out context 差异 | donor/celltype 四联折线图 | 单独展示每个 donor/cell type；baseline 用灰带和粗虚线突出。ST+SE donor 较稳，celltype 总体效应波动更大且关键基因弱。 | 1.1 min |
+| R6 | DEG 证据边界 | N_real ECDF + donor/celltype Top-K 曲线 | Top100 是强效应核心，Top500/Nreal 是广义恢复；显著 DE 数不是越多越好。 | 1.3 min |
+| R7 | 异质性与 cytokine 强度 | donor/celltype cytokine strength 原图 | 强响应通常更容易恢复；弱响应与新 cell type 风险更大。 | 1.0 min |
+| R8 | 不同 cytokine 的可预测性 | cytokine 因素散点图 | Pearson 层多数超过 baseline，但 celltype Signed@100 仅 1%；样本量不是主要解释因素。 | 1.2 min |
+| R9 | 阶段总结与下一步 | 当前结论 / 主要不足 / 未来计划三栏 | ST+SE 当前整体最好；同时明确数据、口径、资源和验证缺口，并给出剂量、时间、few-shot、Tahoe 与外部验证路线。 | 1.8 min |
 | P1 | 研发应用 | IBD anti-TNF 四步闭环 | 治疗前患者 + 干预 → 预测治疗后 → 患者级验证；同时评价药效、细胞选择性和安全。 | 1.3 min |
 
 ## 面向药企早研的统一表述
@@ -721,6 +880,7 @@ def write_outline():
 
 - Donor common-HVG：ST+SE PDS 0.79，Pearson delta 0.35，Signed recovery@100 0.155，Recovery@N_real 0.482。
 - Celltype common-HVG：ST+SE PDS 0.95，Pearson delta 0.41，但 Signed recovery@100 仅 0.053；简单 perturbation mean 在 DEG 层仍有竞争力。
+- Context 稳健性：ST+SE Pearson delta 在 donor 间为 0.285-0.386（范围约 0.10），在 celltype 间为 0.305-0.603（范围约 0.30）；celltype 四个 context 中 Perturbation mean 的 Signed@100 均高于 ST+SE。
 - Cytokine 层：ST+SE 的 Pearson delta 在 donor/celltype 分别对 73%/97% cytokine 超过较强 baseline；Signed@100 对应为 98%/1%。
 - 训练/测试细胞数与 Pearson 增益相关性弱；donor 中真实 DEG 数与 Pearson 增益 rho=0.44，而 celltype 中仅 0.02。
 - N_real 中位数：donor 658，celltype 497。因此 Top100 适合严格核心，Top500/N_real 适合广义恢复。
@@ -734,10 +894,12 @@ def main():
     prs.slide_width = Inches(W)
     prs.slide_height = Inches(H)
 
+    plot_heldout_context_comparison()
     slide_comparison_setup(prs)
     slide_common_overview(prs)
     slide_donor(prs)
     slide_celltype(prs)
+    slide_context_comparison(prs)
     slide_de(prs)
     slide_heterogeneity(prs)
     slide_cytokine_predictability(prs)
@@ -745,14 +907,14 @@ def main():
     slide_rnd_application(prs)
 
     prs.core_properties.title = "AIVC Parse-PBMC results and plan - Ziyao section"
-    prs.core_properties.subject = "Parse-PBMC results and plan; 9-slide insert for the final project deck"
+    prs.core_properties.subject = "Parse-PBMC results and plan; 10-slide insert for the final project deck"
     prs.core_properties.author = "Ziyao"
     prs.save(PPTX_OUT)
     write_outline()
 
     check = Presentation(PPTX_OUT)
-    if len(check.slides) != 9:
-        raise RuntimeError(f"Expected 9 slides, got {len(check.slides)}")
+    if len(check.slides) != 10:
+        raise RuntimeError(f"Expected 10 slides, got {len(check.slides)}")
     print(PPTX_OUT)
     print(OUTLINE_OUT)
     print(f"slides={len(check.slides)} size={PPTX_OUT.stat().st_size}")

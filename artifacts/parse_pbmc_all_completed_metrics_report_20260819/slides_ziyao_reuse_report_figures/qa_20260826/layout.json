@@ -1,0 +1,351 @@
+{
+  "input": "/data/zyfeng/State/results/summary/parse_pbmc_all_completed_metrics_report_20260819/slides_ziyao_reuse_report_figures/aivc_ziyao_parse_pbmc_results_plan_reuse_figures_20260826.pptx",
+  "style_preset": "executive-clinical",
+  "renderer_detected": "python-pptx",
+  "summary": {
+    "slide_count": 10,
+    "violation_count": 22,
+    "error_count": 12,
+    "warning_count": 10,
+    "density_score_by_slide": [
+      {
+        "slide_index": 0,
+        "density_score": 1.0
+      },
+      {
+        "slide_index": 1,
+        "density_score": 0.6425
+      },
+      {
+        "slide_index": 2,
+        "density_score": 0.8661
+      },
+      {
+        "slide_index": 3,
+        "density_score": 0.8661
+      },
+      {
+        "slide_index": 4,
+        "density_score": 0.8377
+      },
+      {
+        "slide_index": 5,
+        "density_score": 0.6844
+      },
+      {
+        "slide_index": 6,
+        "density_score": 0.7471
+      },
+      {
+        "slide_index": 7,
+        "density_score": 0.8588
+      },
+      {
+        "slide_index": 8,
+        "density_score": 1.0
+      },
+      {
+        "slide_index": 9,
+        "density_score": 0.8503
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slide_index": 0,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "margin_left",
+          "shape_ids": [
+            "shape-4"
+          ],
+          "severity": "error",
+          "delta_inches": 0.08,
+          "suggested_fix": "Shift shape right to respect left margin token."
+        },
+        {
+          "type": "gutter_too_small",
+          "shape_ids": [
+            "shape-4",
+            "shape-29"
+          ],
+          "severity": "error",
+          "delta_inches": 0.1,
+          "suggested_fix": "Increase horizontal spacing to meet gutter token."
+        },
+        {
+          "type": "gutter_inconsistent",
+          "shape_ids": [
+            "shape-9",
+            "shape-15",
+            "shape-34",
+            "shape-40"
+          ],
+          "severity": "warning",
+          "delta_inches": 1.37,
+          "suggested_fix": "Distribute cards evenly for consistent rhythm."
+        },
+        {
+          "type": "top_misalignment",
+          "shape_ids": [
+            "shape-19",
+            "shape-22",
+            "shape-25",
+            "shape-50"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.1,
+          "suggested_fix": "Align top edges for cards in the same visual row."
+        },
+        {
+          "type": "gutter_inconsistent",
+          "shape_ids": [
+            "shape-19",
+            "shape-22",
+            "shape-25",
+            "shape-50"
+          ],
+          "severity": "warning",
+          "delta_inches": 3.77,
+          "suggested_fix": "Distribute cards evenly for consistent rhythm."
+        },
+        {
+          "type": "column_misalignment",
+          "shape_ids": [
+            "shape-40",
+            "shape-50"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.08,
+          "suggested_fix": "Align left edges across repeated card columns."
+        },
+        {
+          "type": "rail_card_misalignment",
+          "shape_ids": [
+            "shape-3",
+            "shape-4"
+          ],
+          "severity": "error",
+          "delta_inches": 6.18,
+          "suggested_fix": "Match rail x/width to corresponding card geometry."
+        }
+      ],
+      "density_score": 1.0,
+      "empty_ratio": 0.0
+    },
+    {
+      "slide_index": 1,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "rail_orphan",
+          "shape_ids": [
+            "shape-3"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.025,
+          "suggested_fix": "Attach accent rail to a card below or remove orphan rail."
+        }
+      ],
+      "density_score": 0.6425,
+      "empty_ratio": 0.3575
+    },
+    {
+      "slide_index": 2,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "rail_card_misalignment",
+          "shape_ids": [
+            "shape-3",
+            "shape-5"
+          ],
+          "severity": "error",
+          "delta_inches": 9.35,
+          "suggested_fix": "Match rail x/width to corresponding card geometry."
+        }
+      ],
+      "density_score": 0.8661,
+      "empty_ratio": 0.1339
+    },
+    {
+      "slide_index": 3,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "rail_card_misalignment",
+          "shape_ids": [
+            "shape-3",
+            "shape-5"
+          ],
+          "severity": "error",
+          "delta_inches": 9.35,
+          "suggested_fix": "Match rail x/width to corresponding card geometry."
+        }
+      ],
+      "density_score": 0.8661,
+      "empty_ratio": 0.1339
+    },
+    {
+      "slide_index": 4,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "rail_orphan",
+          "shape_ids": [
+            "shape-3"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.025,
+          "suggested_fix": "Attach accent rail to a card below or remove orphan rail."
+        },
+        {
+          "type": "density_too_high",
+          "shape_ids": [],
+          "severity": "warning",
+          "delta_inches": 0.0205,
+          "suggested_fix": "Reduce number/size of blocks or split content across slides.",
+          "slide_type": "content",
+          "visual_density_score": 0.8377
+        }
+      ],
+      "density_score": 0.8377,
+      "empty_ratio": 0.1623
+    },
+    {
+      "slide_index": 5,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "rail_orphan",
+          "shape_ids": [
+            "shape-3"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.025,
+          "suggested_fix": "Attach accent rail to a card below or remove orphan rail."
+        }
+      ],
+      "density_score": 0.6844,
+      "empty_ratio": 0.3156
+    },
+    {
+      "slide_index": 6,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "rail_orphan",
+          "shape_ids": [
+            "shape-3"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.025,
+          "suggested_fix": "Attach accent rail to a card below or remove orphan rail."
+        }
+      ],
+      "density_score": 0.7471,
+      "empty_ratio": 0.2529
+    },
+    {
+      "slide_index": 7,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "rail_card_misalignment",
+          "shape_ids": [
+            "shape-3",
+            "shape-5"
+          ],
+          "severity": "error",
+          "delta_inches": 9.48,
+          "suggested_fix": "Match rail x/width to corresponding card geometry."
+        }
+      ],
+      "density_score": 0.8588,
+      "empty_ratio": 0.1412
+    },
+    {
+      "slide_index": 8,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "margin_left",
+          "shape_ids": [
+            "shape-4"
+          ],
+          "severity": "error",
+          "delta_inches": 0.08,
+          "suggested_fix": "Shift shape right to respect left margin token."
+        },
+        {
+          "type": "margin_right",
+          "shape_ids": [
+            "shape-44"
+          ],
+          "severity": "error",
+          "delta_inches": 0.077,
+          "suggested_fix": "Reduce width or shift left to respect right margin token."
+        },
+        {
+          "type": "rail_card_misalignment",
+          "shape_ids": [
+            "shape-3",
+            "shape-4"
+          ],
+          "severity": "error",
+          "delta_inches": 8.37,
+          "suggested_fix": "Match rail x/width to corresponding card geometry."
+        }
+      ],
+      "density_score": 1.0,
+      "empty_ratio": 0.0
+    },
+    {
+      "slide_index": 9,
+      "slide_type": "content",
+      "violations": [
+        {
+          "type": "margin_left",
+          "shape_ids": [
+            "shape-4"
+          ],
+          "severity": "error",
+          "delta_inches": 0.08,
+          "suggested_fix": "Shift shape right to respect left margin token."
+        },
+        {
+          "type": "margin_right",
+          "shape_ids": [
+            "shape-22"
+          ],
+          "severity": "error",
+          "delta_inches": 0.107,
+          "suggested_fix": "Reduce width or shift left to respect right margin token."
+        },
+        {
+          "type": "column_misalignment",
+          "shape_ids": [
+            "shape-4",
+            "shape-27"
+          ],
+          "severity": "warning",
+          "delta_inches": 0.1,
+          "suggested_fix": "Align left edges across repeated card columns."
+        },
+        {
+          "type": "rail_card_misalignment",
+          "shape_ids": [
+            "shape-3",
+            "shape-4"
+          ],
+          "severity": "error",
+          "delta_inches": 9.68,
+          "suggested_fix": "Match rail x/width to corresponding card geometry."
+        }
+      ],
+      "density_score": 0.8503,
+      "empty_ratio": 0.1497
+    }
+  ]
+}
