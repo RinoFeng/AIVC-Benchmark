@@ -1,0 +1,15 @@
+cell_type,three_branch_top10_count,shared_cytokines
+B Intermediate/Memory,0,无
+B Naive,0,无
+CD14 Mono,0,无
+CD16 Mono,2,HGF; IL-5
+CD4 Memory,0,无
+CD4 Naive,0,无
+CD8 Naive,0,无
+MAIT,0,无
+NK,0,无
+NK CD56bright,0,无
+Plasmablast,0,无
+Treg,1,M-CSF
+cDC,0,无
+pDC,0,无

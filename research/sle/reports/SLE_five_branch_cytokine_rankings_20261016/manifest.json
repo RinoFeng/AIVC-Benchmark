@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "path": "/data/zyfeng/State/results/sle_external_validation_20260831/sle_three_branch_20261013/flare_comparison/C3_Flare_celltype_rankings.csv",
+      "sha256": "ee39af2f7e97508a14ee02953c37e8377a26c091d3182602f263eec69513b7b4"
+    },
+    {
+      "path": "/data/zyfeng/State/results/sle_external_validation_20260831/sle_three_branch_20261013/flare_comparison/unadapted_C3_donor_type.csv",
+      "sha256": "2caec5f19e5cf8429aea8af5117a5c172a6b4f53d7ad6a3cf8d6172311b637c2"
+    },
+    {
+      "path": "/data/zyfeng/State/results/sle_external_validation_20260831/sle_three_branch_20261013/flare_comparison/mapping_C3_donor_type.csv",
+      "sha256": "2c9a371e3c227923ae72eaabe5fed704b4480e49814d777ea76cb3880fda86e7"
+    },
+    {
+      "path": "/data/zyfeng/State/results/sle_external_validation_20260831/sle_three_branch_20261013/flare_comparison/joint_C3_donor_type.csv",
+      "sha256": "69917f5e917fd99fe50a0703365e7f54186a442ffdcabd00ef9f77e07fe641d1"
+    },
+    {
+      "path": "/data/zyfeng/State/results/sle_external_validation_20260831/se_adapter_retrain_20261015/unadapted/state/sle_c3/rankings.csv",
+      "sha256": "6bc6ae513a64422adeb160be7018d0a5df622be2784b203b280046a18386a7ba"
+    },
+    {
+      "path": "/data/zyfeng/State/results/sle_external_validation_20260831/se_adapter_retrain_20261015/unadapted/state/sle_c3/donor_type_scores.csv",
+      "sha256": "f3e9f1fc9cc4f0babb55cc846ca2ecfb225f33d46eabd18da13f3860828e734c"
+    },
+    {
+      "path": "/data/zyfeng/State/results/sle_external_validation_20260831/se_adapter_retrain_20261015/diagonal/state/sle_c3/rankings.csv",
+      "sha256": "e0671fb79e897b5f4c39e261548420636708f1678859ca00ef68cf9029d8295a"
+    },
+    {
+      "path": "/data/zyfeng/State/results/sle_external_validation_20260831/se_adapter_retrain_20261015/diagonal/state/sle_c3/donor_type_scores.csv",
+      "sha256": "15e0a9735ea74d8c17cb4867b5ff6626c5d81dfedef3293d98e405689afa6d90"
+    }
+  ],
+  "n_rows": 6300,
+  "identical_donor_type_cytokine_keys": true,
+  "scientific_gate_pass": false
+}

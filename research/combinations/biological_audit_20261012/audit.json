@@ -1,0 +1,531 @@
+{
+  "updated": "2026-10-12T13:46:52.128348",
+  "results": {
+    "DrugComb": {
+      "rows": 1432351,
+      "arms_rows": {
+        "2": 739964,
+        "1": 692387
+      },
+      "self_pair_rows": 407,
+      "distinct_two_drug_rows": 739557,
+      "combo_pair_cell_keys": 634943,
+      "combo_pairs": 73108,
+      "combo_cell_lines": 288,
+      "combo_drug_names": 4268,
+      "study_counts": [
+        {
+          "study_name": "ALMANAC",
+          "rows": 311604,
+          "cell_lines": 60,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 311487.0
+        },
+        {
+          "study_name": "ASTRAZENECA",
+          "rows": 19475,
+          "cell_lines": 146,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 19454.0
+        },
+        {
+          "study_name": "BEATAML",
+          "rows": 58347,
+          "cell_lines": 528,
+          "single_rows": 58347.0,
+          "distinct_two_drug_rows": 0.0
+        },
+        {
+          "study_name": "BOBROWSKI",
+          "rows": 262,
+          "cell_lines": 1,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 262.0
+        },
+        {
+          "study_name": "CCLE",
+          "rows": 11666,
+          "cell_lines": 503,
+          "single_rows": 11666.0,
+          "distinct_two_drug_rows": 0.0
+        },
+        {
+          "study_name": "CLOUD",
+          "rows": 40160,
+          "cell_lines": 1,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 40159.0
+        },
+        {
+          "study_name": "CTRPV2",
+          "rows": 378463,
+          "cell_lines": 850,
+          "single_rows": 378463.0,
+          "distinct_two_drug_rows": 0.0
+        },
+        {
+          "study_name": "DYALL",
+          "rows": 428,
+          "cell_lines": 2,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 402.0
+        },
+        {
+          "study_name": "FALLAHI-SICHANI",
+          "rows": 111,
+          "cell_lines": 5,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 111.0
+        },
+        {
+          "study_name": "FIMM",
+          "rows": 2561,
+          "cell_lines": 50,
+          "single_rows": 2561.0,
+          "distinct_two_drug_rows": 0.0
+        },
+        {
+          "study_name": "FLOBAK",
+          "rows": 9984,
+          "cell_lines": 8,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 9984.0
+        },
+        {
+          "study_name": "FORCINA",
+          "rows": 1818,
+          "cell_lines": 1,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 1817.0
+        },
+        {
+          "study_name": "FRIEDMAN",
+          "rows": 198722,
+          "cell_lines": 36,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 198722.0
+        },
+        {
+          "study_name": "FRIEDMAN2",
+          "rows": 28122,
+          "cell_lines": 10,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 28122.0
+        },
+        {
+          "study_name": "GCSI",
+          "rows": 6455,
+          "cell_lines": 409,
+          "single_rows": 6455.0,
+          "distinct_two_drug_rows": 0.0
+        },
+        {
+          "study_name": "GDSC1",
+          "rows": 225457,
+          "cell_lines": 1074,
+          "single_rows": 225457.0,
+          "distinct_two_drug_rows": 0.0
+        },
+        {
+          "study_name": "GRAY",
+          "rows": 9387,
+          "cell_lines": 70,
+          "single_rows": 9387.0,
+          "distinct_two_drug_rows": 0.0
+        },
+        {
+          "study_name": "MATHEWS",
+          "rows": 1119,
+          "cell_lines": 1,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 1106.0
+        },
+        {
+          "study_name": "MILLER",
+          "rows": 82,
+          "cell_lines": 1,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 82.0
+        },
+        {
+          "study_name": "MOTT",
+          "rows": 16445,
+          "cell_lines": 3,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 16349.0
+        },
+        {
+          "study_name": "NCATS_2D_3D",
+          "rows": 69,
+          "cell_lines": 2,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 69.0
+        },
+        {
+          "study_name": "NCATS_ATL",
+          "rows": 30,
+          "cell_lines": 1,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 30.0
+        },
+        {
+          "study_name": "NCATS_DIPG",
+          "rows": 8778,
+          "cell_lines": 2,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 8755.0
+        },
+        {
+          "study_name": "NCATS_ES(FAKI/AURKI)",
+          "rows": 1875,
+          "cell_lines": 1,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 1875.0
+        },
+        {
+          "study_name": "NCATS_ES(NAMPT+PARP)",
+          "rows": 4625,
+          "cell_lines": 4,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 4597.0
+        },
+        {
+          "study_name": "NCATS_HL",
+          "rows": 2602,
+          "cell_lines": 4,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 2590.0
+        },
+        {
+          "study_name": "NCATS_MDR_CS",
+          "rows": 68,
+          "cell_lines": 2,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 68.0
+        },
+        {
+          "study_name": "NCATS_SARS-COV-2DPI",
+          "rows": 205,
+          "cell_lines": 1,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 205.0
+        },
+        {
+          "study_name": "ONEIL",
+          "rows": 92208,
+          "cell_lines": 39,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 92208.0
+        },
+        {
+          "study_name": "PHELAN",
+          "rows": 62,
+          "cell_lines": 1,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 58.0
+        },
+        {
+          "study_name": "SCHMIDT",
+          "rows": 95,
+          "cell_lines": 5,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 95.0
+        },
+        {
+          "study_name": "UHNBREAST",
+          "rows": 51,
+          "cell_lines": 15,
+          "single_rows": 51.0,
+          "distinct_two_drug_rows": 0.0
+        },
+        {
+          "study_name": "WILSON",
+          "rows": 745,
+          "cell_lines": 2,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 710.0
+        },
+        {
+          "study_name": "YOHE",
+          "rows": 270,
+          "cell_lines": 3,
+          "single_rows": 0.0,
+          "distinct_two_drug_rows": 240.0
+        }
+      ],
+      "keys_in_multiple_studies": 4187,
+      "shared_ONeil_keys": 6732,
+      "ONeil_keys": 22737,
+      "shared_DrugCombDB_keys": 237092,
+      "DrugCombDB_keys": 405749,
+      "duplicate_block_ids": 0,
+      "contains_dose_coordinates": false,
+      "contains_exposure_time": false
+    },
+    "Compressed": [
+      {
+        "name": "GSM6858447_KO_conventional",
+        "shape": [
+          86956,
+          16952
+        ],
+        "measurement_unit": "cell barcode",
+        "channels": {
+          "Normal_19": 7936,
+          "Normal_18": 7482,
+          "Normal_1": 5112,
+          "Normal_7": 4906,
+          "Normal_14": 4693,
+          "Normal_3": 4624,
+          "Normal_2": 4467,
+          "Normal_8": 4438,
+          "Normal_10": 4378,
+          "Normal_16": 4363,
+          "Normal_4": 4347,
+          "Normal_5": 4236,
+          "Normal_9": 4210,
+          "Normal_13": 4137,
+          "Normal_12": 3988,
+          "Normal_6": 3898,
+          "Normal_11": 3813,
+          "Normal_17": 3584,
+          "Normal_15": 2344
+        },
+        "biological_replicates": null,
+        "active_gene_count": {
+          "0": 8471,
+          "1": 71604,
+          "2": 6210,
+          "3": 579,
+          "4": 72,
+          "5": 8,
+          "6": 5,
+          "7": 4,
+          "11": 2,
+          "13": 1
+        },
+        "NT_only": 4932,
+        "safe_only": 3490,
+        "exact_pure_pair_conditions": 5637,
+        "exact_pair_ge20": 0,
+        "exact_pair_ge5": 0,
+        "pure_single_conditions": 598,
+        "design_rows": 600,
+        "design_nonbinary_values": 77,
+        "design_vs_label_active_count_mismatches": 0,
+        "genes": 16952,
+        "sample_X_noninteger_fraction": 1.0,
+        "sample_X_min": 0.31549199676234857,
+        "qc_median": {
+          "Total_RNA_count": 8037.0,
+          "Percent_mitochondrial_reads": 5.868218838259529,
+          "Total_unique_genes": 2520.0
+        }
+      },
+      {
+        "name": "GSM6858448_KO_cell_pooled",
+        "shape": [
+          32700,
+          14387
+        ],
+        "measurement_unit": "mixed-cell droplet",
+        "channels": {
+          "Overload_1": 32700
+        },
+        "biological_replicates": null,
+        "active_gene_count": {
+          "0": 1864,
+          "1": 15915,
+          "2": 9489,
+          "3": 3622,
+          "4": 1182,
+          "5": 391,
+          "6": 124,
+          "7": 58,
+          "8": 23,
+          "9": 10,
+          "10": 4,
+          "11": 3,
+          "12": 3,
+          "13": 3,
+          "14": 2,
+          "15": 2,
+          "16": 1,
+          "17": 2,
+          "20": 1,
+          "22": 1
+        },
+        "NT_only": 1049,
+        "safe_only": 750,
+        "exact_pure_pair_conditions": 7970,
+        "exact_pair_ge20": 0,
+        "exact_pair_ge5": 0,
+        "pure_single_conditions": 598,
+        "design_rows": 600,
+        "design_nonbinary_values": 326,
+        "design_vs_label_active_count_mismatches": 0,
+        "genes": 14387,
+        "sample_X_noninteger_fraction": 0.999999,
+        "sample_X_min": 0.41999103388575265,
+        "qc_median": {
+          "Total_RNA_count": 6497.0,
+          "Percent_mitochondrial_reads": 5.324326446754592,
+          "Total_unique_genes": 2269.0
+        }
+      },
+      {
+        "name": "GSM6858449_KD_conventional",
+        "shape": [
+          66283,
+          18017
+        ],
+        "measurement_unit": "cell barcode",
+        "channels": {
+          "Low_MOI_19": 6926,
+          "Low_MOI_18": 5663,
+          "Low_MOI_16": 5408,
+          "Low_MOI_17": 5224,
+          "Low_MOI_15": 4733,
+          "Low_MOI_2": 3420,
+          "Low_MOI_1": 3363,
+          "Low_MOI_14": 2819,
+          "Low_MOI_3": 2790,
+          "Low_MOI_9": 2770,
+          "Low_MOI_7": 2764,
+          "Low_MOI_6": 2657,
+          "Low_MOI_8": 2651,
+          "Low_MOI_10": 2635,
+          "Low_MOI_5": 2620,
+          "Low_MOI_4": 2577,
+          "Low_MOI_13": 2479,
+          "Low_MOI_11": 2413,
+          "Low_MOI_12": 2371
+        },
+        "biological_replicates": {
+          "Run_1": 38329,
+          "Run_2": 27954
+        },
+        "active_gene_count": {
+          "0": 5027,
+          "1": 55681,
+          "2": 4481,
+          "3": 686,
+          "4": 233,
+          "5": 109,
+          "6": 34,
+          "7": 17,
+          "8": 5,
+          "9": 5,
+          "10": 4,
+          "11": 1
+        },
+        "NT_only": 2645,
+        "safe_only": 2354,
+        "exact_pure_pair_conditions": 3384,
+        "exact_pair_ge20": 0,
+        "exact_pair_ge5": 34,
+        "pure_single_conditions": 598,
+        "design_rows": 600,
+        "design_nonbinary_values": 67,
+        "design_vs_label_active_count_mismatches": 0,
+        "genes": 18017,
+        "sample_X_noninteger_fraction": 1.0,
+        "sample_X_min": 0.20654327930009972,
+        "qc_median": {
+          "Total_RNA_count": 12412.0,
+          "Percent_mitochondrial_reads": 6.611480820213169,
+          "Total_unique_genes": 3460.0
+        }
+      },
+      {
+        "name": "GSM6858450_KD_guide_pooled",
+        "shape": [
+          24192,
+          15668
+        ],
+        "measurement_unit": "cell barcode",
+        "channels": {
+          "High_MOI_2": 8461,
+          "High_MOI_1": 6878,
+          "High_MOI_3": 3056,
+          "High_MOI_5": 3000,
+          "High_MOI_4": 2797
+        },
+        "biological_replicates": {
+          "Run_1": 14196,
+          "Run_2": 9996
+        },
+        "active_gene_count": {
+          "0": 881,
+          "1": 9955,
+          "2": 5801,
+          "3": 3198,
+          "4": 1796,
+          "5": 1045,
+          "6": 599,
+          "7": 343,
+          "8": 194,
+          "9": 132,
+          "10": 85,
+          "11": 56,
+          "12": 39,
+          "13": 24,
+          "14": 6,
+          "15": 17,
+          "16": 9,
+          "17": 2,
+          "18": 5,
+          "19": 2,
+          "20": 2,
+          "34": 1
+        },
+        "NT_only": 476,
+        "safe_only": 385,
+        "exact_pure_pair_conditions": 4732,
+        "exact_pair_ge20": 0,
+        "exact_pair_ge5": 1,
+        "pure_single_conditions": 598,
+        "design_rows": 600,
+        "design_nonbinary_values": 398,
+        "design_vs_label_active_count_mismatches": 0,
+        "genes": 15668,
+        "sample_X_noninteger_fraction": 1.0,
+        "sample_X_min": 0.1476144778851555,
+        "qc_median": {
+          "Total_RNA_count": 14161.0,
+          "Percent_mitochondrial_reads": 6.539558660081962,
+          "Total_unique_genes": 3602.0
+        }
+      }
+    ],
+    "TripleDrug": {
+      "positive_three_drug_rows": 1044,
+      "all_eight_dose_rows": 0,
+      "all_eight_valid_viability_rows": 0,
+      "unique_three_drug_contexts": 37
+    },
+    "Wessels": {
+      "pairs": 158,
+      "pairs_at_least_two_arrays": 141,
+      "pairs_two_arrays_each_ge20": 115,
+      "Guide_Class_QC": {
+        "nCount_RNA": {
+          "Dual": 8746.0,
+          "NT": 10174.0,
+          "Single": 8931.0
+        },
+        "nFeature_RNA": {
+          "Dual": 2741.0,
+          "NT": 3022.0,
+          "Single": 2792.5
+        },
+        "percent.mt": {
+          "Dual": 8.55306526038233,
+          "NT": 8.134643293547605,
+          "Single": 8.534020226266154
+        }
+      }
+    }
+  },
+  "errors": {}
+}

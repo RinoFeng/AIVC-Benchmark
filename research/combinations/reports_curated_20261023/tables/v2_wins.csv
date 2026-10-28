@@ -1,0 +1,9 @@
+dataset,model,task,budget,n_groups,gain_vs_additive_wins,gain_vs_additive_eligible,gain_vs_IFNb_only_wins,gain_vs_IFNb_only_eligible,gain_vs_zero_interaction_wins,gain_vs_zero_interaction_eligible
+ComboSciPlex,CODEX,LOCO,selected,7,4,7,0,0,3,7
+ComboSciPlex,CODEX,singles,selected,7,0,7,0,0,0,7
+PBMC,CODEX,LOCO,selected,63,55,63,10,63,21,63
+PBMC,CODEX,singles,selected,63,33,63,4,63,9,63
+PBMC,CellFlow,LOCO,budget100k,63,47,63,20,63,33,63
+PBMC,CellFlow,LOCO,selected500k,63,50,63,22,63,34,63
+PBMC,CellFlow,singles,budget100k,63,43,63,9,63,24,63
+PBMC,CellFlow,singles,selected500k,63,43,63,17,63,22,63

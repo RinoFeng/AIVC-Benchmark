@@ -1,0 +1,46 @@
+{
+  "GSE171170": {
+    "samples": 18,
+    "sample_table": "GSE171170_sample_design.csv"
+  },
+  "GSE24767": {
+    "samples": 22,
+    "sample_table": "GSE24767_sample_design.csv"
+  },
+  "ThreeDrug_permissive": {
+    "three_drug_rows": 1044,
+    "all_eight_rows": 0,
+    "present_arm_histogram": {
+      "4": 1026,
+      "3": 18
+    },
+    "warning": "Cross-nominal-label sharing is only an upper bound; same replicate number does not establish same assay plate."
+  },
+  "ComboSciPlex_OOD": {
+    "Dacinostat+Danusertib": {
+      "ood": 1939,
+      "test": 0,
+      "train": 0
+    },
+    "Givinostat+Cediranib": {
+      "ood": 2783,
+      "test": 0,
+      "train": 0
+    },
+    "Panobinostat+Alvespimycin": {
+      "ood": 996,
+      "test": 0,
+      "train": 0
+    },
+    "Panobinostat+SRT2104": {
+      "ood": 1971,
+      "test": 0,
+      "train": 0
+    },
+    "SRT2104+Alvespimycin": {
+      "ood": 520,
+      "test": 0,
+      "train": 0
+    }
+  }
+}

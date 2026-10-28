@@ -1,0 +1,1045 @@
+triplet,cell_line,replicate,dose,all_eight_doses,all_eight_valid_viability
+Vemurafenib + Trametinib + (+)-JQ1,A-375,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,A-375,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,COLO 858,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + (+)-JQ1,WM-115,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,A-375,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,COLO 858,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Belinostat,WM-115,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,A-375,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,COLO 858,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MMAC-SF,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,MZ7-mel,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Dasatinib,WM-115,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,A-375,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,COLO 858,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MMAC-SF,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,MZ7-mel,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Defactinib,WM-115,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,A-375,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,COLO 858,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET,WM-115,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,A-375,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,COLO 858,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + I-BET151,WM-115,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,A-375,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,COLO 858,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MMAC-SF,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,MZ7-mel,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + JNK-IN-8,WM-115,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,A-375,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,COLO 858,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MMAC-SF,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,MZ7-mel,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + PF562271,WM-115,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,A-375,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,COLO 858,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MMAC-SF,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,MZ7-mel,3,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,1,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,2,"(3.16, 0.316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(0.1, 0.01, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(0.1, 0.01, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(0.1, 0.01, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(0.316, 0.0316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(0.316, 0.0316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(0.316, 0.0316, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(1.0, 0.1, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(1.0, 0.1, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(1.0, 0.1, 3.16)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(3.16, 0.316, 0.316)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(3.16, 0.316, 1.0)",False,False
+Vemurafenib + Trametinib + Saracatinib,WM-115,3,"(3.16, 0.316, 3.16)",False,False

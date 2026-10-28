@@ -1,0 +1,9 @@
+数据集,模型,任务,主分析组数,precision有效组数,recall有效组数,三次均无预测DEG组数
+Norman,PerturbNet,combination_holdout,843,537,772,84
+Norman,PerturbNet,single_to_combination,843,414,772,115
+Norman,SAMS_VAE,combination_holdout,843,574,772,121
+Norman,SAMS_VAE,single_to_combination,843,607,772,96
+ComboSciPlex,CODEX,combination_holdout,7,7,7,0
+ComboSciPlex,CODEX,single_to_combination,7,7,7,0
+ComboSciPlex,scBalFlow,combination_holdout,7,6,7,1
+ComboSciPlex,scBalFlow,single_to_combination,7,5,7,2

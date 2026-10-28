@@ -1,0 +1,36 @@
+{
+  "singles": {
+    "test_pairs": [
+      "IFNb+IL-6",
+      "IFNb+TNFa",
+      "IFNb+IFNg"
+    ],
+    "train_cells": 61575,
+    "validation_cells": 11129,
+    "test_cells": 30552
+  },
+  "IFNb+IL-6": {
+    "test_pairs": [
+      "IFNb+IL-6"
+    ],
+    "train_cells": 78406,
+    "validation_cells": 14253,
+    "test_cells": 10597
+  },
+  "IFNb+TNFa": {
+    "test_pairs": [
+      "IFNb+TNFa"
+    ],
+    "train_cells": 79209,
+    "validation_cells": 14324,
+    "test_cells": 9723
+  },
+  "IFNb+IFNg": {
+    "test_pairs": [
+      "IFNb+IFNg"
+    ],
+    "train_cells": 78878,
+    "validation_cells": 14146,
+    "test_cells": 10232
+  }
+}

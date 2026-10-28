@@ -1,0 +1,14 @@
+dataset,priority,biology,measurement,allowed_use,limitation,next_step
+PBMC,P0,原代PBMC,cytokine/scRNA,直接组合验证,3 donor；3共享IFNb组合；分层63/126四臂>=20,多seed与第二模型；保留单因子基线
+Norman,P0,K562,CRISPRa/scRNA,组合留出训练测试,131完整四臂；交互跨批次稳定性偏低,冻结seen/unseen与批次敏感性
+ComboSciPlex,P1,A549,小分子/scRNA,条件表达预测；7组合交互,仅6单药；25双药中7完整,剂量时间合同；不得填补缺单药为零
+Wessels,P1,THP1,Cas13/scRNA+ADT,整理后组合训练,142/158全局四臂>=20；lane覆盖低,MTX数值QC；guide效率；lane合同
+GSE171170,P1,角质形成细胞,cytokine/bulk RNA,机制辅助,18培养孔；2组合；非独立donor证明,bulk处理；重复定义；通路验证
+GSE24767,P1,角质形成细胞,cytokine/microarray,剂量机制辅助,22样本；3个完整culture ID,探针映射；lumi标准化；batch核对
+GSE221321,P2,分化THP1+LPS,CRISPR KO/KD/压缩scRNA,单扰动或模块专用任务,严格双靶四臂>=20为0；cell-pooling非同细胞组合,多guide模型；不得直接并入普通组合榜
+ONeil,P2,肿瘤细胞系,小分子/功能评分,功能协同独立任务,跨库来源重复,结构去重；重复同折；输入信息披露
+NCI_ALMANAC,P2,NCI60,小分子/生长评分,功能协同独立任务,当前仅评分包；版本差异,剂量数据与source去重
+DrugCombDB,P2,多细胞系,小分子/响应与评分,功能协同独立任务,含ONeil和ALMANAC,原study分组；标准药物结构去重
+DrugComb_v1.5,P2,多细胞系,小分子/汇总评分,功能协同独立任务,大量单药行；无实际剂量时间坐标,筛双药；study分组；追溯原曲线
+MARSY,P2,多细胞系,作者整理特征/评分,作者方法复现,非新实验；单药响应特征,标注输入可用性；不能作独立外部集
+ThreeDrug,暂缓,5细胞系,三药/存活凋亡,终点探索；不做严格三阶交互,1044三药正剂量记录无完整八臂,补匹配剂量八臂与plate信息

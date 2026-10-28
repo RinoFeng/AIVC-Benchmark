@@ -1,0 +1,11 @@
+branch_a,branch_b,spearman,top10_overlap
+SE unadapted,SE diagonal,0.8297320656871219,6.0
+scANVI joint,SE diagonal,0.38359468247108697,3.0
+scANVI joint,SE unadapted,0.3736922253776186,3.0
+scANVI mapping,SE diagonal,-0.037313248549203606,0.0
+scANVI mapping,SE unadapted,-0.10514055233156355,0.0
+scANVI mapping,scANVI joint,0.1131580030456435,1.0
+scANVI unadapted,SE diagonal,0.32769477713297934,2.5
+scANVI unadapted,SE unadapted,0.23632547228052847,2.0
+scANVI unadapted,scANVI joint,0.20689797094291473,1.5
+scANVI unadapted,scANVI mapping,0.30585669012635297,2.0

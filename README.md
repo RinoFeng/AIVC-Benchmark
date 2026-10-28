@@ -5,6 +5,10 @@ Parse-PBMC 为主，系统比较 unseen donor 与 unseen cell type 两类零样�
 覆盖 State ST+HVG、State ST+SE、CellFlow、PerturbDiff、Stack 和两个 mean
 baseline。
 
+2026-10-28 更新：新增 **SLE 跨数据集迁移与疾病方向筛选**、**多扰动组合预测**两个研究模块。
+它们具有独立的数据合同和证据边界，不与下面的 Parse-PBMC 单因子排行榜混合。
+总入口：[新增研究导航与复现边界](docs/research_extensions_20261028.md)。
+
 本仓库不只是结果备份：它把**任务定义、模型实际运行参数、统一评估协议、执行脚本、
 结果表与阶段报告**组织为一套可审计的 benchmark 工作流。
 
@@ -32,6 +36,7 @@ workflows/     State、CellFlow、baseline、Stack 和扩展指标执行脚本
 artifacts/     精选结果表、图片、报告与演示文稿
 manifests/     文件来源、纳入范围、校验和及大文件排除记录
 tools/         仓库校验、清单刷新和维护脚本
+research/      SLE 迁移和组合扰动的版本化脚本、合同、报告、图表
 ```
 
 ## Start Here
@@ -83,9 +88,17 @@ Git 仓库包含可复现代码、配置和紧凑结果，但不包含：
 
 ## Status
 
-当前仓库是 2026 年 8 月阶段性快照。Parse-PBMC 两类零样本任务及主要模型结果已纳入；
-Tahoe、剂量/时间响应、few-shot、独立验证集和严格 equal-cell repeated DE 属于后续扩展。
-已知限制见 [known_limitations.md](docs/known_limitations.md)。
+原 Parse-PBMC 模块保留 2026 年 8 月快照，本次未重新同步其全部后续结果。
+新增模块截至 2026-10-28：
+
+- [SLE 迁移与筛选](research/sle/README.md)：adapter、scVI/scANVI reference/query、joint reference、
+  State 重训、Kang IFN-β 真响应验证、90 因子疾病方向排名及 UMAP。
+- [组合扰动测评](research/combinations/README.md)：PBMC、Norman、ComboSciPlex 两档任务，
+  强基线、组合交互、PBMC 泛化诊断和 O'Neil 功能评分基线。
+
+已完成实验不等于临床有效性已验证。SLE 方向排名是探索性结果；不同 latent 空间的 cosine
+不直接比较绝对大小；组合表达预测与药物功能协同不能合并总榜。
+历史限制见 [known_limitations.md](docs/known_limitations.md)，新增范围以各模块入口为准。
 
 ## Maintainer Sync
 
@@ -95,6 +108,14 @@ Tahoe、剂量/时间响应、few-shot、独立验证集和严格 equal-cell rep
 cd /data/zyfeng/aivc-benchmark-backup
 bash tools/sync_selected_artifacts.sh
 bash tools/build_inventory.sh
+```
+
+新增研究使用独立白名单，不运行上面的历史全量同步：
+
+```bash
+python tools/sync_research_extensions.py           # 仅预览范围与大小
+python tools/sync_research_extensions.py --apply   # 同步精选文件，不运行实验
+python tools/validate_research_extensions.py       # 检查链接、语法、哈希与敏感文件
 ```
 
 workflow 中保留的绝对路径用于来源审计；迁移到其他环境时需要改成相应数据根目录。

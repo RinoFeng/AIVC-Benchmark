@@ -1,0 +1,7 @@
+{
+  "model": "SAMS_VAE",
+  "fold": "pair_fold_1",
+  "engineering": false,
+  "contract_hash": "d128c4dc1c0e82a493b1e582f1dddeab851a982a3da36a8077ff819051081e3a",
+  "runner_sha256": "b27b5c877e24e4097a903d1dd27f3b9d23ec53203d34bcb31d57fb2a35f24de8"
+}

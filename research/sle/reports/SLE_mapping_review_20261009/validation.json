@@ -1,0 +1,10 @@
+{
+  "report": "/data/zyfeng/State/results/summary/sle_external_validation_20260831/SLE_mapping_review_20261009/SLE_mapping_and_State_testing_comprehensive_report_20261009_zh.md",
+  "html": "/data/zyfeng/State/results/summary/sle_external_validation_20260831/SLE_mapping_review_20261009/SLE_mapping_and_State_testing_comprehensive_report_20261009_zh.html",
+  "sections": 18,
+  "embedded_images": 27,
+  "source_reports": 29,
+  "local_links": "passed",
+  "image_integrity": "passed",
+  "copied_image_hashes": "passed"
+}

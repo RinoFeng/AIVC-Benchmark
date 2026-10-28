@@ -1,0 +1,5 @@
+dataset,task,new_model,comparator,n_pairs,rmse_improvement_new,lo,hi,winning_pairs
+Norman,combination_holdout,PerturbNet,SAMS_VAE,117,-0.003893786436989204,-0.009355794619168065,0.0014262464881742288,55
+Norman,single_to_combination,PerturbNet,SAMS_VAE,117,-0.0031913016103647775,-0.00716261872285799,0.000919462905256292,55
+ComboSciPlex,combination_holdout,scBalFlow,CODEX,7,-0.15299555020672934,-0.22687231837106603,-0.0802901516801545,0
+ComboSciPlex,single_to_combination,scBalFlow,CODEX,7,0.1122893456901823,0.05938828081956932,0.16112178138324193,6

@@ -1,0 +1,38 @@
+Drug1,Drug2,Drug3,Cell Name,rows
+Vemurafenib,Trametinib,(+)-JQ1,A-375,30
+Vemurafenib,Trametinib,(+)-JQ1,COLO 858,30
+Vemurafenib,Trametinib,(+)-JQ1,WM-115,30
+Vemurafenib,Trametinib,Belinostat,A-375,30
+Vemurafenib,Trametinib,Belinostat,COLO 858,30
+Vemurafenib,Trametinib,Belinostat,WM-115,30
+Vemurafenib,Trametinib,Dasatinib,A-375,60
+Vemurafenib,Trametinib,Dasatinib,COLO 858,60
+Vemurafenib,Trametinib,Dasatinib,MMAC-SF,60
+Vemurafenib,Trametinib,Dasatinib,MZ7-mel,60
+Vemurafenib,Trametinib,Dasatinib,WM-115,60
+Vemurafenib,Trametinib,Defactinib,A-375,60
+Vemurafenib,Trametinib,Defactinib,COLO 858,60
+Vemurafenib,Trametinib,Defactinib,MMAC-SF,60
+Vemurafenib,Trametinib,Defactinib,MZ7-mel,60
+Vemurafenib,Trametinib,Defactinib,WM-115,60
+Vemurafenib,Trametinib,I-BET,A-375,30
+Vemurafenib,Trametinib,I-BET,COLO 858,30
+Vemurafenib,Trametinib,I-BET,WM-115,30
+Vemurafenib,Trametinib,I-BET151,A-375,30
+Vemurafenib,Trametinib,I-BET151,COLO 858,30
+Vemurafenib,Trametinib,I-BET151,WM-115,30
+Vemurafenib,Trametinib,JNK-IN-8,A-375,60
+Vemurafenib,Trametinib,JNK-IN-8,COLO 858,60
+Vemurafenib,Trametinib,JNK-IN-8,MMAC-SF,60
+Vemurafenib,Trametinib,JNK-IN-8,MZ7-mel,60
+Vemurafenib,Trametinib,JNK-IN-8,WM-115,60
+Vemurafenib,Trametinib,PF562271,A-375,60
+Vemurafenib,Trametinib,PF562271,COLO 858,60
+Vemurafenib,Trametinib,PF562271,MMAC-SF,60
+Vemurafenib,Trametinib,PF562271,MZ7-mel,60
+Vemurafenib,Trametinib,PF562271,WM-115,60
+Vemurafenib,Trametinib,Saracatinib,A-375,60
+Vemurafenib,Trametinib,Saracatinib,COLO 858,60
+Vemurafenib,Trametinib,Saracatinib,MMAC-SF,60
+Vemurafenib,Trametinib,Saracatinib,MZ7-mel,60
+Vemurafenib,Trametinib,Saracatinib,WM-115,60

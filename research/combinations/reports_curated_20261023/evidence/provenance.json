@@ -1,0 +1,272 @@
+{
+  "created": "2026-10-23T15:59:08.623698+08:00",
+  "sources": [
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/PBMC_baseline_comparison.png",
+      "copy": "figures/v2_PBMC_baseline_comparison.png",
+      "sha256": "682d23cb46bebcf1228170c25d500c11d9ecc4c37f2d842ce0f1401e0b46a673",
+      "bytes": 102763
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/PBMC_baseline_comparison.pdf",
+      "copy": "figures/v2_PBMC_baseline_comparison.pdf",
+      "sha256": "5dd34781a477039ee6aea7bfd239a17723d4f4e7809d97929d93f120d08a350f",
+      "bytes": 17929
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/ComboSciPlex_baseline_comparison.png",
+      "copy": "figures/v2_ComboSciPlex_baseline_comparison.png",
+      "sha256": "423dde40facf25b4a5c059605174eb120e1f849edaa8a9335433312bfffb0237",
+      "bytes": 68107
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/ComboSciPlex_baseline_comparison.pdf",
+      "copy": "figures/v2_ComboSciPlex_baseline_comparison.pdf",
+      "sha256": "c49c6eb962f79eacde37ddc62ee530b0c0647cdc8bcec088b5aa9a00ea2a2f3e",
+      "bytes": 16270
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/audit/pca_de_calibration/pca_de_calibration.png",
+      "copy": "figures/v2_pca_de_calibration.png",
+      "sha256": "7dbfdae84747e7ad2177f90f487e8ddd28de495943a4161dfcfe5f772c3450cc",
+      "bytes": 169843
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/audit/pca_de_calibration/pca_de_calibration.pdf",
+      "copy": "figures/v2_pca_de_calibration.pdf",
+      "sha256": "969f5fa0757afdae19df5b46b198dd95b5279bebb4131fb25aa9d5bc5c9dc7b1",
+      "bytes": 24798
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/mean_vs_sampled.png",
+      "copy": "figures/pbmc_mean_vs_sampled.png",
+      "sha256": "7c457688363ca2ebfbf922216fbd095f43c38e64b49d093559d3a45a3abc62c7",
+      "bytes": 122003
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/mean_vs_sampled.pdf",
+      "copy": "figures/pbmc_mean_vs_sampled.pdf",
+      "sha256": "7a286ab0fd232d8fd7489ea368756bf1cd46848dce0341256888c8442572469b",
+      "bytes": 17486
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/increment_context_heatmap.png",
+      "copy": "figures/pbmc_increment_context_heatmap.png",
+      "sha256": "5fc3b2256675a24451bf4f679b837654621184d1d71fa9e58305fe29dd37cf28",
+      "bytes": 338799
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/increment_context_heatmap.pdf",
+      "copy": "figures/pbmc_increment_context_heatmap.pdf",
+      "sha256": "afd18daef02d852e4ceb7fac150ccbb485b92a776dd3bb2c46fe343f3c190900",
+      "bytes": 37694
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/increment_baselines.png",
+      "copy": "figures/pbmc_increment_baselines.png",
+      "sha256": "6dd042f67f57d7882009e057fc96b41cdc96ac64bda4998b99e74699526b4237",
+      "bytes": 133190
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/increment_baselines.pdf",
+      "copy": "figures/pbmc_increment_baselines.pdf",
+      "sha256": "eccb871fcfd42c80a0403a6a2943d6b40697e952563b2d5abcf2484aa8805747",
+      "bytes": 18210
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/increment_gene_scatter.png",
+      "copy": "figures/pbmc_increment_gene_scatter.png",
+      "sha256": "2a24bd793980bf1be5271eb925b6c1cd177e4a3fb9397c1261f0a8eb97046bad",
+      "bytes": 500620
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/increment_gene_scatter.pdf",
+      "copy": "figures/pbmc_increment_gene_scatter.pdf",
+      "sha256": "2823c342635c026095ffcad98a83e020ef16925f570606458deffde2f2bb4180",
+      "bytes": 201457
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/controlled_label_heatmap.png",
+      "copy": "figures/pbmc_controlled_label_heatmap.png",
+      "sha256": "1b686706cf5cc28319e4965474c438403c92cecbe2701b3b3cf5e1df3ebd5fba",
+      "bytes": 137591
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/controlled_label_heatmap.pdf",
+      "copy": "figures/pbmc_controlled_label_heatmap.pdf",
+      "sha256": "8d69a4849f015974732f6b24fecb9d7937a8de7853e87e1a4baa44073ca4ab0a",
+      "bytes": 22003
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/macro.csv",
+      "copy": "tables/v2_macro.csv",
+      "sha256": "5a9b7ccd43a86504c72b3314a0b5fe5b5520cae5292aa267cfa03dbe7e3fb226",
+      "bytes": 2333
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/pair_macro.csv",
+      "copy": "tables/v2_pair_macro.csv",
+      "sha256": "fa6f8746610e0f2e027f7ba2d3f6f1eae0152723b119ec792ec3543e54e6b949",
+      "bytes": 8795
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/wins.csv",
+      "copy": "tables/v2_wins.csv",
+      "sha256": "ddabd61e3908c07e66d2033b3aaf40e75b79642c7fb89d2066855fd4180d67cc",
+      "bytes": 600
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/comparison_coverage.csv",
+      "copy": "tables/v2_comparison_coverage.csv",
+      "sha256": "0cb0cb7e6d77a9482fce0956111560f5b1c178bc6890eb89cfe039d392d04076",
+      "bytes": 341
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/all_groups.csv",
+      "copy": "tables/v2_all_groups.csv",
+      "sha256": "3823722dfbcca949e5df3a300cb2c4e4ebe1ced2946d82c05216aaada41bb3f1",
+      "bytes": 412308
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/cellflow_paired_budget_comparison.csv",
+      "copy": "tables/v2_cellflow_paired_budget_comparison.csv",
+      "sha256": "a7178a86f8ef467ca719f885504f13c662170bd7d334bc32a98d13a0d34b4596",
+      "bytes": 174927
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/status.csv",
+      "copy": "tables/v2_status.csv",
+      "sha256": "a176759a051c5f61045eed51e48b6775a85e25fed458a058a1f3a7784e3b0b5b",
+      "bytes": 3101
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/report/status.csv",
+      "copy": "tables/pbmc_followup_status.csv",
+      "sha256": "18d990aa1f19cae97b25ed1408fd8fa92c7419d1d33d3d64a2e11946d9fbea32",
+      "bytes": 8032
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/report/followup_seed_macro.csv",
+      "copy": "tables/pbmc_followup_seed_macro.csv",
+      "sha256": "de1c457f37a8a03a4e082d105eabe5f15add8b3fe909a521bd47f9daede445e3",
+      "bytes": 6547
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/report/followup_all_metrics.csv",
+      "copy": "tables/pbmc_followup_all_metrics.csv",
+      "sha256": "9a02fce61b08c5194d052ff069b3fe9b9de7f220f0930834d3e7e1097e58eb80",
+      "bytes": 2194102
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/increment_all_groups.csv",
+      "copy": "tables/pbmc_increment_all_groups.csv",
+      "sha256": "061832674a2a36271ea57105318fcc0c61d191ebbea5ef39169e90892ba5351b",
+      "bytes": 298305
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/increment_macro.csv",
+      "copy": "tables/pbmc_increment_macro.csv",
+      "sha256": "94d1aff69a6e5272d913486f3b85c4c3025525bf774243af05c0a04b85c83256",
+      "bytes": 3439
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/controlled_label_summary.csv",
+      "copy": "tables/pbmc_controlled_label_summary.csv",
+      "sha256": "ee75f2a173878ba1797efcb9ffd75b931d0c056080d21d199209772b5286de1d",
+      "bytes": 564
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/primary_increment_by_donor.csv",
+      "copy": "tables/pbmc_primary_increment_by_donor.csv",
+      "sha256": "41eb72eea9198fa6c715d4784ee1714078c8846b271bf0e04d740cea807661e5",
+      "bytes": 328
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/primary_increment_by_cell_type.csv",
+      "copy": "tables/pbmc_primary_increment_by_cell_type.csv",
+      "sha256": "d0b83e65b004bbe093011cbbd3676d708482ce6e6388bea0bd1cb7102588ed69",
+      "bytes": 520
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/primary_increment_by_day.csv",
+      "copy": "tables/pbmc_primary_increment_by_day.csv",
+      "sha256": "7163d4e1f77cc2d29ac24ec547fa98b241b2a2f044226cfd1aeabb912491172f",
+      "bytes": 242
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/top50_increment_genes_diagnostic.csv",
+      "copy": "tables/pbmc_top50_increment_genes_diagnostic.csv",
+      "sha256": "fd3df85c564a319324dce24f1da31cc68495c705aa0b32b47d59fc243dd62f77",
+      "bytes": 43503
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/audit/baseline_support.csv",
+      "copy": "tables/pbmc_baseline_support.csv",
+      "sha256": "be22a7840c5e3bdd783b4d3db2f635580c60949cae4869a3013ae2a2346d04fb",
+      "bytes": 61406
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/audit/pca_de_calibration/summary.csv",
+      "copy": "tables/v2_pca_de_calibration_summary.csv",
+      "sha256": "0922a9f79220cf960657f2bebdb4f9a1265b26421deabe41c400ba15f4b09971",
+      "bytes": 629
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/report/v2_results_zh.md",
+      "copy": "evidence/v2_results_original.md",
+      "sha256": "67b5ce2b298048e8e68b07ae84eee6475d61d5fc139a0aec8d3b80739c4e8d63",
+      "bytes": 9665
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/report/PBMC组合增量与标签敏感性报告_zh.md",
+      "copy": "evidence/PBMC_followup_original.md",
+      "sha256": "2c7db0f082a39746cfbac1663b0c445b920c9ceceb1145091e23d6ef822d5197",
+      "bytes": 14300
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/PBMC/shared/frozen_splits.json",
+      "copy": "evidence/PBMC_frozen_splits.json",
+      "sha256": "f39059d64c704250037dcbc30c5f893254fea84d85fae21e2f4062e311fd9c3e",
+      "bytes": 629
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/ComboSciPlex/shared/frozen_splits.json",
+      "copy": "evidence/ComboSciPlex_frozen_splits.json",
+      "sha256": "1698bb5f65257fe4003d87c055ebf6b349fbbc4ff734a6e1fae51dd5e1401f5b",
+      "bytes": 1890
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/PBMC/shared/READY.json",
+      "copy": "evidence/PBMC_READY.json",
+      "sha256": "18b9d32733ebebbec5776b75ec92bbb2eae517abd7e70ed72d0ca63d3a25893f",
+      "bytes": 4107
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/ComboSciPlex/shared/READY.json",
+      "copy": "evidence/ComboSciPlex_READY.json",
+      "sha256": "11337721bb2e849e8e995224dc3896de4ca88fa6a2640d9fee68bc2152827323",
+      "bytes": 6361
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/scripts/evaluate.py",
+      "copy": "evidence/v2_evaluate.py",
+      "sha256": "31c71698f70b638d0e10905fc71799cae04944e1f3375594109e62c11dc861fe",
+      "bytes": 7336
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/new_models_benchmark_20261023/README.md",
+      "copy": "evidence/new_models_README.md",
+      "sha256": "903245a734eb4d2a89e35e04d5d1973c5e27536445c2b7d0be071f1becea6e8a",
+      "bytes": 8379
+    },
+    {
+      "source": "/data/zyfeng/CellFlow/combination_resources_20261012/pbmc_followup_20261022/steps123/STEP3_COMPLETE.json",
+      "copy": "evidence/STEP3_COMPLETE.json",
+      "sha256": "057373630eb8f80202dd0cc74c532b74065ac4652bc01368e8e591a0cea4820a",
+      "bytes": 359
+    }
+  ],
+  "source_data_or_training_modified": false,
+  "derived_tables": "Three-seed mean and sample SD (ddof=1); original metrics unchanged.",
+  "caveat": "Static reporting snapshot, not a live training-status dashboard."
+}

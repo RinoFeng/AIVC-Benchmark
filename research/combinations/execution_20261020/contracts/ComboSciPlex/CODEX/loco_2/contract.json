@@ -1,0 +1,7 @@
+{
+  "model": "CODEX",
+  "fold": "loco_2",
+  "engineering": false,
+  "contract_hash": "1f2777e4a9c312136740fb64f2a3d9697da16e4a3780b9b1842fb348a0a4ab84",
+  "runner_sha256": "b27b5c877e24e4097a903d1dd27f3b9d23ec53203d34bcb31d57fb2a35f24de8"
+}

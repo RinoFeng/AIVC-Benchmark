@@ -1,0 +1,11 @@
+{
+  "outer_folds": 5,
+  "models": [
+    "ExtraTrees_ID",
+    "Ridge_ID",
+    "train_cell_mean",
+    "train_mean"
+  ],
+  "oof_rows": 90948,
+  "contract_sha256": "9824d24b5258905b371bf50a6b70d75d8c53841ef3ebb2951839ffbf40eba377"
+}

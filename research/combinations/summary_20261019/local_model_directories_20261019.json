@@ -1,0 +1,107 @@
+[
+  {
+    "name": "AttentionPert",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/AttentionPert",
+    "commit": "8746d1a7f29c06784321340da19c8a8f42fa4eaf"
+  },
+  {
+    "name": "CODEX",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/CODEX",
+    "commit": "0e5f8ff3b10d21b582cf91ea6cf5398fe8eeab99"
+  },
+  {
+    "name": "CPA",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/CPA",
+    "commit": "fbd7c0250edc23eff003a10c99655579c53afd63"
+  },
+  {
+    "name": "DeepSynergy",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/DeepSynergy",
+    "commit": "b48e8a2673119c58ae6b982ebc1c764e8c53e462"
+  },
+  {
+    "name": "GEARS",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/GEARS",
+    "commit": "f374e43e197b295016d80395d7a54ddb81cc6769"
+  },
+  {
+    "name": "MARSY",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/MARSY",
+    "commit": "7c1fc7041814fc06ffe3b6b87714e035cceba7ed"
+  },
+  {
+    "name": "MatchMaker",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/MatchMaker",
+    "commit": "c0c99849b85fc0023785acbe6f46e08a5583e630"
+  },
+  {
+    "name": "PDGrapher",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/PDGrapher",
+    "commit": "41285f90b3233a8f84376bb7c2f36c84072e4973"
+  },
+  {
+    "name": "PHAROS",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/PHAROS",
+    "commit": "7435bbe2a34cdec628111f13d0a40f0bf886bb91"
+  },
+  {
+    "name": "PHAROS_reproduce",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/PHAROS_reproduce",
+    "commit": "3ad97ae0f5cb9acde5bcea17fb14fc29bca0cc3c"
+  },
+  {
+    "name": "PerturbedVAE",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/PerturbedVAE",
+    "commit": "12cf29f4410464c15c142c245b171eed2cca4971"
+  },
+  {
+    "name": "PopPert",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/PopPert",
+    "commit": "248fc3e1428de96335bef1d0271d30ca1e4d5565"
+  },
+  {
+    "name": "SAMS_VAE",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/SAMS_VAE",
+    "commit": "10d781c9595b38e434f00b5670c1deb15ffaf632"
+  },
+  {
+    "name": "Squidiff",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/Squidiff",
+    "commit": "abdfc27d84947dcccd745d1067c0840a41d32eb8"
+  },
+  {
+    "name": "Squidiff_reproducibility",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/Squidiff_reproducibility",
+    "commit": "7ce6d0291ee489d1fd89dda5abe8d4f993450d6e"
+  },
+  {
+    "name": "TxPert",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/TxPert",
+    "commit": "08d82eea86746b044cf7531f4ec8c5f60e1cb73f"
+  },
+  {
+    "name": "biolord",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/biolord",
+    "commit": "b7688790e49728d7f8d0906b980a629de484b19b"
+  },
+  {
+    "name": "chemCPA",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/chemCPA",
+    "commit": "43e830eb0958c54e4aa64442c17ec0fed19b3f15"
+  },
+  {
+    "name": "scBIG",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/scBIG",
+    "commit": "5659ce995f0f1299155ae073540b78bb3e3f3524"
+  },
+  {
+    "name": "scDFM",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/scDFM",
+    "commit": "8de47e7d3d443939f93f768f7902c66e0e82eda2"
+  },
+  {
+    "name": "scDisInFact",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/models/scDisInFact",
+    "commit": "9466ecf257d923f879cb39712c530d24826d88bc"
+  }
+]

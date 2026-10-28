@@ -1,0 +1,30 @@
+{
+  "version": "followup_20261022",
+  "dataset": "early",
+  "fold": "IFNb+TNFa",
+  "model": "CellFlow",
+  "prepared_sha256": "4252fc1e1536e3951a80e5714d7af98662e39d7b45596c576391c14c23f7cb6c",
+  "seed": 123,
+  "inference_sha256": "111abccf3d76901ea64535cc479d3d0e30d3d98d280cf0e921a31fabff491b16",
+  "model_utils_sha256": "d92a2e8dfef733fb6be6d60c52882f79fea7eadeea081871acae87af57038410",
+  "engineering": false,
+  "runner_sha256": "e4319fd8d278f144558c0ded7b87e937dbce9ae83c216bad0adc9698d6c59827",
+  "helper_sha256": "70e60bd6236eee1e84b37b454a6287f7346485de1f236a7f10cf5d7cb25db5f0",
+  "max_sampler_iterations": 100000,
+  "fixed_budget": 100000,
+  "gradient_accumulation": 20,
+  "batch": 1024,
+  "lr": 5e-05,
+  "validation": "36 preselected observed-context validation groups; condition-macro delta RMSE",
+  "validation_steps": [
+    10000,
+    20000,
+    30000,
+    50000,
+    75000,
+    100000
+  ],
+  "test": "after100k only; no checkpoint selection by test",
+  "architecture": "unchanged PBMC-scale: hidden2048x3 decoder4096x3, conditional embedding256",
+  "encoding": "PCA100 on train base cells, onehot factors/context; not exact paper embedding reproduction"
+}

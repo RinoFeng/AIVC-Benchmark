@@ -1,0 +1,92 @@
+{
+  "status": "DRAFT_NOT_FROZEN_NOT_LAUNCHED",
+  "date": "2026-10-12",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "tasks": [
+    "T1_singles_only",
+    "T2_combo_holdout",
+    "T3_component_holdout",
+    "T4_combo_context_holdout",
+    "T5_few_shot_separate"
+  ],
+  "gene_space": "dataset-specific training-defined common genes; native supplementary",
+  "preprocess_fit": "train_only",
+  "evaluation_space_fit": "frozen_training_reference_per_fold",
+  "training_controls": "declare_inductive_vs_transductive",
+  "counts_input": "required_for_count_likelihood_models",
+  "expression_eval": "log1p_total10000_primary; normalized_linear_sensitivity",
+  "distribution": {
+    "balanced_max_cells_per_group": 500,
+    "mmd_subsample": 500,
+    "n_sliced_projections": 64,
+    "pca": "fixed_for_all_models_in_same_fold",
+    "gamma": "fixed_from_training_reference"
+  },
+  "coverage": {
+    "main_min_cells_per_arm": 20,
+    "low_coverage_rows": "retain_flag_not_zero",
+    "not_a_significance_gate": true
+  },
+  "baselines": [
+    "unchanged",
+    "training_mean",
+    "single_A",
+    "single_B",
+    "real_single_additive_if_allowed",
+    "model_single_additive",
+    "training_selected_single",
+    "regularized_linear"
+  ],
+  "primary_metrics": [
+    "pds_cosine",
+    "delta_cosine",
+    "mse_gain_vs_baseline",
+    "signed_recovery_at_100",
+    "energy_distance_gain",
+    "second_factor_increment_gain",
+    "interaction_gain"
+  ],
+  "auxiliary_topk": [
+    50,
+    100,
+    200,
+    500
+  ],
+  "resource_guards": {
+    "min_free_disk_GiB": 150,
+    "download_max_file_GiB": 12,
+    "concurrent_training_jobs_initial": 1,
+    "max_RAM_GiB": "set_after_live_resource_check; no_whole_dense_default"
+  },
+  "phases": [
+    {
+      "phase": 0,
+      "task": "QC_and_freeze_manifests",
+      "status": "framework_prepared"
+    },
+    {
+      "phase": 1,
+      "task": "PBMC_CPA_CellFlow_multiseed",
+      "status": "not_launched"
+    },
+    {
+      "phase": 2,
+      "task": "Norman_GEARS_SAMS_scDFM",
+      "status": "not_launched"
+    },
+    {
+      "phase": 3,
+      "task": "ComboSciPlex_sciPlex4_iNeurons_external_validation",
+      "status": "data_preparation_required"
+    },
+    {
+      "phase": 4,
+      "task": "target_directed_search",
+      "status": "conditional_on_forward_validation"
+    }
+  ]
+}

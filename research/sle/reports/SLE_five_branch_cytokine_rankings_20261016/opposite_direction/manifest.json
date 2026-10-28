@@ -1,0 +1,8 @@
+{
+  "source": "/data/zyfeng/State/results/summary/sle_external_validation_20260831/SLE_five_branch_cytokine_rankings_20261016/five_branch_native_scores_and_ranks.csv",
+  "source_sha256": "10ca086c661b50a4dedcac69a0cc732da5feedec4aedb3b9c238959759a6d770",
+  "rows": 6300,
+  "negative_rows": 2929,
+  "rank_direction": "ascending for opposite, descending for same",
+  "no_new_prediction": true
+}

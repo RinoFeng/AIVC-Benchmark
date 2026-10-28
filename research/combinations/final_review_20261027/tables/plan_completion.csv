@@ -1,0 +1,11 @@
+方案任务,状态,证据/边界
+PBMC 单因子→组合及 LOCO,完成,CellFlow、修正版 CODEX，各4个训练；CellFlow保留两个预算输出
+PBMC 增量、标签敏感性、PCA/DE校准,完成,已有独立诊断；本次汇总而不重训
+PBMC 多seed、留donor、编码对照,完成,24个多seed训练 + 24个留donor训练 + 4个编码对照
+Norman 单基因→组合及5折组合留出,完成,SAMS-VAE 6/6；新增PerturbNet 6/6
+ComboSciPlex 单药→组合及7折LOCO,条件表达任务完成,CODEX 8/8；新增scBalFlow 8/8；剂量/时间验证未完成
+O’Neil 未见药对功能评分基线,本次补完首轮,5外折，训练均值/细胞系均值/Ridge/ExtraTrees；不是DeepSynergy复现
+MAP 组合预测,阻塞，未完成,缺官方组合组件和匹配资源；不以自建模块冒充完成
+CINEMA-OT 匹配加和预测扩展,工程检查未通过,ICA不收敛；原生synergy读真实AB，不进入预测榜
+新组分、新剂量/细胞系、sciPlex4扩展,后续任务，未完成,不是当前两档主实验；需新的划分和数据合同
+Norman/ComboSciPlex 多seed确认,后续任务，未完成,当前seed42；PBMC的三seed不代表这些数据已有重复

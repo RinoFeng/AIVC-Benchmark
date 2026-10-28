@@ -1,0 +1,141 @@
+cell_type,branch_a,branch_b,spearman,top10_overlap
+B Intermediate/Memory,scANVI unadapted,scANVI mapping,0.17387331769354242,0
+B Intermediate/Memory,scANVI unadapted,scANVI joint,0.4082890891879656,4
+B Intermediate/Memory,scANVI unadapted,SE unadapted,0.3176441535992098,3
+B Intermediate/Memory,scANVI unadapted,SE diagonal,0.41908877639214714,3
+B Intermediate/Memory,scANVI mapping,scANVI joint,0.16959295386261677,0
+B Intermediate/Memory,scANVI mapping,SE unadapted,-0.1226735811005474,0
+B Intermediate/Memory,scANVI mapping,SE diagonal,0.05649257109931266,1
+B Intermediate/Memory,scANVI joint,SE unadapted,0.3641684158538091,6
+B Intermediate/Memory,scANVI joint,SE diagonal,0.41581265176770793,5
+B Intermediate/Memory,SE unadapted,SE diagonal,0.7833642013417293,6
+B Naive,scANVI unadapted,scANVI mapping,0.42537761863604556,1
+B Naive,scANVI unadapted,scANVI joint,0.31736428365641844,2
+B Naive,scANVI unadapted,SE unadapted,0.32055809359180143,4
+B Naive,scANVI unadapted,SE diagonal,0.4097213647775445,4
+B Naive,scANVI mapping,scANVI joint,0.28014158126517674,3
+B Naive,scANVI mapping,SE unadapted,-0.08760752356257973,0
+B Naive,scANVI mapping,SE diagonal,0.03872906120097131,1
+B Naive,scANVI joint,SE unadapted,0.35233156356751866,4
+B Naive,scANVI joint,SE diagonal,0.37193892250072025,4
+B Naive,SE unadapted,SE diagonal,0.8240935094867677,5
+CD14 Mono,scANVI unadapted,scANVI mapping,0.06943244021895707,3
+CD14 Mono,scANVI unadapted,scANVI joint,0.2185043420998477,2
+CD14 Mono,scANVI unadapted,SE unadapted,0.36438243404535536,2
+CD14 Mono,scANVI unadapted,SE diagonal,0.4333292175988805,2
+CD14 Mono,scANVI mapping,scANVI joint,0.08273449397044903,0
+CD14 Mono,scANVI mapping,SE unadapted,-0.23513190928921265,0
+CD14 Mono,scANVI mapping,SE diagonal,-0.21527760628884224,0
+CD14 Mono,scANVI joint,SE unadapted,0.254393546528378,3
+CD14 Mono,scANVI joint,SE diagonal,0.19479771165164425,4
+CD14 Mono,SE unadapted,SE diagonal,0.797225994978804,5
+CD16 Mono,scANVI unadapted,scANVI mapping,0.4254599333251019,3
+CD16 Mono,scANVI unadapted,scANVI joint,0.19529159978598176,4
+CD16 Mono,scANVI unadapted,SE unadapted,-0.14586986047660203,0
+CD16 Mono,scANVI unadapted,SE diagonal,-0.10978310079433676,1
+CD16 Mono,scANVI mapping,scANVI joint,0.15913898835247148,3
+CD16 Mono,scANVI mapping,SE unadapted,-0.16835823352677284,0
+CD16 Mono,scANVI mapping,SE diagonal,-0.1344939704490266,0
+CD16 Mono,scANVI joint,SE unadapted,0.10691854961517883,1
+CD16 Mono,scANVI joint,SE diagonal,0.19008931143762603,0
+CD16 Mono,SE unadapted,SE diagonal,0.8346956414372144,6
+CD4 Memory,scANVI unadapted,scANVI mapping,0.5717825245915134,2
+CD4 Memory,scANVI unadapted,scANVI joint,0.1731489484298473,1
+CD4 Memory,scANVI unadapted,SE unadapted,0.2779520105362802,3
+CD4 Memory,scANVI unadapted,SE diagonal,0.3558217063835041,3
+CD4 Memory,scANVI mapping,scANVI joint,0.1741202617607112,1
+CD4 Memory,scANVI mapping,SE unadapted,-0.048162324566818945,0
+CD4 Memory,scANVI mapping,SE diagonal,-0.003860558916738692,0
+CD4 Memory,scANVI joint,SE unadapted,0.2807507099641931,1
+CD4 Memory,scANVI joint,SE diagonal,0.21358192369428322,1
+CD4 Memory,SE unadapted,SE diagonal,0.8837881219903692,8
+CD4 Naive,scANVI unadapted,scANVI mapping,0.47684076223402067,2
+CD4 Naive,scANVI unadapted,scANVI joint,0.3199818907684076,1
+CD4 Naive,scANVI unadapted,SE unadapted,0.4634563937934724,5
+CD4 Naive,scANVI unadapted,SE diagonal,0.5303617730584022,5
+CD4 Naive,scANVI mapping,scANVI joint,0.0798370169156686,3
+CD4 Naive,scANVI mapping,SE unadapted,0.05035189529571552,3
+CD4 Naive,scANVI mapping,SE diagonal,0.17184837634275837,4
+CD4 Naive,scANVI joint,SE unadapted,0.46143145244268835,2
+CD4 Naive,scANVI joint,SE diagonal,0.39525044244145363,2
+CD4 Naive,SE unadapted,SE diagonal,0.8401942626661727,8
+CD8 Naive,scANVI unadapted,scANVI mapping,-0.07957360991068856,0
+CD8 Naive,scANVI unadapted,scANVI joint,0.36663785652549696,1
+CD8 Naive,scANVI unadapted,SE unadapted,0.4586492159525867,1
+CD8 Naive,scANVI unadapted,SE diagonal,0.4874428941844672,3
+CD8 Naive,scANVI mapping,scANVI joint,0.20633823105733218,2
+CD8 Naive,scANVI mapping,SE unadapted,-0.13956455529489237,0
+CD8 Naive,scANVI mapping,SE diagonal,-0.11826151376713175,0
+CD8 Naive,scANVI joint,SE unadapted,0.5229534510433386,3
+CD8 Naive,scANVI joint,SE diagonal,0.4107091410462197,2
+CD8 Naive,SE unadapted,SE diagonal,0.8168992056632505,6
+MAIT,scANVI unadapted,scANVI mapping,0.295550891056509,1
+MAIT,scANVI unadapted,scANVI joint,0.25482158291147056,3
+MAIT,scANVI unadapted,SE unadapted,0.2769806972054163,2
+MAIT,scANVI unadapted,SE diagonal,0.3693048524509199,3
+MAIT,scANVI mapping,scANVI joint,-0.11039222949335308,0
+MAIT,scANVI mapping,SE unadapted,-0.20093838745524137,0
+MAIT,scANVI mapping,SE diagonal,-0.15240564678766924,0
+MAIT,scANVI joint,SE unadapted,0.7240317734699756,2
+MAIT,scANVI joint,SE diagonal,0.6118368522862905,2
+MAIT,SE unadapted,SE diagonal,0.8362266946536608,6
+NK,scANVI unadapted,scANVI mapping,0.10466312713503725,3
+NK,scANVI unadapted,scANVI joint,-0.05157015269374819,1
+NK,scANVI unadapted,SE unadapted,-0.03220973782771536,1
+NK,scANVI unadapted,SE diagonal,-0.04808000987776268,0
+NK,scANVI mapping,scANVI joint,-0.25366917726468285,0
+NK,scANVI mapping,SE unadapted,-0.5352677285261555,0
+NK,scANVI mapping,SE diagonal,-0.5232168580483186,0
+NK,scANVI joint,SE unadapted,0.6504753673292999,3
+NK,scANVI joint,SE diagonal,0.5805078816314772,3
+NK,SE unadapted,SE diagonal,0.875885911840968,6
+NK CD56bright,scANVI unadapted,scANVI mapping,0.05975223278594065,1
+NK CD56bright,scANVI unadapted,scANVI joint,0.39036094991151166,2
+NK CD56bright,scANVI unadapted,SE unadapted,0.19567024735564062,2
+NK CD56bright,scANVI unadapted,SE diagonal,0.2995678478824546,2
+NK CD56bright,scANVI mapping,scANVI joint,-0.23226735811005472,0
+NK CD56bright,scANVI mapping,SE unadapted,-0.24393958101823268,0
+NK CD56bright,scANVI mapping,SE diagonal,-0.19697081944272957,1
+NK CD56bright,scANVI joint,SE unadapted,0.7266329176441535,5
+NK CD56bright,scANVI joint,SE diagonal,0.5985347985347985,5
+NK CD56bright,SE unadapted,SE diagonal,0.8247684899370292,7
+Plasmablast,scANVI unadapted,scANVI mapping,0.3993003251430218,6
+Plasmablast,scANVI unadapted,scANVI joint,-0.07577067127628925,0
+Plasmablast,scANVI unadapted,SE unadapted,-0.028489113882372307,0
+Plasmablast,scANVI unadapted,SE diagonal,-0.11546281433921883,0
+Plasmablast,scANVI mapping,scANVI joint,-0.16267851998189076,1
+Plasmablast,scANVI mapping,SE unadapted,0.1329464542947689,1
+Plasmablast,scANVI mapping,SE diagonal,0.1177182368193604,0
+Plasmablast,scANVI joint,SE unadapted,0.0941268469358357,3
+Plasmablast,scANVI joint,SE diagonal,0.13265012141416635,3
+Plasmablast,SE unadapted,SE diagonal,0.7235049594600156,4
+Treg,scANVI unadapted,scANVI mapping,0.316162489196197,2
+Treg,scANVI unadapted,scANVI joint,0.1948141745894555,2
+Treg,scANVI unadapted,SE unadapted,0.12626250154340043,3
+Treg,scANVI unadapted,SE diagonal,0.12082973206568712,3
+Treg,scANVI mapping,scANVI joint,0.24143721447092228,2
+Treg,scANVI mapping,SE unadapted,0.10059678149565787,2
+Treg,scANVI mapping,SE diagonal,0.14540889821788697,2
+Treg,scANVI joint,SE unadapted,0.3564472980203317,3
+Treg,scANVI joint,SE diagonal,0.2744124789068609,2
+Treg,SE unadapted,SE diagonal,0.8692842737786557,8
+cDC,scANVI unadapted,scANVI mapping,0.2725850928098119,1
+cDC,scANVI unadapted,scANVI joint,0.017590649051323206,0
+cDC,scANVI unadapted,SE unadapted,0.014051117421903939,1
+cDC,scANVI unadapted,SE diagonal,0.1374737621928633,2
+cDC,scANVI mapping,scANVI joint,0.09193727620693913,2
+cDC,scANVI mapping,SE unadapted,0.12059925093632957,0
+cDC,scANVI mapping,SE diagonal,0.047849528748405146,1
+cDC,scANVI joint,SE unadapted,0.4920525167716178,4
+cDC,scANVI joint,SE diagonal,0.4502201917932255,3
+cDC,SE unadapted,SE diagonal,0.8405564472980203,6
+pDC,scANVI unadapted,scANVI mapping,0.4877063011894472,6
+pDC,scANVI unadapted,scANVI joint,0.002625838580894761,1
+pDC,scANVI unadapted,SE unadapted,0.03359262460386056,0
+pDC,scANVI unadapted,SE diagonal,-0.005111742190393875,0
+pDC,scANVI mapping,scANVI joint,0.13437872988434785,0
+pDC,scANVI mapping,SE unadapted,0.18554554060172038,0
+pDC,scANVI mapping,SE diagonal,-0.07076593818166851,0
+pDC,scANVI joint,SE unadapted,0.38321603490142814,5
+pDC,scANVI joint,SE diagonal,0.3607770506646911,7
+pDC,SE unadapted,SE diagonal,0.5573609910688562,5

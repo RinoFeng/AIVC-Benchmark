@@ -1,0 +1,22 @@
+{
+  "version": "followup_20261022",
+  "dataset": "early",
+  "fold": "IFNb+IL-6",
+  "model": "CODEX",
+  "prepared_sha256": "4252fc1e1536e3951a80e5714d7af98662e39d7b45596c576391c14c23f7cb6c",
+  "seed": 123,
+  "inference_sha256": "111abccf3d76901ea64535cc479d3d0e30d3d98d280cf0e921a31fabff491b16",
+  "engineering": false,
+  "runner_sha256": "decee00636218de224be000fda64fece669896414a2e49bd7217cb0584fc0e01",
+  "helper_sha256": "71aa091231675205980b6e37b05936d87c33017e490e20e71030be9926de4ff7",
+  "input": "independent same-context TRAIN control",
+  "target": "TRAIN treated only",
+  "validation": "mean per-condition mean-context delta RMSE, conditional means, no test",
+  "epochs": 1000,
+  "early_stop": "min100 epochs; checks every25; patience8",
+  "architecture": "2000 -> 1024,512,256; treatment-specific latent sum; Gaussian decoder",
+  "lr": 0.001,
+  "weight_decay": 1e-07,
+  "batch": 1024,
+  "dropout": 0.2
+}

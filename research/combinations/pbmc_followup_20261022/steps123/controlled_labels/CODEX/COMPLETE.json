@@ -1,0 +1,19 @@
+{
+  "model": "CODEX",
+  "n_contexts": 34,
+  "checkpoint": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/PBMC/runs/CODEX/singles/best.pt",
+  "checkpoint_sha256": "6bf3384fcf79bb72674baeb701dc138f94ecab3e57b28847223c3fa5a53bb0c2",
+  "mode": "single-to-combination frozen model; identical source controls; CODEX conditional means; CellFlow fixed common RNG42",
+  "conditions": [
+    "IFNb",
+    "IL-6",
+    "TNFa",
+    "IFNg",
+    "IFNb+IL-6",
+    "IFNb+TNFa",
+    "IFNb+IFNg"
+  ],
+  "max_swap_error": 0.0,
+  "source": "TRAIN PBS only",
+  "runner_sha256": "e9fa7f4c772d8d8f0d9569378b2af668190061c43dccabab3f42a4de6b8d4782"
+}

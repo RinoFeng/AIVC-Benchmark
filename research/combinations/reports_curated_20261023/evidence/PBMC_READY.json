@@ -1,0 +1,85 @@
+{
+  "version": "v2_20261021",
+  "dataset": "PBMC",
+  "factors": [
+    "IFN-III",
+    "IFNa2",
+    "IFNb",
+    "IFNg",
+    "IL-6",
+    "TNFa"
+  ],
+  "pairs": [
+    "IFNb+IL-6",
+    "IFNb+TNFa",
+    "IFNb+IFNg"
+  ],
+  "folds": [
+    "singles",
+    "IFNb+IL-6",
+    "IFNb+TNFa",
+    "IFNb+IFNg"
+  ],
+  "test_pairs": {
+    "singles": [
+      "IFNb+IL-6",
+      "IFNb+TNFa",
+      "IFNb+IFNg"
+    ],
+    "IFNb+IL-6": [
+      "IFNb+IL-6"
+    ],
+    "IFNb+TNFa": [
+      "IFNb+TNFa"
+    ],
+    "IFNb+IFNg": [
+      "IFNb+IFNg"
+    ]
+  },
+  "gamma": 0.001182343507595921,
+  "prediction_cells_cap": 500,
+  "n_genes": 2000,
+  "n_cells": 103518,
+  "seed": 42,
+  "gene_hash": "caa64827ae3fb741410ef0eaffc5172ecf94dcff5cc7150922af2061508826ef",
+  "parent_ready_sha256": "1ecb5b8cb269047b88e07872c84ddd5f1b98f157dd6febe8b41776dbd15e674b",
+  "source": "/data/zyfeng/CellFlow/cytokine_combinations_20261008/raw/Integrated_raw.h5ad",
+  "feature_fit": "train controls/singles only; no validation or combination cells",
+  "old_gene_overlap": 1990,
+  "codex_max_epochs": 1000,
+  "codex_validation_every_epochs": 25,
+  "codex_patience_checks": 8,
+  "codex_min_epochs": 100,
+  "cellflow_max_iterations": 500000,
+  "cellflow_validation_every": 50000,
+  "cellflow_selection": "min validation delta RMSE across fixed checkpoints; ties favor earlier; test evaluated only after full 500k",
+  "validation_scope": "disjoint cells in observed contexts; not independent donors; PBMC singles validation contains no combination",
+  "codex_input": "same-context training control sampled independently; treated targets only; no treated input reconstruction",
+  "de_scope": "diagnostic only for PCA-decoded predictions; not a primary biological ranking metric",
+  "input_hashes": {
+    "IFNb+IFNg/cellflow_validation_groups.json": "5e34f7a875deec8f78f8dc4a30fe3b77e13b064c0c0b5b6eb78ee51cd355641a",
+    "IFNb+IFNg/indices.npz": "61b22eb55762b12e51159b6fad5a9ecb173f494dd46b671f2bae1d9bdb5dfc27",
+    "IFNb+IFNg/validation_groups.json": "537f5acdb240dcc92d3799329147327fe26dc00d92811d80923c0619caa2492e",
+    "IFNb+IL-6/cellflow_validation_groups.json": "37caf65539af2ca79d1d33271e4756fb87b15a6af816105a6549cea8d91c985f",
+    "IFNb+IL-6/indices.npz": "a21d3b4befc4b71baf007174673275e2960413319131b788e618990d8705a859",
+    "IFNb+IL-6/validation_groups.json": "65b12490f46f6e5bde5115ae1c790b3a9cdd5ea3a8c7d143818118ea1e71dd3f",
+    "IFNb+TNFa/cellflow_validation_groups.json": "27fbf760f605c80e18c5fd8256346678df97c69aea61439f8a1b2d1a42c0e36f",
+    "IFNb+TNFa/indices.npz": "836330164a6765c2ec2e8c8553ba14da90d990cdd6ba21b26c7e1c07ddd77116",
+    "IFNb+TNFa/validation_groups.json": "14265ea6a1fddbb83b38ad4f22905a811bc5b7d7fc124c28745eb31543a6e55f",
+    "base_fit_rows.npy": "34c675b81f26a87e9d7c4da7af902f66ca1caab3b52ac902bb5f0fffa5b13b89",
+    "counts.npz": "425f9d950540fee7e0ea810bb7a14435bc4e14a32b6cf524e669717012506343",
+    "expression.npy": "b1a79f71c30c13856e08d84d1dad60c92f659804a9563121d239d25b1a77b32a",
+    "frozen_splits.json": "f39059d64c704250037dcbc30c5f893254fea84d85fae21e2f4062e311fd9c3e",
+    "gene_columns.npy": "f57acbfa19ea7de447d309b97d6ccf19e65fa523d0622ed7672640aa55218abb",
+    "genes.txt": "c8b03717a832fb18e440a3f43ba7f77d14179931c27482b51fbae8455ec31b1c",
+    "library_full.npy": "95ce6e915bf84019336b826c07c69e91266585e8fbee1f18576c0cdbf6f21f98",
+    "obs.tsv": "db87101ec06ebb4536607d27a8b04f6ea13df60effc9a98f7ae769c6b9c824c4",
+    "pca.joblib": "7b809f34a43a7e7c4e1fce143fee289ab90848fdbc757a447ff4bf26aa1284fd",
+    "pca.npy": "1df8e08c49fa8620c9c9fb698b7ec001086dc6f301b5186061cc09dfd1103219",
+    "pca_data.h5ad": "a8638ae75e1eb20f0d21be4923f1ee6fe6e5413bf8670ff101f0584507fd309d",
+    "singles/cellflow_validation_groups.json": "54325858ed68813ad6248e2216bc7fbd32ca3967fe0cad3ee8aac1a64487dfea",
+    "singles/indices.npz": "3624715015db0722e3e85d1aee5ac6db6dba1330955e3668025d63ee42e4fa63",
+    "singles/validation_groups.json": "e0b31c91dcf13369ba7cedafe6fde24eb593ec2a0530da90e581cb936a798c87",
+    "validation_cell_counts.csv": "12f7359f351927b0b110d8b2e459d64880ef9646fe491e5987a4aa5a71860686"
+  }
+}

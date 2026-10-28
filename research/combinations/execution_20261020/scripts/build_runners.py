@@ -1,0 +1,26 @@
+"""Versioned adapters of the already-tested PBMC train/evaluate code; originals unchanged."""
+from pathlib import Path
+R=Path(__file__).resolve().parents[2];D=Path(__file__).parent
+s=(R/'pbmc_main_v1_20261019/scripts/train.py').read_text()
+s=s.replace("O=Path(__file__).resolve().parents[1];R=O.parent;B=R.parent/'cytokine_combinations_20261008'", "ROOT=Path(__file__).resolve().parents[1];R=ROOT.parent;B=R.parent/'cytokine_combinations_20261008'")
+s=s.replace("p=argparse.ArgumentParser();", "p=argparse.ArgumentParser();p.add_argument('--dataset',choices=['Norman','ComboSciPlex'],required=True);")
+s=s.replace('args=p.parse_args()', 'args=p.parse_args();O=ROOT/args.dataset')
+s=s.replace("choices=['CellFlow','SAMS_VAE','CODEX']", "choices=['SAMS_VAE','CODEX']")
+s=s.replace("pairs=c['pairs'] if args.fold=='singles' else [args.fold]", "pairs=c['test_pairs'][args.fold]")
+s=s.replace("controls=obs.is_control.to_numpy()", "controls=obs.is_control.to_numpy() & np.isin(np.arange(len(obs)),trainids)")
+s=s.replace("SAMSVAEModel(200,6,2000", "SAMSVAEModel(200,len(factors),2000").replace("SAMSVAECorrelatedNormalGuide(200,6,2000", "SAMSVAECorrelatedNormalGuide(200,len(factors),2000")
+s=s.replace('num_treatments=6','num_treatments=len(factors)').replace('np.arange(1,7)','np.arange(1,len(factors)+1)').replace('torch.arange(1,7,device=device)','torch.arange(1,len(factors)+1,device=device)')
+s=s.replace("ids=np.sort(rng.choice(ids,min(c['prediction_cells_cap'],len(ids)),replace=False));", "rng=np.random.default_rng(int(hashlib.sha256((pair+'|'+context).encode()).hexdigest()[:8],16));ids=np.sort(rng.choice(ids,min(c['prediction_cells_cap'],len(ids)),replace=False));")
+# Sampling order invariance for reproducible restart of partially written predictions.
+s=s.replace("if not dest.exists():\n   vals={}", "if not dest.exists():\n   seed=int(hashlib.sha256((pair+'|'+context).encode()).hexdigest()[:8],16)\n   torch.manual_seed(seed)\n   if torch.cuda.is_available():torch.cuda.manual_seed_all(seed)\n   vals={}")
+s=s.replace("device=torch.device('cuda' if torch.cuda.is_available() else 'cpu')", "device=torch.device('cuda' if torch.cuda.is_available() else 'cpu');assert args.smoke or device.type=='cuda','Formal training requires GPU'")
+s=s.replace('import os,sys,json,argparse,hashlib,time,math','import os,sys,json,argparse,hashlib,time,math,shutil')
+s=s.replace('if not dest.exists():','if not dest.exists():\n   assert shutil.disk_usage(out).free>6*2**30,"Prediction stopped below 6GiB disk floor"')
+(D/'train.py').write_text(s)
+e=(R/'pbmc_main_v1_20261019/scripts/evaluate.py').read_text()
+e=e.replace('O=Path(__file__).resolve().parents[1]', 'ROOT=Path(__file__).resolve().parents[1]')
+e=e.replace("p=argparse.ArgumentParser();", "p=argparse.ArgumentParser();p.add_argument('--dataset',required=True);")
+e=e.replace('a=p.parse_args();out=Path(a.run)', 'a=p.parse_args();out=Path(a.run);O=ROOT/a.dataset')
+e=e.replace("rows=[]\ndef cos", "rows=[];trainids=np.load(O/'shared'/out.name/'indices.npz')['train'];trainmask=np.isin(np.arange(len(obs)),trainids)\ndef cos")
+e=e.replace("(obs.context==ctx)&(obs.condition==s)", "(obs.context==ctx)&(obs.condition==s)&(True if s==pair else trainmask)")
+(D/'evaluate.py').write_text(e)

@@ -1,0 +1,18 @@
+{
+  "model": "scBalFlow",
+  "dataset": "ComboSciPlex",
+  "folds": [
+    "singles",
+    "loco_1",
+    "loco_2",
+    "loco_3",
+    "loco_4",
+    "loco_5",
+    "loco_6",
+    "loco_7"
+  ],
+  "interpretation": "Pair-macro summaries; pair bootstrap NOT donor population CI; one training seed; DE auxiliary.",
+  "comparator": "CODEX",
+  "comparator_source": "/data/zyfeng/CellFlow/combination_resources_20261012/benchmark_v2_20261021/ComboSciPlex/runs/CODEX",
+  "pbmc": "Not modified. CellFlow/CODEX remain primary PBMC models."
+}

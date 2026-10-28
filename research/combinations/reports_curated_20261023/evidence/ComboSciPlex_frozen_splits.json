@@ -1,0 +1,94 @@
+{
+  "singles": {
+    "test_pairs": [
+      "Alvespimycin+Panobinostat",
+      "Alvespimycin+SRT2104",
+      "Dacinostat+Dasatinib",
+      "Dasatinib+Givinostat",
+      "Dasatinib+Panobinostat",
+      "Givinostat+SRT2104",
+      "Panobinostat+SRT2104"
+    ],
+    "validation_pairs": [],
+    "train_cells": 11815,
+    "validation_cells": 622,
+    "test_cells": 11447
+  },
+  "loco_1": {
+    "test_pairs": [
+      "Dasatinib+Givinostat"
+    ],
+    "validation_pairs": [
+      "Dacinostat+Dasatinib"
+    ],
+    "train_cells": 19610,
+    "validation_cells": 1853,
+    "test_cells": 2421
+  },
+  "loco_2": {
+    "test_pairs": [
+      "Dacinostat+Dasatinib"
+    ],
+    "validation_pairs": [
+      "Panobinostat+SRT2104"
+    ],
+    "train_cells": 20060,
+    "validation_cells": 2593,
+    "test_cells": 1231
+  },
+  "loco_3": {
+    "test_pairs": [
+      "Panobinostat+SRT2104"
+    ],
+    "validation_pairs": [
+      "Dasatinib+Panobinostat"
+    ],
+    "train_cells": 19336,
+    "validation_cells": 2577,
+    "test_cells": 1971
+  },
+  "loco_4": {
+    "test_pairs": [
+      "Dasatinib+Panobinostat"
+    ],
+    "validation_pairs": [
+      "Alvespimycin+SRT2104"
+    ],
+    "train_cells": 20787,
+    "validation_cells": 1142,
+    "test_cells": 1955
+  },
+  "loco_5": {
+    "test_pairs": [
+      "Alvespimycin+SRT2104"
+    ],
+    "validation_pairs": [
+      "Givinostat+SRT2104"
+    ],
+    "train_cells": 20389,
+    "validation_cells": 2975,
+    "test_cells": 520
+  },
+  "loco_6": {
+    "test_pairs": [
+      "Givinostat+SRT2104"
+    ],
+    "validation_pairs": [
+      "Alvespimycin+Panobinostat"
+    ],
+    "train_cells": 19913,
+    "validation_cells": 1618,
+    "test_cells": 2353
+  },
+  "loco_7": {
+    "test_pairs": [
+      "Alvespimycin+Panobinostat"
+    ],
+    "validation_pairs": [
+      "Dasatinib+Givinostat"
+    ],
+    "train_cells": 19845,
+    "validation_cells": 3043,
+    "test_cells": 996
+  }
+}

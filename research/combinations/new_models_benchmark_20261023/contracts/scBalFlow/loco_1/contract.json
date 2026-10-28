@@ -1,0 +1,43 @@
+{
+  "model": "scBalFlow",
+  "dataset": "ComboSciPlex",
+  "fold": "loco_1",
+  "seed": 42,
+  "stage1_epochs": 200,
+  "flow_epochs": 200,
+  "hidden": [
+    1024,
+    512,
+    256
+  ],
+  "stage1_batch": 4,
+  "stage1_lr": 2e-05,
+  "noise_lr": 0.0005,
+  "gmm_components": 5,
+  "threshold": 0.9,
+  "flow_batch": 16,
+  "flow_lr": 3.125e-05,
+  "dim": 256,
+  "refiner_layers": 4,
+  "n_heads": 6,
+  "ema": 0.9999,
+  "ode_steps": 50,
+  "flow_precision": "bf16 autocast, FP32 optimizer",
+  "stage1_validation": "macro MSE of independent validation condition R2 labels",
+  "flow_validation": "minimum independent validation macro expression RMSE; predicted R2 routing; EMA",
+  "feature_encoding": "canonical A/B slots; single A -> A,A as author combo loader; fixed 1762 dimensions",
+  "dosage": "constant dummy value 1; not a measured dose; NO dose generalization claim",
+  "negative_outputs": "not silently clipped; report negative fraction",
+  "formal_scope": "benchmark-specific data adapter, official network/loss; not exact paper reproduction",
+  "smoke": false,
+  "ready_sha": "11337721bb2e849e8e995224dc3896de4ca88fa6a2640d9fee68bc2152827323",
+  "split_sha": "35a0f14676ebc8b01c8465e81f2b4b113783dfdf06a84725bd39acd619349e02",
+  "code_sha": "e07e67ce4ef458135eb381f70948aa7a4b0a110911abd08807ed68866fae2aed",
+  "fingerprint_sha": "1c6a8b9e6cfe6c98b77038fb64afc9bd4a535123e797f34642e2c4e9c4fbef65",
+  "runtime_hashes": {
+    "FM/model.py": "cd1681474f3d22964aa5eb42ffae43f8cd6f6248d8294d12aaf631f7b0679513",
+    "FM/denoiser.py": "7be1df0e24736a4da8c761661354b6587b2faa5f1c8e691e75e2c4dfd1992ece",
+    "response_predictor/model.py": "e2a4d3c9963b0f84c7b3fd4bdb7047929c573048d909af47011fd4979b6613bb",
+    "response_predictor/loss.py": "33e3f8dd9a678b326821cafc702fa72720ecff3d492fa285d809a97538b6fd9b"
+  }
+}

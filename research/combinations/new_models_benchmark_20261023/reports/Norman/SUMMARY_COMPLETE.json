@@ -1,0 +1,16 @@
+{
+  "model": "PerturbNet",
+  "dataset": "Norman",
+  "folds": [
+    "singles",
+    "pair_fold_1",
+    "pair_fold_2",
+    "pair_fold_3",
+    "pair_fold_4",
+    "pair_fold_5"
+  ],
+  "interpretation": "Pair-macro summaries; pair bootstrap NOT donor population CI; one training seed; DE auxiliary.",
+  "comparator": "SAMS_VAE",
+  "comparator_source": "/data/zyfeng/CellFlow/combination_resources_20261012/execution_20261020/Norman/runs/SAMS_VAE",
+  "pbmc": "Not modified. CellFlow/CODEX remain primary PBMC models."
+}

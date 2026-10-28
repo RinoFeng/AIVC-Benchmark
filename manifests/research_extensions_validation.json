@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-28",
+  "status": "pass",
+  "snapshot_files": 874,
+  "research_files": 876,
+  "snapshot_MiB": 80.72,
+  "script_entries": 378,
+  "local_links_checked": 912,
+  "checks": [
+    "Python AST",
+    "bash -n",
+    "snapshot hashes",
+    "local Markdown links",
+    "file type/size exclusions",
+    "credential patterns"
+  ],
+  "not_checked": [
+    "GPU execution",
+    "model dependency resolution",
+    "scientific recomputation",
+    "manual inspection of every image for identifiers"
+  ],
+  "errors": []
+}

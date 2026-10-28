@@ -1,0 +1,15 @@
+cell_type,unadapted,mapping,joint
+B Intermediate/Memory,LT-alpha2-beta1,FLT3L,IFN-beta
+B Naive,IL-2,IL-9,IFN-alpha1
+CD14 Mono,IL-35,FLT3L,IL-20
+CD16 Mono,FGF-beta,IL-23,IFN-alpha1
+CD4 Memory,4-1BBL,IL-34,IL-36-alpha
+CD4 Naive,LT-alpha2-beta1,IL-33,IL-36-alpha
+CD8 Naive,TL1A,FLT3L,IL-36-alpha
+MAIT,IL-2,IL-9,IL-36-alpha
+NK,FGF-beta,FGF-beta,EPO
+NK CD56bright,IL-8,FLT3L,CD40L
+Plasmablast,TRAIL,ADSF,IL-36Ra
+Treg,IL-16,IL-32-beta,M-CSF
+cDC,IL-8,IL-23,IFN-alpha1
+pDC,IL-35,OX40L,IFN-omega

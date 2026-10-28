@@ -1,0 +1,72 @@
+{
+  "raw_annotation_cells": 266662,
+  "raw_annotation_genes": 58347,
+  "duplicate_cell_keys": 0,
+  "coordinate_rows": 192432512,
+  "coordinate_min": [
+    1,
+    1
+  ],
+  "coordinate_max": [
+    58347,
+    266662
+  ],
+  "count_min": 1.0,
+  "count_max": 4765.0,
+  "possible_orientation": [
+    "gene_cell"
+  ],
+  "hash_rows": 384,
+  "unique_design_labels": 372,
+  "partner_labels": [
+    "AZ628",
+    "AZD7762",
+    "Alectinib",
+    "BID1870",
+    "BMS345541",
+    "DDR1IN",
+    "Doxorubicin",
+    "GSK690693",
+    "Infigratinib",
+    "KU55933",
+    "MK2206",
+    "Nintedanib",
+    "Nutlin3A",
+    "PHA767491",
+    "Palbociclib",
+    "RIPA56",
+    "Roscovitine",
+    "Salubrinal",
+    "Temozolomide",
+    "Temsirolimus",
+    "VE821",
+    "Volasertib",
+    "vehicle"
+  ],
+  "partner_dose_labels": [
+    "0",
+    "0.01",
+    "0.1",
+    "1",
+    "10"
+  ],
+  "trametinib_dose_labels": [
+    "0",
+    "0.01",
+    "0.1",
+    "1",
+    "10"
+  ],
+  "replicate_labels": [
+    "rep1",
+    "rep2"
+  ],
+  "status": "raw_integrity_only_not_training_ready",
+  "limitations": [
+    "No hash assignment or doublet/QC performed",
+    "No cell-line assignment from RT barcode yet",
+    "Dose labels/units and four-arm support require processed metadata",
+    "RDS gzip validated but not deserialized; no R/Monocle runtime tested",
+    "Coordinate duplicates not globally checked; positive integer counts validated"
+  ]
+}

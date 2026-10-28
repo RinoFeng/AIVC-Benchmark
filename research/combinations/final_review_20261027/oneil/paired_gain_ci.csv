@@ -1,0 +1,5 @@
+model,gain_vs_train_mean,ci_low,ci_high,note
+ExtraTrees_ID,2.270736568706517,1.8962354157936603,2.641797776216983,Descriptive pair bootstrap; folds share training sets; not independent external validation
+Ridge_ID,2.1134209859376547,1.7944967028261671,2.4280031651498564,Descriptive pair bootstrap; folds share training sets; not independent external validation
+train_cell_mean,0.1512888241746025,0.10515539366351928,0.19907235908512427,Descriptive pair bootstrap; folds share training sets; not independent external validation
+train_mean,0.0,0.0,0.0,Descriptive pair bootstrap; folds share training sets; not independent external validation

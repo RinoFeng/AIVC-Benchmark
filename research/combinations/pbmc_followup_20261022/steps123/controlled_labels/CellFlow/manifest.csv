@@ -1,0 +1,35 @@
+context,file,n_control
+H1D2|CD4 T,364fe036d9e9c4f6.npz,9
+H1D2|Monocyte,b6e800445667234a.npz,1
+H1D2|NK,bc3f94c35d36e825.npz,2
+H1D7|B,b1847de4c3e9fa0c.npz,128
+H1D7|CD4 T,f2bc5220ad7ba645.npz,128
+H1D7|CD8 T,432410e642f06670.npz,128
+H1D7|Monocyte,4bb19601f600acfa.npz,3
+H1D7|NK,aa9472da055d8c46.npz,128
+H2D2|B,b9647d6845d4b4e0.npz,38
+H2D2|CD4 T,583e45b64f52f34a.npz,128
+H2D2|CD8 T,ffcb891da4bc409a.npz,128
+H2D2|Dendritic,5be0a065414583db.npz,6
+H2D2|Monocyte,bf095a2845f29cd0.npz,128
+H2D2|NK,15e3c4bc3d5b6f56.npz,128
+H2D2|Plasma,d12280f8f645eba1.npz,2
+H2D7|B,b0d1e254f0a23a55.npz,45
+H2D7|CD4 T,be56aa9368f9ca92.npz,128
+H2D7|CD8 T,dffcf029e3b6c12e.npz,128
+H2D7|Monocyte,83203cfd4aae774e.npz,1
+H2D7|NK,e2d2123d6bea9fab.npz,128
+H2D7|Plasma,5a1ce4c132ef4e1e.npz,6
+H3D2|B,c9dc764f1c0039c8.npz,76
+H3D2|CD4 T,f88e412b95a8563a.npz,128
+H3D2|CD8 T,0492158e3f81a42f.npz,128
+H3D2|Dendritic,2b9c9c1d3133be69.npz,4
+H3D2|Monocyte,296048ddfe473f3f.npz,128
+H3D2|NK,ec7a03576222ba19.npz,128
+H3D2|Plasma,fa3f141af1d51bb3.npz,15
+H3D7|B,e13698b6ea645425.npz,56
+H3D7|CD4 T,867339de5af8eb2e.npz,128
+H3D7|CD8 T,24ad3a21086b251c.npz,128
+H3D7|Monocyte,5dae655012aa1a06.npz,10
+H3D7|NK,951e236f9e174376.npz,65
+H3D7|Plasma,268c9c8aed39d71c.npz,3

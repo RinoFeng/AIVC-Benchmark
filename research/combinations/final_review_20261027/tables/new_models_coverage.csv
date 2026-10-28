@@ -1,0 +1,9 @@
+dataset,model,task,total_groups,main_groups,all_pairs,main_pairs
+Norman,PerturbNet,combination_holdout,1048,843,131,117
+Norman,PerturbNet,single_to_combination,1048,843,131,117
+Norman,SAMS_VAE,combination_holdout,1048,843,131,117
+Norman,SAMS_VAE,single_to_combination,1048,843,131,117
+ComboSciPlex,CODEX,combination_holdout,7,7,7,7
+ComboSciPlex,CODEX,single_to_combination,7,7,7,7
+ComboSciPlex,scBalFlow,combination_holdout,7,7,7,7
+ComboSciPlex,scBalFlow,single_to_combination,7,7,7,7

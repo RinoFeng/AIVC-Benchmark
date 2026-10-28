@@ -1,0 +1,15 @@
+cell_type,scANVI unadapted,scANVI mapping,scANVI joint,SE unadapted,SE diagonal,all5_top10
+B Intermediate/Memory,"LT-alpha2-beta1, IL-2, IFN-alpha1","FLT3L, IL-33, Leptin","IFN-beta, IL-2, IFN-alpha1","IFN-omega, GM-CSF, IL-7","IFN-omega, GM-CSF, IL-7",None
+B Naive,"IL-2, LT-alpha2-beta1, IL-15","IL-9, IL-6, IFN-alpha1","IFN-alpha1, IL-36-alpha, IFN-gamma","IFN-omega, IFN-beta, IL-7","GM-CSF, IFN-omega, IL-7",None
+CD14 Mono,"IL-35, OX40L, SCF","FLT3L, LIF, FasL","IL-20, IL-5, Decorin","IL-12, IFN-omega, IL-1-alpha","IL-35, IFN-omega, IFN-lambda1",None
+CD16 Mono,"FGF-beta, IL-35, IL-5","IL-23, FGF-beta, HGF","IFN-alpha1, IL-20, C5a","IL-1-alpha, IL-12, IL-7","IL-35, IFN-omega, IFN-lambda1",None
+CD4 Memory,"4-1BBL, LT-alpha2-beta1, IL-2","IL-34, IL-33, IL-17E","IL-36-alpha, C5a, M-CSF","IFN-omega, GM-CSF, IL-12","GM-CSF, IFN-omega, IL-7",None
+CD4 Naive,"LT-alpha2-beta1, IL-2, IL-15","IL-33, IL-4, IFN-omega","IL-36-alpha, IFN-beta, IGF-1","IFN-omega, IL-7, IFN-beta","GM-CSF, IFN-omega, IL-7",None
+CD8 Naive,"TL1A, Noggin, IFN-alpha1","FLT3L, 4-1BBL, GDNF","IL-36-alpha, IFN-beta, IFN-omega","IL-7, IL-12, GM-CSF","GM-CSF, IL-7, IL-15",None
+MAIT,"IL-2, IL-15, IFN-alpha1","IL-9, IL-33, BAFF","IL-36-alpha, IL-1-alpha, VEGF","IL-12, GM-CSF, IL-1-alpha","GM-CSF, IL-7, IL-35",None
+NK,"FGF-beta, HGF, IL-8","FGF-beta, FLT3L, FasL","EPO, IFN-alpha1, CD40L","IL-7, IL-12, GM-CSF","IL-7, GM-CSF, IFN-omega",None
+NK CD56bright,"IL-8, LT-alpha2-beta1, IL-21","FLT3L, TPO, IL-9","CD40L, IL-15, IL-1-alpha","IFN-omega, IL-12, IL-7","IFN-omega, IL-7, GM-CSF",None
+Plasmablast,"TRAIL, SCF, IL-23","ADSF, OX40L, TRAIL","IL-36Ra, TWEAK, OX40L","GM-CSF, IL-12, IL-7","TL1A, IL-7, GM-CSF",None
+Treg,"IL-16, IL-8, IL-2","IL-32-beta, Decorin, VEGF","M-CSF, IGF-1, IL-21","IL-12, IL-7, GM-CSF","GM-CSF, IL-7, IL-35",None
+cDC,"IL-8, 4-1BBL, IL-35","IL-23, OX40L, Decorin","IFN-alpha1, IL-20, IL-23","IFN-omega, GM-CSF, IL-1-alpha","IFN-omega, IL-35, IFN-alpha1",None
+pDC,"IL-35, HGF, IL-8","OX40L, TPO, IL-13","IFN-omega, IL-15, IFN-beta","IFN-lambda1, IFN-omega, IL-1-alpha","IFN-lambda1, IFN-omega, IL-7",None

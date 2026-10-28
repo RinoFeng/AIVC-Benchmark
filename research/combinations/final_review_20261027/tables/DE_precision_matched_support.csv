@@ -1,0 +1,9 @@
+数据集,任务,模型,共同有效组数,共同有效组合数,共同支持precision
+Norman,combination_holdout,PerturbNet,409,83,0.2996926856343657
+Norman,combination_holdout,SAMS_VAE,409,83,0.6651045793510416
+Norman,single_to_combination,PerturbNet,332,72,0.37417259052205193
+Norman,single_to_combination,SAMS_VAE,332,72,0.6099310071857222
+ComboSciPlex,combination_holdout,CODEX,6,6,0.5318135070869414
+ComboSciPlex,combination_holdout,scBalFlow,6,6,0.402756469636356
+ComboSciPlex,single_to_combination,CODEX,5,5,0.3665532423983606
+ComboSciPlex,single_to_combination,scBalFlow,5,5,0.44393819388598754

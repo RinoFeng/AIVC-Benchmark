@@ -1,0 +1,127 @@
+{
+  "version": "v2_20261021",
+  "dataset": "ComboSciPlex",
+  "seed": 42,
+  "n_cells": 63378,
+  "n_genes": 2000,
+  "factors": [
+    "Alvespimycin",
+    "Dacinostat",
+    "Dasatinib",
+    "Givinostat",
+    "Panobinostat",
+    "SRT2104"
+  ],
+  "pairs": [
+    "Alvespimycin+Panobinostat",
+    "Alvespimycin+SRT2104",
+    "Dacinostat+Dasatinib",
+    "Dasatinib+Givinostat",
+    "Dasatinib+Panobinostat",
+    "Givinostat+SRT2104",
+    "Panobinostat+SRT2104"
+  ],
+  "test_pairs": {
+    "singles": [
+      "Alvespimycin+Panobinostat",
+      "Alvespimycin+SRT2104",
+      "Dacinostat+Dasatinib",
+      "Dasatinib+Givinostat",
+      "Dasatinib+Panobinostat",
+      "Givinostat+SRT2104",
+      "Panobinostat+SRT2104"
+    ],
+    "loco_1": [
+      "Dasatinib+Givinostat"
+    ],
+    "loco_2": [
+      "Dacinostat+Dasatinib"
+    ],
+    "loco_3": [
+      "Panobinostat+SRT2104"
+    ],
+    "loco_4": [
+      "Dasatinib+Panobinostat"
+    ],
+    "loco_5": [
+      "Alvespimycin+SRT2104"
+    ],
+    "loco_6": [
+      "Givinostat+SRT2104"
+    ],
+    "loco_7": [
+      "Alvespimycin+Panobinostat"
+    ]
+  },
+  "folds": [
+    "singles",
+    "loco_1",
+    "loco_2",
+    "loco_3",
+    "loco_4",
+    "loco_5",
+    "loco_6",
+    "loco_7"
+  ],
+  "gene_hash": "0bb25a0e462cbcc48927f925b61a019659c0e8555d1eaa78884e56dbc311f47a",
+  "gamma": 0.0008589188056394519,
+  "sams_steps": 30000,
+  "codex_epochs": 1000,
+  "prediction_cells_cap": 128,
+  "selection": "2000 largest variance log1p total10000 genes using basefit only; PCA100 same basefit; no validation/test fitting",
+  "checkpoint_selection": "minimum independent validation delta RMSE; no test selection",
+  "baselines": "measured A/B and control from training rows only, no test AB in predictor",
+  "source": "/data/zyfeng/CellFlow/combination_resources_20261012/data/ComboSciPlex/combosciplex.h5ad",
+  "source_size": 775136305,
+  "source_mtime_ns": 1791771437622730366,
+  "scale": "raw counts for SAMS; full-library total10000 log1p for CODEX and evaluation",
+  "drug_dose_time_verified": false,
+  "scope": "same cell background; contexts are technical GEM groups (Norman) or A549 (ComboSciPlex); no new-donor claim",
+  "input_hashes": {
+    "base_fit_rows.npy": "88d8d11e7067daf69990e15ce0d5cabe85c6a595dd8295a2e109f13b79787984",
+    "counts.npz": "1fc6805d1169d72bb47d55226a0682fee38a21409f3c095ba74659ea997f7381",
+    "expression.npy": "c6e8d60bece8d95cb80e61c7cd6da995cf4805d4680134129c4bbc1a65b97b7e",
+    "frozen_splits.json": "1698bb5f65257fe4003d87c055ebf6b349fbbc4ff734a6e1fae51dd5e1401f5b",
+    "gene_columns.npy": "911e2594e73aca6366d9486679683583a4d78bc76001b3b1426b4abf5cbb644a",
+    "genes.txt": "f8eabc346032613328cdd630f39d46720c94c3c3d8bffa3996c78b486e917541",
+    "library_full.npy": "80f62b74c3ba2e497540e67a989df95078e45cd2e7b523a476c889632c73b020",
+    "loco_1/cellflow_validation_groups.json": "8794bb5ec0f02e165b96d4d33e7201ecb9c947f233cbd63dad50706832dfcff7",
+    "loco_1/indices.npz": "35a0f14676ebc8b01c8465e81f2b4b113783dfdf06a84725bd39acd619349e02",
+    "loco_1/validation_groups.json": "8794bb5ec0f02e165b96d4d33e7201ecb9c947f233cbd63dad50706832dfcff7",
+    "loco_2/cellflow_validation_groups.json": "7b2bdb6a00b8c7dcfb44a1bdbd4845aad0e010e6bb8555eb7457d5bd01d94e40",
+    "loco_2/indices.npz": "5a8a0e5f98ce76ed950b6aafbb1cecf4916bc63bb22afe27bdca07179eb01c55",
+    "loco_2/validation_groups.json": "7b2bdb6a00b8c7dcfb44a1bdbd4845aad0e010e6bb8555eb7457d5bd01d94e40",
+    "loco_3/cellflow_validation_groups.json": "8fac3587840fdf24b73cc2014ea178a2ef7fb3fe1e02669e99ff7f86ab9b3eee",
+    "loco_3/indices.npz": "b95ff04bac8e292f26ae2d64b13668930a4179a268b3519aab8da7ec1e5576e6",
+    "loco_3/validation_groups.json": "8fac3587840fdf24b73cc2014ea178a2ef7fb3fe1e02669e99ff7f86ab9b3eee",
+    "loco_4/cellflow_validation_groups.json": "6651f099f83f5fd61e158fb4e8205a79fc403908e1c4660ae3c72e7122c07531",
+    "loco_4/indices.npz": "33a50690b28d3e9919e6267938efd38d7baeb77631d66d77104803a5b4f32dfa",
+    "loco_4/validation_groups.json": "6651f099f83f5fd61e158fb4e8205a79fc403908e1c4660ae3c72e7122c07531",
+    "loco_5/cellflow_validation_groups.json": "c732f0dddb5cd216aa67b0a5f6a9b7e2529b5640cd01284e7fd09b5575e91aee",
+    "loco_5/indices.npz": "6a906772169144d6e5fc18556dbd34c5ef1a3591b28f191ca209ecc0a2677935",
+    "loco_5/validation_groups.json": "c732f0dddb5cd216aa67b0a5f6a9b7e2529b5640cd01284e7fd09b5575e91aee",
+    "loco_6/cellflow_validation_groups.json": "2a2169fb65e94c7789b890a05a02f2e83bd88b67d3057793d310f3029d3133ec",
+    "loco_6/indices.npz": "af20826dff6136394c49f047fadfb6b22df8b333527dcb894cf14adf470adac9",
+    "loco_6/validation_groups.json": "2a2169fb65e94c7789b890a05a02f2e83bd88b67d3057793d310f3029d3133ec",
+    "loco_7/cellflow_validation_groups.json": "c168caa2b542701f7e4402ad0fb3e9d74eb2d500eb555155e4a93027119bd514",
+    "loco_7/indices.npz": "35916ababfd701c7ec23501010361130efa41ae9429168c16e2e8f4f8971883b",
+    "loco_7/validation_groups.json": "c168caa2b542701f7e4402ad0fb3e9d74eb2d500eb555155e4a93027119bd514",
+    "obs.tsv": "08027ba96f9487b8c1d92b778217b65121fda7153f24919c485fe6ca03e89fc4",
+    "pair_coverage.csv": "1d680cd99418d0dfe4a2f2d6b4d87acdb7e36668b248084c6dcdfe694eafe088",
+    "pca.joblib": "fe2c7a330290f91ce6e35598610341522a2b422299059f39e57916456119f454",
+    "singles/cellflow_validation_groups.json": "8adc0d1c2be3eb7ffc9cb1380ef95e06f0ca49be449ba4d9351585a93667e81c",
+    "singles/indices.npz": "c7c96c5cce5d40d276b80a14b459bfa1419e941c91d7b23a15de6f766aca0666",
+    "singles/validation_groups.json": "8adc0d1c2be3eb7ffc9cb1380ef95e06f0ca49be449ba4d9351585a93667e81c"
+  },
+  "parent_ready_sha256": "1f2777e4a9c312136740fb64f2a3d9697da16e4a3780b9b1842fb348a0a4ab84",
+  "codex_max_epochs": 1000,
+  "codex_validation_every_epochs": 25,
+  "codex_patience_checks": 8,
+  "codex_min_epochs": 100,
+  "cellflow_max_iterations": 500000,
+  "cellflow_validation_every": 50000,
+  "cellflow_selection": "min validation delta RMSE across fixed checkpoints; ties favor earlier; test evaluated only after full 500k",
+  "validation_scope": "disjoint cells in observed contexts; not independent donors; PBMC singles validation contains no combination",
+  "codex_input": "same-context training control sampled independently; treated targets only; no treated input reconstruction",
+  "de_scope": "diagnostic only for PCA-decoded predictions; not a primary biological ranking metric"
+}

@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-27",
+  "seed": 42,
+  "input_sha256": "4ef40678fff51faa84fa4de63344c5b51e2e4abe7c28a417af24ec2b50fa135a",
+  "code_sha256": "57495f63f669b783d63ea47693b9e4b250f2af50e7a3e3d467368bdf50852941",
+  "raw_rows": 23052,
+  "unique_rows": 22737,
+  "pairs": 583,
+  "drugs": 38,
+  "cell_lines": 39,
+  "duplicate_policy": "Average repeated unordered-pair/cell labels, retain min/max/count",
+  "features": "Unordered drug multi-hot + cell-line one-hot; no expression or molecular features",
+  "task": "Unseen drug pair in known drugs/cell lines; not unseen drug/cell",
+  "outer_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "validation": "Next supplied fold cyclically; refit all non-test after selection",
+  "ridge_alphas": [
+    1,
+    10,
+    100
+  ],
+  "tree_leaves": [
+    5,
+    20
+  ],
+  "trees": 200,
+  "tree_max_depth": 16,
+  "selection": "Validation pair-macro RMSE; no outer test selection",
+  "primary": "Pair-macro RMSE",
+  "high_score": "Above non-test training 90th percentile",
+  "scope": "New simple baselines, NOT DeepSynergy reproduction; no Bliss curve reconstruction"
+}

@@ -1,0 +1,29 @@
+domain,cell_type,cells,donors
+Parse,B Intermediate/Memory,750,12
+Parse,B Naive,750,12
+Parse,CD14 Mono,750,12
+Parse,CD16 Mono,750,12
+Parse,CD4 Memory,750,12
+Parse,CD4 Naive,750,12
+Parse,CD8 Naive,750,12
+Parse,MAIT,750,12
+Parse,NK,750,12
+Parse,NK CD56bright,750,12
+Parse,Plasmablast,127,11
+Parse,Treg,750,12
+Parse,cDC,750,12
+Parse,pDC,213,12
+SLE,B Intermediate/Memory,750,95
+SLE,B Naive,750,94
+SLE,CD14 Mono,750,96
+SLE,CD16 Mono,750,95
+SLE,CD4 Memory,750,96
+SLE,CD4 Naive,750,96
+SLE,CD8 Naive,750,93
+SLE,MAIT,750,91
+SLE,NK,750,96
+SLE,NK CD56bright,750,90
+SLE,Plasmablast,127,52
+SLE,Treg,750,92
+SLE,cDC,750,97
+SLE,pDC,213,75

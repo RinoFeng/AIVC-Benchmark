@@ -1,4 +1,4 @@
-.PHONY: help validate inventory catalog sync
+.PHONY: help validate inventory catalog sync research-preview research-sync research-validate
 
 help:
 	@printf '%s\n' \
@@ -19,3 +19,12 @@ catalog:
 
 sync:
 	bash tools/sync_selected_artifacts.sh
+
+research-preview:
+	python3 tools/sync_research_extensions.py
+
+research-sync:
+	python3 tools/sync_research_extensions.py --apply
+
+research-validate:
+	python3 tools/validate_research_extensions.py

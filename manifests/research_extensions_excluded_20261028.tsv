@@ -1,0 +1,12 @@
+source	reason
+/data/zyfeng/State/Script/sle_external_validation/analyze_managed_clinical_cytokine_associations.py	clinical/patient-level or runtime metadata: local only
+/data/zyfeng/State/Script/sle_external_validation/analyze_managed_patient_cytokine_heterogeneity.py	clinical/patient-level or runtime metadata: local only
+/data/zyfeng/State/Script/sle_external_validation/audit_sle_clinical_variables.py	clinical/patient-level or runtime metadata: local only
+/data/zyfeng/State/Script/sle_external_validation/build_c3_clinical_state_signatures.py	clinical/patient-level or runtime metadata: local only
+/data/zyfeng/State/results/summary/sle_external_validation_20260831/SLE_mapping_review_20261009/figures/21_managed_clusters.png	clinical/patient-level or runtime metadata: local only
+/data/zyfeng/State/results/summary/sle_external_validation_20260831/SLE_mapping_review_20261009/figures/22_clinical_replication.png	clinical/patient-level or runtime metadata: local only
+/data/zyfeng/State/results/summary/sle_external_validation_20260831/SLE_mapping_review_20261009/runtime_snapshot.before_sle90.json	clinical/patient-level or runtime metadata: local only
+/data/zyfeng/State/results/summary/sle_external_validation_20260831/SLE_mapping_review_20261009/runtime_snapshot.json	clinical/patient-level or runtime metadata: local only
+/data/zyfeng/State/results/summary/sle_external_validation_20260831/SE_diagonal_UMAP_comparison_20261015/fixed_display_cells.csv	SLE individual-level/clinical fields: local only
+/data/zyfeng/State/results/summary/sle_external_validation_20260831/Parse_to_SLE_mapping_brief_20261021/SE_qc_macro.csv	SLE individual-level/clinical fields: local only
+/data/zyfeng/State/results/summary/sle_external_validation_20260831/Parse_to_SLE_mapping_brief_20261021/scANVI_qc_macro.csv	SLE individual-level/clinical fields: local only

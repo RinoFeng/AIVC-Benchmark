@@ -1,0 +1,10 @@
+method,cosine,distance_gain,branch
+No_change,,0.0,unadapted
+Parse_train_transfer,0.4740033860578176,0.1150222011518854,unadapted
+State_scANVI,0.4338385476434211,-0.0099951208026913,unadapted
+No_change,,0.0,mapping
+Parse_train_transfer,0.4842442827119584,0.1284228606065497,mapping
+State_scANVI,0.4408279658937342,-0.0675082724012684,mapping
+No_change,,0.0,joint
+Parse_train_transfer,0.4846028737958912,0.1226975046854045,joint
+State_scANVI,0.4615737169626627,0.1067999440156673,joint

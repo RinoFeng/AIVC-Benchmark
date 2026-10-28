@@ -1,0 +1,9 @@
+dataset,model,task,budget,completed_pairs,expected_pairs
+ComboSciPlex,CODEX,LOCO,selected,7,7
+ComboSciPlex,CODEX,singles,selected,7,7
+PBMC,CODEX,LOCO,selected,3,3
+PBMC,CODEX,singles,selected,3,3
+PBMC,CellFlow,LOCO,budget100k,3,3
+PBMC,CellFlow,LOCO,selected500k,3,3
+PBMC,CellFlow,singles,budget100k,3,3
+PBMC,CellFlow,singles,selected500k,3,3

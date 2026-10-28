@@ -1,0 +1,73 @@
+{
+  "checked_at": "2026-10-23T16:01:49.595048+08:00",
+  "passed": true,
+  "checks": {
+    "root_markdown_count": 4,
+    "local_links_checked": 47,
+    "copied_hashes_checked": 44,
+    "images": [
+      {
+        "file": "pbmc_controlled_label_heatmap.png",
+        "size": [
+          2160,
+          900
+        ]
+      },
+      {
+        "file": "pbmc_increment_baselines.png",
+        "size": [
+          2700,
+          1620
+        ]
+      },
+      {
+        "file": "pbmc_increment_context_heatmap.png",
+        "size": [
+          1800,
+          3060
+        ]
+      },
+      {
+        "file": "pbmc_increment_gene_scatter.png",
+        "size": [
+          2700,
+          1620
+        ]
+      },
+      {
+        "file": "pbmc_mean_vs_sampled.png",
+        "size": [
+          2520,
+          900
+        ]
+      },
+      {
+        "file": "v2_ComboSciPlex_baseline_comparison.png",
+        "size": [
+          1440,
+          900
+        ]
+      },
+      {
+        "file": "v2_PBMC_baseline_comparison.png",
+        "size": [
+          1944,
+          900
+        ]
+      },
+      {
+        "file": "v2_pca_de_calibration.png",
+        "size": [
+          2340,
+          900
+        ]
+      }
+    ],
+    "v2_coverage_rows": 8,
+    "followup_completed": 52,
+    "oracle_delta_rmse_max_difference": 5.960464477539063e-08,
+    "zero_interaction_additive_max_difference": 5.960464477539063e-08
+  },
+  "errors": [],
+  "scope": "Curated reports only; byte-preserved historical Markdown links are not rewritten."
+}

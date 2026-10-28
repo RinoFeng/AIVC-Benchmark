@@ -61,3 +61,9 @@ id_ed25519*
 Thumbs.db
 .vscode/
 .idea/
+
+# Clinical source material must remain local, even in the private research repo
+Clinical_Variables.*
+**/patient_level/**
+**/individual_clinical/**
+**/fixed_display_cells.csv

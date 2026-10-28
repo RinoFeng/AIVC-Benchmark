@@ -1,0 +1,142 @@
+[
+  {
+    "model": "CPA",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10258562/fullTextXML",
+    "retrieved_utc": "2026-10-12T07:14:49Z",
+    "status": "fulltext_archived",
+    "bytes": 263654,
+    "sha256": "ade660126b3122b3941c24cd2689d058c0c09a8f853b30dfe9a8b82fc5abf09c",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/CPA.html"
+  },
+  {
+    "model": "GEARS",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11180609/fullTextXML",
+    "retrieved_utc": "2026-10-12T07:14:52Z",
+    "status": "fulltext_archived",
+    "bytes": 205871,
+    "sha256": "6e9a8f4a2b8ccbc9aa46c43a34701b687f71b797048adf27aae2a99d9e2dcad9",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/GEARS.html"
+  },
+  {
+    "model": "biolord",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11554562/fullTextXML",
+    "retrieved_utc": "2026-10-12T07:14:55Z",
+    "status": "fulltext_archived",
+    "bytes": 157471,
+    "sha256": "102f7b734b7fd6aa3416658eca947823b4686cdcc88a06388bf5d3319c870aec",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/biolord.html"
+  },
+  {
+    "model": "scDisInFact",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10827746/fullTextXML",
+    "retrieved_utc": "2026-10-12T07:14:59Z",
+    "status": "fulltext_archived",
+    "bytes": 197863,
+    "sha256": "b2b258f4502d45e369b9ea3096d2701f265d2ad023b5721cde487ad499194459",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/scDisInFact.html"
+  },
+  {
+    "model": "AttentionPert",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11211811/fullTextXML",
+    "retrieved_utc": "2026-10-12T07:15:02Z",
+    "status": "fulltext_archived",
+    "bytes": 161792,
+    "sha256": "28b008e124b18ce8fb1d773627378b3f04b7a9e82f27c2c41848945e79963964",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/AttentionPert.html"
+  },
+  {
+    "model": "CODEX",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11211812/fullTextXML",
+    "retrieved_utc": "2026-10-12T07:15:13Z",
+    "status": "fulltext_archived",
+    "bytes": 119208,
+    "sha256": "5c861a2621676d35e3dff1d24a4c4149943ab3a28d3560268834f04c3e507606",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/CODEX.html"
+  },
+  {
+    "model": "Squidiff",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12872408/fullTextXML",
+    "retrieved_utc": "2026-10-12T07:15:16Z",
+    "status": "unavailable",
+    "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12872408/fullTextXML"
+  },
+  {
+    "model": "SAMS_VAE",
+    "url": "https://arxiv.org/html/2311.02794",
+    "retrieved_utc": "2026-10-12T07:15:17Z",
+    "status": "fulltext_archived",
+    "bytes": 274692,
+    "sha256": "d96f7371b5e683315fa1462588afa518cf3da5cdefbf5bd61f6a7679db79820d",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/SAMS_VAE.html"
+  },
+  {
+    "model": "chemCPA",
+    "url": "https://arxiv.org/html/2204.13545",
+    "retrieved_utc": "2026-10-12T07:15:19Z",
+    "status": "fulltext_archived",
+    "bytes": 316963,
+    "sha256": "817a366b66be0809ee0bd7c62edeb836fc400941644dc133bfab7088eab705af",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/chemCPA.html"
+  },
+  {
+    "model": "scDFM",
+    "url": "https://arxiv.org/html/2602.07103v1",
+    "retrieved_utc": "2026-10-12T07:15:21Z",
+    "status": "fulltext_archived",
+    "bytes": 409498,
+    "sha256": "527919a95428a7d3322a58e7a2544f5df33306b82897a82a3ee8ddb0bec2e121",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/scDFM.html"
+  },
+  {
+    "model": "scBIG",
+    "url": "https://arxiv.org/html/2602.04901v1",
+    "retrieved_utc": "2026-10-12T07:15:23Z",
+    "status": "fulltext_archived",
+    "bytes": 619364,
+    "sha256": "a4005ff30fbec02ebf627b81551f8904d137c8bdb66f480a274d8e8eb7e2bd9f",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/scBIG.html"
+  },
+  {
+    "model": "PerturbedVAE",
+    "url": "https://arxiv.org/html/2605.19343v1",
+    "retrieved_utc": "2026-10-12T07:15:25Z",
+    "status": "fulltext_archived",
+    "bytes": 858509,
+    "sha256": "b14693b80013bda9b3dcee32747b3ae1fca97e3330435af7c4aa28d52df20ebf",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/PerturbedVAE.html"
+  },
+  {
+    "model": "TxPert_preprint",
+    "url": "https://arxiv.org/html/2505.14919",
+    "retrieved_utc": "2026-10-12T07:15:28Z",
+    "status": "fulltext_archived",
+    "bytes": 426983,
+    "sha256": "b10ab751c08cde8dc4bbd00f9f2c40093820bf106cb81ea79b9d03ba6a15f0da",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/TxPert_preprint.html"
+  },
+  {
+    "model": "PopPert",
+    "url": "https://arxiv.org/html/2609.01357",
+    "retrieved_utc": "2026-10-12T07:15:30Z",
+    "status": "fulltext_archived",
+    "bytes": 401747,
+    "sha256": "e7dd13dd50798d27abc8d7b42733485ec3b8d62a864e6bcd6455b5ed6bbe65f9",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/PopPert.html"
+  },
+  {
+    "model": "PHAROS",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.09.08.749477v1.full",
+    "retrieved_utc": "2026-10-12T07:15:32Z",
+    "status": "unavailable",
+    "error": "429 Client Error: Too Many Requests for url: https://www.biorxiv.org/content/10.64898/2026.09.08.749477v1.full"
+  },
+  {
+    "model": "PDGrapher",
+    "url": "https://www.nature.com/articles/s41551-025-01481-x",
+    "retrieved_utc": "2026-10-12T07:15:33Z",
+    "status": "fulltext_archived",
+    "bytes": 611387,
+    "sha256": "3efadec1703bb1af9ce5052ec95cd96bde96c846149a25ebab44cdefcdacee29",
+    "path": "/data/zyfeng/CellFlow/combination_resources_20261012/literature_framework_20261012/papers/PDGrapher.html"
+  }
+]

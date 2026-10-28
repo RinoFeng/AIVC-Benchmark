@@ -1,0 +1,5 @@
+dataset_id,obs_id,source_experiment,context,components,dose_map,time,split
+SYNTHETIC_EXAMPLE,cell0,not_real_data,D1,[],{},24h,train
+SYNTHETIC_EXAMPLE,cell1,not_real_data,D1,"[""A""]","{""A"": ""presence_only""}",24h,train
+SYNTHETIC_EXAMPLE,cell2,not_real_data,D1,"[""B""]","{""B"": ""presence_only""}",24h,train
+SYNTHETIC_EXAMPLE,cell3,not_real_data,D1,"[""B"", ""A""]","{""B"": ""presence_only"", ""A"": ""presence_only""}",24h,test

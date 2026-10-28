@@ -1,0 +1,7 @@
+{
+  "groups": 590,
+  "main": 378,
+  "definition": "increment=AB-A; interaction=AB-A-B+control; source control exact input rows",
+  "diagnostic_gene_sets": "real test top100 effect/increment/interaction for post-hoc diagnosis ONLY, never model selection",
+  "warning": "different combinations in historical predictions used different control subsamples; cross-label diagnostics require fresh common-source predictions"
+}

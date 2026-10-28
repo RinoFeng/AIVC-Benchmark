@@ -1,0 +1,43 @@
+cell_type,comparison,spearman_rho,top10_overlap
+B Intermediate/Memory,unadapted vs mapping,0.17387331769354242,0
+B Intermediate/Memory,unadapted vs joint,0.4082890891879656,4
+B Intermediate/Memory,mapping vs joint,0.16959295386261677,0
+B Naive,unadapted vs mapping,0.42537761863604556,1
+B Naive,unadapted vs joint,0.31736428365641844,2
+B Naive,mapping vs joint,0.28014158126517674,3
+CD14 Mono,unadapted vs mapping,0.06943244021895707,3
+CD14 Mono,unadapted vs joint,0.2185043420998477,2
+CD14 Mono,mapping vs joint,0.08273449397044903,0
+CD16 Mono,unadapted vs mapping,0.4254599333251019,3
+CD16 Mono,unadapted vs joint,0.19529159978598176,4
+CD16 Mono,mapping vs joint,0.15913898835247148,3
+CD4 Memory,unadapted vs mapping,0.5717825245915134,2
+CD4 Memory,unadapted vs joint,0.1731489484298473,1
+CD4 Memory,mapping vs joint,0.1741202617607112,1
+CD4 Naive,unadapted vs mapping,0.47684076223402067,2
+CD4 Naive,unadapted vs joint,0.3199818907684076,1
+CD4 Naive,mapping vs joint,0.0798370169156686,3
+CD8 Naive,unadapted vs mapping,-0.07957360991068856,0
+CD8 Naive,unadapted vs joint,0.36663785652549696,1
+CD8 Naive,mapping vs joint,0.20633823105733218,2
+MAIT,unadapted vs mapping,0.295550891056509,1
+MAIT,unadapted vs joint,0.25482158291147056,3
+MAIT,mapping vs joint,-0.11039222949335308,0
+NK,unadapted vs mapping,0.10466312713503725,3
+NK,unadapted vs joint,-0.05157015269374819,1
+NK,mapping vs joint,-0.25366917726468285,0
+NK CD56bright,unadapted vs mapping,0.05975223278594065,1
+NK CD56bright,unadapted vs joint,0.39036094991151166,2
+NK CD56bright,mapping vs joint,-0.23226735811005472,0
+Plasmablast,unadapted vs mapping,0.3993003251430218,6
+Plasmablast,unadapted vs joint,-0.07577067127628925,0
+Plasmablast,mapping vs joint,-0.16267851998189076,1
+Treg,unadapted vs mapping,0.316162489196197,2
+Treg,unadapted vs joint,0.1948141745894555,2
+Treg,mapping vs joint,0.24143721447092228,2
+cDC,unadapted vs mapping,0.2725850928098119,1
+cDC,unadapted vs joint,0.017590649051323206,0
+cDC,mapping vs joint,0.09193727620693913,2
+pDC,unadapted vs mapping,0.4877063011894472,6
+pDC,unadapted vs joint,0.002625838580894761,1
+pDC,mapping vs joint,0.13437872988434785,0
